@@ -1,0 +1,40 @@
+# Local CI. Nothing runs on GitHub. Every commit and push from every agent goes through these.
+pre-commit:
+  parallel: true
+  commands:
+    format:
+      glob: "*.{ts,tsx,js,mjs,json,jsonc,css,md,svelte,yml}"
+      run: npx oxfmt {staged_files}
+      stage_fixed: true
+    lint:
+      glob: "*.{ts,tsx,js,mjs,svelte}"
+      run: npx oxlint {staged_files}
+    config-changes:
+      run: bash scripts/verify-config-changes.sh --staged
+    secrets:
+      run: bash scripts/scan-secrets.sh --staged
+    no-disables:
+      run: bash scripts/scan-disables.sh --staged
+    # Catches an override that does not also skip this command; setup-cloud-env.sh is the hard stop.
+    no-local-override:
+      run: |
+        if [ -n "$(bash scripts/find-lefthook-overrides.sh)" ] || [ -n "$(git config --get core.hooksPath)" ]; then
+          echo "A local lefthook override or core.hooksPath is set; it can switch off the gates. Remove it."
+          exit 1
+        fi
+
+commit-msg:
+  commands:
+    conventional:
+      run: |
+        if ! grep -qE "^(feat|fix|chore|docs|refactor|test|style|perf|build|ci|data|config)(\(.+\))?!?: .{3,}" {1}; then
+          echo "Commit message must follow Conventional Commits, e.g. 'feat(map): pan to host city on click'"
+          exit 1
+        fi
+
+# Pre-push runs as a script (.lefthook/pre-push/gate.sh), never as commands: see that file for why.
+pre-push:
+  scripts:
+    "gate.sh":
+      runner: bash
+      use_stdin: true

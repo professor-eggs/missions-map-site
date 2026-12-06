@@ -1,0 +1,12 @@
+{
+  // The Worker runs on the Workers runtime, not in a browser: no DOM types, the generated
+  // runtime and binding types instead (npm run types regenerates worker-configuration.d.ts).
+  // It sits next to the Worker so that type-aware lint finds it for these files.
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "lib": ["ES2024"],
+    "types": []
+  },
+  "include": [".", "../domain", "../data", "../../worker-configuration.d.ts"],
+  "exclude": ["../**/*.test.ts", "../**/*.fixture.ts"]
+}

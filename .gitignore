@@ -1,0 +1,16 @@
+node_modules/
+.wrangler/
+.dev.vars*
+.env*
+coverage/
+# Local lefthook overrides could switch off the gates; never commit one.
+lefthook-local.*
+.lefthook-local.*
+.lefthook-local/
+.config/lefthook-local.*
+dist/
+worker-configuration.d.ts
+# Linked from node_modules by scripts/link-solid-skills.sh, so they match the lockfile.
+.claude/skills/solid-*
+.claude/skills/reactivity-diagnostics
+.claude/skills/agent-loops

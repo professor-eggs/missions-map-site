@@ -1,0 +1,192 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  // Strictest coherent setup: every category, including nursery, is an error.
+  // Rules are only switched off where two enabled rules contradict each other, or where a rule
+  // bans modern syntax for legacy targets. Each "off" says which rule wins instead.
+  // Changes to this file follow docs/config-changes/README.md and need Xavier's sign-off.
+  "plugins": [
+    "eslint",
+    "typescript",
+    "unicorn",
+    "oxc",
+    "import",
+    "promise",
+    "jsdoc",
+    "node",
+    "vitest"
+  ],
+  "categories": {
+    "correctness": "error",
+    "suspicious": "error",
+    "pedantic": "error",
+    "perf": "error",
+    "style": "error",
+    "restriction": "error",
+    "nursery": "error"
+  },
+  "options": {
+    "typeAware": true,
+    "typeCheck": true,
+    "denyWarnings": true,
+    "reportUnusedDisableDirectives": "error"
+  },
+  "env": { "browser": true, "es2024": true },
+  "jsPlugins": ["eslint-plugin-solid"],
+  "rules": {
+    // ── Solid 2 (proposal 0002): every v2-strict rule, at error ──
+    "solid/jsx-no-duplicate-props": "error",
+    "solid/jsx-no-undef": "error",
+    "solid/jsx-uses-vars": "error",
+    "solid/no-unassigned-vars": "error",
+    "solid/no-unknown-namespaces": "error",
+    "solid/validate-jsx-nesting": "error",
+    "solid/no-innerhtml": "error",
+    "solid/jsx-no-script-url": "error",
+    "solid/components-return-once": "error",
+    "solid/no-destructure": "error",
+    "solid/prefer-for": "error",
+    "solid/reactivity": "error",
+    "solid/event-handlers": "error",
+    "solid/imports": "error",
+    "solid/style-prop": "error",
+    "solid/no-react-specific-props": "error",
+    "solid/self-closing-comp": "error",
+    "solid/removed-api": "error",
+    "solid/no-single-arg-create-effect": "error",
+    "solid/no-store-mutation-outside-setter": "error",
+    "solid/no-write-in-pure-computation": "error",
+    "solid/no-unused-signal": "error",
+    "solid/no-accessor-as-prop": "error",
+    "solid/no-boolean-enumerated-attribute": "error",
+    "solid/prefer-structured-class": "error",
+    "solid/valid-use-server": "error",
+    "solid/require-async-server-function": "error",
+    "solid/no-invalid-server-capture": "error",
+    "solid/no-browser-globals-in-server-function": "error",
+    "solid/no-module-scope-reactive-primitive": "error",
+    "solid/prefer-onSettled-for-side-effects": "error",
+    "solid/no-restated-default-options": "error",
+    "solid/action-yield-after-await": "error",
+    "solid/no-react-deps": "error",
+    "solid/no-array-handlers": "error",
+    // ── Contradictions: one side must win ────────────────────────────────────────────
+    // Named exports win (better refactoring and grep). Kept: import/no-default-export.
+    "import/no-named-export": "off",
+    "import/prefer-default-export": "off",
+    // Simple ternaries are allowed. Kept: unicorn/prefer-ternary, no-nested-ternary.
+    "eslint/no-ternary": "off",
+    // Oxfmt sorts imports. Kept: oxfmt sortImports.
+    "eslint/sort-imports": "off",
+    // Top-level await is valid ES2022+. Kept: unicorn/prefer-top-level-await.
+    "node/no-top-level-await": "off",
+    // Types live in TypeScript, not JSDoc. Kept: jsdoc description rules.
+    "jsdoc/require-param-type": "off",
+    "jsdoc/require-returns-type": "off",
+    "jsdoc/require-throws-type": "off",
+    "jsdoc/require-yields-type": "off",
+    // Explicit vitest imports. Kept: vitest/prefer-importing-vitest-globals.
+    "vitest/no-importing-vitest-globals": "off",
+    // Tests stay self-contained. Kept: vitest/no-hooks.
+    "vitest/require-hook": "off",
+    // toBe(true) / toBe(false). Kept: vitest/prefer-strict-boolean-matchers.
+    "vitest/prefer-to-be-truthy": "off",
+    "vitest/prefer-to-be-falsy": "off",
+    // toHaveBeenCalledTimes(n) everywhere. Kept: vitest/prefer-called-times.
+    "vitest/prefer-called-once": "off",
+    // describe("buildMatrix") with a string title. Kept: vitest/valid-title (correctness).
+    "vitest/prefer-describe-function-title": "off",
+    // A literal per-test timeout breaks no-magic-numbers. Kept: no-magic-numbers; the timeout
+    // is set once as testTimeout in vitest.config.ts instead.
+    "vitest/require-test-timeout": "off",
+
+    // ── Legacy-target bans (we target ES2024) ────────────────────────────────────────
+    "oxc/no-async-await": "off",
+    "oxc/no-optional-chaining": "off",
+    "oxc/no-rest-spread-properties": "off",
+
+    // ── Rules that need a setting to be coherent ─────────────────────────────────────
+    "eslint/func-style": ["error", "declaration"],
+    "eslint/one-var": ["error", "never"],
+    "eslint/id-length": ["error", { "min": 2, "exceptions": ["_"] }],
+    "eslint/max-params": ["error", { "max": 3 }],
+    "eslint/max-depth": ["error", { "max": 3 }],
+    "eslint/max-lines": ["error", { "max": 250, "skipBlankLines": true, "skipComments": true }],
+    "eslint/max-lines-per-function": [
+      "error",
+      { "max": 50, "skipBlankLines": true, "skipComments": true }
+    ],
+    "eslint/max-statements": ["error", { "max": 15 }],
+    "eslint/complexity": ["error", { "max": 8 }],
+    "eslint/no-magic-numbers": [
+      "error",
+      {
+        "ignore": [0, 1, -1],
+        "ignoreArrayIndexes": true,
+        "enforceConst": true,
+        "detectObjects": false
+      }
+    ],
+    "typescript/prefer-readonly-parameter-types": [
+      "error",
+      { "ignoreInferredTypes": true, "treatMethodsAsReadonly": true }
+    ],
+    "typescript/consistent-type-imports": [
+      "error",
+      { "prefer": "type-imports", "fixStyle": "separate-type-imports" }
+    ],
+    "import/consistent-type-specifier-style": ["error", "prefer-top-level"],
+    "typescript/ban-ts-comment": [
+      "error",
+      { "ts-expect-error": true, "ts-ignore": true, "ts-nocheck": true, "ts-check": false }
+    ],
+    // tsconfig's noPropertyAccessFromIndexSignature requires record["key"] for index signatures.
+    "typescript/dot-notation": [
+      "error",
+      { "allowIndexSignaturePropertyAccess": false, "allowKeywords": true }
+    ],
+    "unicorn/filename-case": ["error", { "case": "kebabCase" }],
+    "eslint/no-warning-comments": ["error", { "terms": ["todo", "fixme", "hack", "xxx"] }]
+  },
+  "overrides": [
+    {
+      // Tooling config files run in Node and must default-export by their tools' convention.
+      "files": ["*.config.ts", "*.config.mjs"],
+      "env": { "node": true },
+      "rules": { "import/no-default-export": "off", "import/no-nodejs-modules": "off" }
+    },
+    {
+      // The Workers runtime loads the Worker from its default export.
+      "files": ["src/server/worker.ts"],
+      "rules": { "import/no-default-export": "off" }
+    },
+    {
+      // The project CLI is Node code and talks to a terminal.
+      "files": ["cli/**"],
+      "env": { "node": true, "browser": false },
+      "rules": { "import/no-nodejs-modules": "off" }
+    },
+    {
+      // Only this module may read environment variables; everything else imports from it.
+      "files": ["cli/env.ts", "src/server/env.ts"],
+      "rules": { "node/no-process-env": "off" }
+    },
+    {
+      // Only this module may write to the terminal.
+      "files": ["cli/output.ts"],
+      "rules": { "eslint/no-console": "off" }
+    },
+    {
+      // Only this module may write to the Worker log (Cloudflare reads the console there).
+      "files": ["src/server/log.ts"],
+      "rules": { "eslint/no-console": "off" }
+    }
+  ],
+  "ignorePatterns": [
+    "dist/**",
+    ".svelte-kit/**",
+    ".output/**",
+    ".wrangler/**",
+    "coverage/**",
+    "worker-configuration.d.ts"
+  ]
+}

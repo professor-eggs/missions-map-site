@@ -1,0 +1,9 @@
+{
+  // The CLI runs on Node (type stripping), so it gets Node types; browser code does not.
+  "extends": "../tsconfig.json",
+  "compilerOptions": {
+    "lib": ["ES2024"],
+    "types": ["node"]
+  },
+  "include": ["."]
+}

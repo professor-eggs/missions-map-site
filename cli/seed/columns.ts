@@ -1,0 +1,78 @@
+/** Tables in the order their rows are deleted (children first). */
+const DELETE_ORDER = [
+  "rejected_claim_evidence",
+  "rejected_claims",
+  "mission_evidence",
+  "missions",
+  "source_states",
+  "org_locations",
+  "cities",
+  "organizations",
+  "countries",
+  "regions",
+] as const;
+
+/** The columns written for each table, in insert order. */
+const COLUMNS = {
+  cities: [
+    "id",
+    "country_iso3",
+    "name",
+    "lat",
+    "lng",
+    "is_capital",
+    "notes",
+    "label_organization_id",
+  ],
+  countries: [
+    "iso3",
+    "iso2",
+    "name",
+    "official_name",
+    "region_id",
+    "un_region",
+    "un_subregion",
+    "un_member",
+  ],
+  mission_evidence: ["mission_id", "url", "kind", "note", "checked_at"],
+  missions: [
+    "id",
+    "source_id",
+    "city_id",
+    "mission_type",
+    "status",
+    "confidence",
+    "google_place_id",
+    "verified_at",
+    "joint_mission",
+    "notes",
+  ],
+  org_locations: ["organization_id", "city_id", "role"],
+  organizations: ["id", "acronym", "name", "website"],
+  regions: ["id", "name", "sort_order"],
+  rejected_claim_evidence: ["claim_id", "url", "kind", "note", "checked_at"],
+  rejected_claims: [
+    "id",
+    "source_id",
+    "country_iso3",
+    "city_name",
+    "city_id",
+    "claimed_type",
+    "origin",
+    "reason",
+    "google_place_id",
+    "note",
+    "checked_at",
+  ],
+  source_states: [
+    "id",
+    "name",
+    "short_name",
+    "kind",
+    "country_iso3",
+    "organization_id",
+    "sort_order",
+  ],
+} as const satisfies Record<(typeof DELETE_ORDER)[number], readonly string[]>;
+
+export { COLUMNS, DELETE_ORDER };
