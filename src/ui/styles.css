@@ -1,0 +1,1943 @@
+/* Self-hosted fonts (no Google Fonts request): the Latin files of the weights the design
+   uses, copied from Fontsource 5.3.0. SIL Open Font License; licences in public/fonts. */
+@font-face {
+  font-family: "IBM Plex Sans";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/ibm-plex-sans-latin-400-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "IBM Plex Sans";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/fonts/ibm-plex-sans-latin-500-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "IBM Plex Sans";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/fonts/ibm-plex-sans-latin-600-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "IBM Plex Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/ibm-plex-mono-latin-400-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "IBM Plex Mono";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/fonts/ibm-plex-mono-latin-500-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Spectral SC";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/fonts/spectral-sc-latin-500-normal.woff2") format("woff2");
+}
+
+/* Security Print palette (docs/design/README.md): light is Full Caribbean, dark is Night
+   Harbour. The map reads --sea, --land, --coast, --line, --mark and --paper from here. */
+:root {
+  --paper: #f7f4ec;
+  --surface: #fffdf7;
+  --ink: #123a4a;
+  --muted: #3d5e69;
+  --sea: #7fcad1;
+  --land: #efe1bf;
+  --coast: #c9ad74;
+  --mark: #d9472a;
+  --line: #2f7d4f;
+  --rule: rgb(18 58 74 / 18%);
+  --tint: rgb(127 202 209 / 22%);
+  --shadow: rgb(18 58 74 / 14%);
+  --sans: "IBM Plex Sans", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, monospace;
+  --engraved: "Spectral SC", georgia, serif;
+
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #0d1f2a;
+    --surface: #132b3a;
+    --ink: #e8f1f2;
+    --muted: #a8c3c7;
+    --sea: #0b1a24;
+    --land: #1b3443;
+    --coast: #3f6b7a;
+    --mark: #ff8a6b;
+    --line: #3fb6b0;
+    --rule: rgb(232 241 242 / 16%);
+    --tint: rgb(63 182 176 / 16%);
+    --shadow: rgb(0 0 0 / 40%);
+
+    color-scheme: dark;
+  }
+}
+
+:root[data-theme="dark"] {
+  --paper: #0d1f2a;
+  --surface: #132b3a;
+  --ink: #e8f1f2;
+  --muted: #a8c3c7;
+  --sea: #0b1a24;
+  --land: #1b3443;
+  --coast: #3f6b7a;
+  --mark: #ff8a6b;
+  --line: #3fb6b0;
+  --rule: rgb(232 241 242 / 16%);
+  --tint: rgb(63 182 176 / 16%);
+  --shadow: rgb(0 0 0 / 40%);
+
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  /* The scrollbar's room is kept on every page, so nothing moves when one appears. */
+  scrollbar-gutter: stable;
+}
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+  background: var(--paper);
+  color: var(--ink);
+  font: 400 14px/1.45 var(--sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* The home page's header and tool fill the window; the footer is one scroll below. */
+.tool {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  height: 100vh;
+  height: 100dvh;
+}
+
+h1,
+h2,
+.region-name {
+  text-wrap: balance;
+}
+
+p,
+li {
+  text-wrap: pretty;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.icon {
+  display: block;
+  width: 16px;
+  height: 16px;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--mark);
+  outline-offset: -2px;
+}
+
+/* Header city search */
+/* A card's title takes focus when the card opens, so a screen reader announces the card and the
+   keyboard starts inside it. It is not a control, so it draws no focus ring (Xavier,
+   2026-12-06); the card's buttons and links keep theirs. */
+#card-title:focus {
+  outline: none;
+}
+
+.city-search {
+  position: relative;
+}
+
+.city-search input {
+  width: 220px;
+  padding: 7px 10px;
+  color: var(--ink);
+  background: var(--surface);
+  border: 1px solid var(--muted);
+  border-radius: 0;
+  font: 400 14px/1.2 var(--sans);
+}
+
+.city-search input::placeholder {
+  color: var(--muted);
+}
+
+.city-search input:focus-visible {
+  outline: 2px solid var(--mark);
+  outline-offset: -2px;
+}
+
+.combo-panel {
+  position: absolute;
+  top: calc(100% + 2px);
+  right: 0;
+  left: 0;
+  z-index: 30;
+  max-height: 320px;
+  overflow: auto;
+  background: var(--surface);
+  box-shadow:
+    0 0 0 1px var(--muted),
+    0 10px 24px -14px var(--shadow);
+}
+
+.combo-list {
+  margin: 0;
+  padding: 4px 0;
+  list-style: none;
+}
+
+.combo-list li {
+  display: grid;
+  padding: 6px 10px 6px 13px;
+  cursor: pointer;
+  font: 400 14px/1.3 var(--sans);
+}
+
+.combo-list .option-name {
+  font-weight: 500;
+}
+
+.combo-list .option-place {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+/* The highlighted option: a bar in the accent colour, not the tint alone, so it shows at 3:1. */
+.combo-list li[aria-selected="true"] {
+  background: var(--tint);
+  box-shadow: inset 3px 0 0 var(--mark);
+}
+
+.combo-list li[aria-selected="true"] .option-name {
+  font-weight: 700;
+}
+
+.combo-note {
+  margin: 0;
+  padding: 8px 10px 4px;
+  color: var(--muted);
+  font: 400 13px/1.3 var(--sans);
+}
+
+/* Header */
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px 14px;
+  border-bottom: 1px solid var(--ink);
+}
+
+h1 {
+  margin: 0;
+  font: 500 24px/1.1 var(--engraved);
+}
+
+.home-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.home-link:hover {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+
+/* About and not found: one reading column */
+.reading {
+  max-width: 64ch;
+  padding: 28px 20px 48px;
+}
+
+/* Main content takes focus after a page change only to move the reading point; the section a
+   link names shows where focus landed. */
+.home:focus,
+.reading:focus {
+  outline: none;
+}
+
+.reading h3:focus-visible {
+  outline: 2px solid var(--mark);
+  outline-offset: 4px;
+}
+
+.reading h2 {
+  margin: 0 0 4px;
+  font: 500 22px/1.2 var(--engraved);
+}
+
+.reading h3 {
+  margin: 28px 0 6px;
+  font: 500 17px/1.25 var(--engraved);
+  scroll-margin-top: 16px;
+}
+
+.reading p {
+  margin: 0 0 10px;
+  line-height: 1.6;
+}
+
+.reading a {
+  color: var(--ink);
+  text-decoration-color: var(--mark);
+  text-underline-offset: 3px;
+}
+
+/* About as a despatch (style C, Xavier, 2026-12-03): a sheet with a coral margin rule and file
+   tabs, a letterhead with the seal, and the last-updated date as a rubber stamp. */
+.despatch {
+  position: relative;
+  margin-top: 4px;
+  padding: 28px 26px 30px 82px;
+  background: var(--surface);
+  box-shadow:
+    0 1px 0 var(--rule),
+    0 8px 24px var(--shadow);
+}
+
+.despatch-margin {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 56px;
+  border-right: 1px solid var(--mark);
+}
+
+.file-tab {
+  position: absolute;
+  top: 24px;
+  left: 10px;
+  width: 36px;
+  color: var(--muted);
+  font: 500 10px var(--mono);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+}
+
+.file-tab-lower {
+  top: auto;
+  bottom: 24px;
+}
+
+.letterhead {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 8px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid var(--ink);
+}
+
+.letterhead h2 {
+  margin: 0;
+}
+
+.letterhead-meta {
+  margin: 2px 0 0;
+  color: var(--muted);
+  font: 400 11px var(--mono);
+  letter-spacing: 0.04em;
+}
+
+.seal {
+  flex: none;
+  width: 52px;
+  height: 52px;
+}
+
+.seal-lettering {
+  font: 500 15px var(--engraved);
+  text-transform: uppercase;
+}
+
+/* The stamp is the page's date line, pressed slightly askew at the letterhead's right. Its frame
+   is coral; its text stays ink, since coral on the sheet is under 4.5:1 for small text. */
+.reading .date-stamp {
+  margin: 0 0 0 auto;
+  padding: 6px 10px;
+  border: 2px solid var(--mark);
+  color: var(--ink);
+  font: 500 11px/1.3 var(--mono);
+  letter-spacing: 0.08em;
+  text-align: center;
+  text-transform: uppercase;
+  transform: rotate(-8deg);
+}
+
+.reading .date-stamp span {
+  display: block;
+  white-space: nowrap;
+}
+
+@media (max-width: 560px) {
+  .despatch {
+    padding: 22px 18px 24px 44px;
+  }
+
+  .despatch-margin {
+    width: 28px;
+  }
+
+  .file-tab {
+    display: none;
+  }
+
+  .letterhead {
+    flex-wrap: wrap;
+  }
+}
+
+.updated {
+  color: var(--muted);
+  font: 500 12px/1.5 var(--mono);
+}
+
+/* Footer */
+.site-footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 24px;
+  align-items: baseline;
+  padding: 18px 20px 24px;
+  border-top: 1px solid var(--ink);
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* The footer that ends the table, and the bar that sets the map's height, are for phones. */
+.table-pane > .site-footer,
+.home > .map-height-handle {
+  display: none;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+/* The corrections page's form: plain labelled fields on the despatch sheet, the colours and type
+   of the header's search box, and a Send button in the ink of the site's switches. */
+.correction-form {
+  display: grid;
+  gap: 16px;
+  margin-top: 8px;
+}
+
+.form-topic {
+  margin: 0;
+  padding: 8px 12px;
+  border-left: 3px solid var(--mark);
+  background: var(--tint);
+  font: 500 15px/1.4 var(--engraved);
+}
+
+.field {
+  display: grid;
+  gap: 4px;
+}
+
+.field label {
+  font: 500 14px/1.3 var(--sans);
+}
+
+.reading .field-hint {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.field input,
+.field textarea {
+  width: 100%;
+  padding: 8px 10px;
+  color: var(--ink);
+  background: var(--paper);
+  border: 1px solid var(--muted);
+  border-radius: 0;
+  font: 400 15px/1.4 var(--sans);
+}
+
+.field textarea {
+  resize: vertical;
+}
+
+/* A field the Worker refused: a heavier rule in the site's mark colour, and its error in ink
+   beneath it, so the change is not carried by colour alone. */
+.field [aria-invalid="true"] {
+  border: 2px solid var(--mark);
+}
+
+.reading .field-error,
+.reading .form-unavailable {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.45;
+}
+
+/* The spam-check warning stays on the page while empty, so screen readers announce it when it
+   fills; until then it takes back the form's gap above it, so it adds no space. */
+.reading .correction-form > .form-unavailable:empty {
+  margin-top: -16px;
+}
+
+/* The ring sits outside the border, so a refused field (whose border is already the mark
+   colour) still shows a change when it takes focus. */
+.field input:focus-visible,
+.field textarea:focus-visible {
+  outline: 2px solid var(--mark);
+  outline-offset: 2px;
+}
+
+.turnstile:focus-visible {
+  outline: 2px solid var(--mark);
+  outline-offset: 2px;
+}
+
+.turnstile:empty {
+  display: none;
+}
+
+.form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  align-items: center;
+}
+
+.form-actions button {
+  min-height: 40px;
+  padding: 0 22px;
+  color: var(--surface);
+  background: var(--ink);
+  border: 0;
+  font: 500 14px/1 var(--sans);
+  letter-spacing: 0.04em;
+  cursor: pointer;
+}
+
+.form-actions button[aria-disabled="true"] {
+  opacity: 0.55;
+  cursor: default;
+}
+
+.form-actions button:focus-visible {
+  outline: 2px solid var(--mark);
+  outline-offset: 2px;
+}
+
+.reading .form-status {
+  flex: 1 1 16em;
+  margin: 0;
+  font-size: 14px;
+}
+
+.reading .form-alternative {
+  margin: 0;
+  font-size: 14px;
+}
+
+.footer-links,
+.section-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 20px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.footer-links a,
+.section-links a {
+  color: var(--ink);
+  text-decoration-color: var(--rule);
+  text-underline-offset: 3px;
+}
+
+.footer-links a:hover,
+.section-links a:hover {
+  text-decoration-color: var(--mark);
+}
+
+.summary {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.status p {
+  padding: 20px;
+  color: var(--muted);
+}
+
+/* Stack toggles: option tiles stacked like cards. The front tile is the current setting and
+   the rest peek out behind it. Position and stacking are set inline and tweened from script
+   (linear, interruptible); only the label fades, also linearly. */
+.stack {
+  position: relative;
+  width: 40px;
+  height: 40px;
+  margin-right: 6px;
+  padding: 0;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+.stack .tile {
+  position: absolute;
+  inset: 0 6px 6px 0;
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  justify-content: center;
+  background: var(--surface);
+  color: var(--ink);
+  border: 1px solid var(--muted);
+  font: 500 12px/1 var(--mono);
+  will-change: transform;
+}
+
+.stack .tile > * {
+  opacity: 1;
+  transition: opacity 0.17s linear;
+}
+
+.stack .tile:not(.front) > * {
+  opacity: 0;
+}
+
+.stack:hover .tile.front {
+  background: var(--tint);
+}
+
+.stack:focus-visible {
+  outline: none;
+}
+
+.stack:focus-visible .tile.front {
+  outline: 2px solid var(--mark);
+  outline-offset: 2px;
+}
+
+/* Layout: table left, map right */
+.home {
+  display: grid;
+  grid-template-columns: minmax(0, var(--split, 50%)) auto minmax(0, 1fr);
+  min-height: 0;
+}
+
+.table-pane {
+  min-height: 0;
+  overflow: auto;
+}
+
+/* The table */
+.matrix {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+
+.matrix thead th {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  padding: 10px 2px 8px;
+  vertical-align: bottom;
+  background: var(--paper);
+  border-bottom: 1px solid var(--ink);
+  font-weight: 500;
+}
+
+/* Focus scrolls clear of the sticky header and city column (WCAG 2.4.11); sticky-edges.ts measures them. */
+.matrix tfoot :is(a, button, [tabindex]) {
+  scroll-margin-top: var(--head-h, 0px);
+}
+
+/* In the body it also clears the region heading pinned under the header. */
+.matrix tbody :is(a, button, [tabindex]) {
+  scroll-margin-top: calc(var(--head-h, 0px) + var(--region-h, 0px));
+}
+
+.matrix thead :is(a, button, [tabindex]) {
+  scroll-margin-left: var(--city-w, 0px);
+}
+
+.matrix thead th.corner {
+  left: 0;
+  z-index: 5;
+  padding-left: 16px;
+  text-align: left;
+  font: 500 12px var(--mono);
+  color: var(--muted);
+}
+
+.col-head {
+  position: relative;
+  display: grid;
+  place-items: end center;
+  width: 100%;
+  min-height: 24px;
+  padding: 4px 2px;
+  background: none;
+  border: 0;
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.col-tip {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  z-index: 5;
+  display: none;
+  padding: 4px 6px;
+  background: var(--ink);
+  color: var(--paper);
+  font: 500 12px/1.2 var(--sans);
+  white-space: nowrap;
+  transform: translateX(-50%);
+}
+
+.col-head:hover .col-tip,
+.col-head:focus-visible .col-tip {
+  display: block;
+}
+
+.col-head.tip-off .col-tip {
+  display: none;
+}
+
+/* Each header cell is sticky with its own stacking context, so a tip inside it can never rise
+   above the next flag's cell. The cell whose tip is showing is lifted above the other flags and
+   the pinned totals row (z-index 4, so the tip reads over the totals when the table is short)
+   but stays below the pinned City and Total headers (5), which keep covering what has scrolled
+   under them (Xavier, 2026-12-06). */
+.matrix thead th:has(.col-head:is(:hover, :focus-visible):not(.tip-off)) {
+  z-index: 4;
+}
+
+.matrix thead th:first-of-type + th .col-tip {
+  left: 0;
+  transform: none;
+}
+
+/* The last country's column, just before the pinned Total. */
+.matrix thead th:nth-last-of-type(2) .col-tip {
+  right: 0;
+  left: auto;
+  transform: none;
+}
+
+/* The open column is marked with a rule, so it never looks like keyboard focus. */
+.col-head[aria-pressed="true"] {
+  box-shadow: inset 0 -3px 0 var(--mark);
+}
+
+.col-head .flag {
+  display: block;
+  width: auto;
+  height: 14px;
+  box-shadow: 0 0 0 1px var(--rule);
+}
+
+.badge {
+  display: inline-grid;
+  place-items: center;
+  height: 14px;
+  padding: 0 3px;
+  border: 1px solid var(--ink);
+  font: 500 10px/1 var(--mono);
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+/* Full country names wrap onto a second line past 9em (about 18 characters), so the long ones
+   ("Saint Vincent and the Grenadines") do not make the header row tall. Each line starts flush
+   at the bottom edge, as single-line names do: the header cell centres text, and turned on its
+   side that would float wrapped lines up from the edge (Xavier, 2026-12-03). */
+.col-name {
+  max-inline-size: 9em;
+  text-align: start;
+  font: 500 12px/1.1 var(--sans);
+  text-wrap: balance;
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+}
+
+.matrix tbody th {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  padding: 0;
+  text-align: left;
+  background: var(--paper);
+  border-bottom: 1px solid var(--rule);
+  font-weight: 400;
+}
+
+.matrix td {
+  min-width: 28px;
+  height: 34px;
+  padding: 0 2px;
+  text-align: center;
+  border-bottom: 1px solid var(--rule);
+}
+
+.matrix tr.region th {
+  position: static;
+  padding: 18px 16px 6px;
+  border-bottom: 1px solid var(--ink);
+}
+
+/* Each region's heading pins under the header while its cities scroll, and the next region's
+   heading slides over it (approved moodboard); sticky-edges.ts pins them only when the pane has
+   room. Headings already passed stay pinned underneath, so the heading stays opaque: it takes no
+   hover tint. It shares the header's layer (2), above the city column (1); it sits just under
+   the header, so the two never overlap. */
+.matrix[data-regions="pinned"] tr.region th {
+  position: sticky;
+  top: var(--head-h, 0px);
+  left: auto;
+  z-index: 2;
+}
+
+/* The region's name holds at the left edge while the table scrolls sideways, as the City
+   column does (2026-12-03). */
+.region-label {
+  display: inline-block;
+  position: sticky;
+  left: 16px;
+}
+
+.region-name {
+  font: 500 15px/1.2 var(--engraved);
+}
+
+.region-count {
+  margin-left: 8px;
+  font: 400 12px var(--mono);
+  color: var(--muted);
+}
+
+/* The City column keeps the width its handle sets; long names and places wrap to fit it. */
+.matrix th.corner,
+.matrix tbody th[scope="row"],
+.matrix tfoot th {
+  width: var(--city-col, 120px);
+  min-width: var(--city-col, 120px);
+  max-width: var(--city-col, 120px);
+}
+
+/* The country always sits under the city's name, so the column stays narrow and the width goes
+   to the data (Xavier, 2026-12-04). */
+.city {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  width: 100%;
+  min-height: 34px;
+  padding: 6px 6px 6px 16px;
+  background: none;
+  border: 0;
+  color: var(--ink);
+  font: inherit;
+  text-align: left;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+
+.city b {
+  font-weight: 500;
+}
+
+.city span {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.matrix tbody tr:not(.region):hover th,
+.matrix tbody tr:hover td,
+.matrix tbody tr.active th,
+.matrix tbody tr.active td,
+.matrix th.col-on,
+.matrix col.col-on {
+  background-color: var(--tint);
+}
+
+/* Frozen cells lay the see-through tint over the page colour, so the cells scrolling under them
+   never show through. */
+.matrix tbody tr:hover th[scope="row"],
+.matrix tbody tr.active th[scope="row"],
+.matrix thead th.col-on {
+  background: linear-gradient(var(--tint), var(--tint)), var(--paper);
+}
+
+.matrix tbody tr.active .city b {
+  text-decoration: underline 2px var(--mark);
+  text-underline-offset: 3px;
+}
+
+.yes {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  background: var(--mark);
+  transform: rotate(45deg);
+}
+
+.matrix tfoot td,
+.matrix tfoot th {
+  padding: 10px 2px;
+  text-align: center;
+  border-top: 1px solid var(--ink);
+  font: 500 12px var(--mono);
+  color: var(--muted);
+}
+
+.matrix tfoot th {
+  left: 0;
+  padding-left: 16px;
+  text-align: left;
+}
+
+/* The totals stay in view (option C, Xavier, 2026-12-04): each city's count in a column pinned
+   to the right edge, each country's count in a row pinned to the bottom, the grand total where
+   they meet. Focus scrolls clear of both (sticky-edges.ts measures them). */
+.matrix tfoot :is(th, td) {
+  position: sticky;
+  bottom: 0;
+  z-index: 2;
+  background: var(--paper);
+}
+
+.matrix .total {
+  position: sticky;
+  right: 0;
+  z-index: 1;
+  min-width: 36px;
+  padding: 0 10px 0 6px;
+  background: var(--paper);
+  border-left: 1px solid var(--ink);
+  color: var(--ink);
+  font: 500 12px var(--mono);
+  text-align: right;
+}
+
+.matrix thead th.total {
+  z-index: 5;
+  padding-bottom: 12px;
+  color: var(--muted);
+}
+
+.matrix tfoot th[scope="row"],
+.matrix tfoot td.total {
+  z-index: 3;
+}
+
+.matrix tfoot td.total {
+  padding: 10px 10px 10px 6px;
+}
+
+.matrix tbody tr:hover td.total,
+.matrix tbody tr.active td.total {
+  background: linear-gradient(var(--tint), var(--tint)), var(--paper);
+}
+
+.matrix :is(tbody, thead) :is(a, button, [tabindex]) {
+  scroll-margin-right: var(--total-w, 0px);
+}
+
+.matrix tbody :is(a, button, [tabindex]) {
+  scroll-margin-bottom: var(--foot-h, 0px);
+}
+
+/* The map */
+.map-pane {
+  position: relative;
+  min-height: 0;
+  overflow: hidden;
+  background: var(--sea);
+}
+
+.map-status {
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+
+.map-status > [role="status"] {
+  color: var(--ink);
+  font: 500 12px var(--mono);
+  text-align: center;
+}
+
+.map-pane canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  cursor: grab;
+  touch-action: none;
+}
+
+.map-pane canvas:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: -2px;
+}
+
+.map-pane canvas.hot {
+  cursor: pointer;
+}
+
+.map-pane canvas:active {
+  cursor: grabbing;
+}
+
+.zoom-controls {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+  background: var(--surface);
+  box-shadow: 0 0 0 1px var(--rule);
+}
+
+.zoom-controls button {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  background: none;
+  border: 0;
+  color: var(--ink);
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.zoom-controls button + button {
+  border-top: 1px solid var(--rule);
+}
+
+.zoom-controls button:hover {
+  background: var(--tint);
+}
+
+.zoom-controls .turn-back {
+  position: relative;
+}
+
+/* The turn-back button's name, beside it on hover and on keyboard focus. It is part of the
+   button, so the pointer can move onto it (a transparent border bridges the gap), and Escape
+   hides it (WCAG 1.4.13). */
+.control-tip {
+  position: absolute;
+  top: 50%;
+  right: 100%;
+  display: none;
+  padding: 4px 8px;
+  border-right: 8px solid transparent;
+  background: var(--ink);
+  background-clip: padding-box;
+  color: var(--paper);
+  font: 500 12px/1.3 var(--sans);
+  white-space: nowrap;
+  transform: translateY(-50%);
+}
+
+.turn-back:focus-visible .control-tip {
+  display: block;
+}
+
+/* Only where a pointer can hover: on touch screens a tap would leave the tip stuck open. */
+@media (hover: hover) {
+  .turn-back:hover .control-tip {
+    display: block;
+  }
+}
+
+.turn-back.tip-off .control-tip {
+  display: none;
+}
+
+.map-reset {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 5;
+  min-height: 32px;
+  padding: 8px 10px;
+  background: var(--surface);
+  border: 0;
+  box-shadow: 0 0 0 1px var(--rule);
+  color: var(--ink);
+  font: 500 12px/1 var(--mono);
+  cursor: pointer;
+}
+
+/* The card hangs from its dot (round 3 moodboard), at 75% opacity, single column. */
+.card {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 4;
+  width: 300px;
+  max-width: calc(100% - 24px);
+  padding: 14px 16px 12px;
+  background: color-mix(in srgb, var(--surface) 75%, transparent);
+  color: var(--ink);
+  box-shadow:
+    0 0 0 1px var(--rule),
+    0 8px 24px -12px var(--shadow);
+  opacity: 0;
+  transform: translateY(6px) scale(0.97);
+  transform-origin: var(--origin-x, 50%) 100%;
+  transition:
+    opacity 0.18s cubic-bezier(0.23, 1, 0.32, 1),
+    transform 0.22s cubic-bezier(0.23, 1, 0.32, 1);
+  pointer-events: none;
+}
+
+.card.below {
+  transform: translateY(-6px) scale(0.97);
+  transform-origin: var(--origin-x, 50%) 0;
+}
+
+.card.docked {
+  top: 56px;
+  right: 12px;
+  left: auto;
+  transform-origin: 100% 0;
+}
+
+.card.open {
+  opacity: 1;
+  transform: none;
+  pointer-events: auto;
+}
+
+/* On the globe a new card waits, open but inert and unseen, until its lines land, so it does
+   not cover them as they draw; then it rises into place (Xavier, 2026-12-04). On phones it
+   rises from below the pane's foot, the way a minimised card comes back from its drawer. */
+.globe-pane .card.open.waiting {
+  opacity: 0;
+  transform: translateY(24px);
+  pointer-events: none;
+}
+
+.card-head {
+  display: flex;
+  gap: 12px;
+  align-items: start;
+  justify-content: space-between;
+}
+
+.card h2 {
+  margin: 0;
+  font: 500 20px/1.1 var(--engraved);
+}
+
+.card-sub {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.card-close {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  margin: -6px -8px 0 0;
+  background: none;
+  border: 0;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.card-close .icon {
+  width: 18px;
+  height: 18px;
+}
+
+.card-count {
+  margin: 10px 0 6px;
+  padding-top: 8px;
+  border-top: 1px solid var(--rule);
+  font: 500 12px var(--mono);
+  color: var(--muted);
+}
+
+.card ul {
+  display: grid;
+  gap: 2px;
+  max-height: 236px;
+  margin: 0;
+  padding: 0;
+  overflow: auto;
+  list-style: none;
+}
+
+.card li a {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  min-height: 30px;
+  margin: 0 -6px;
+  padding: 2px 6px;
+  color: inherit;
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.card li a:hover,
+.card li a:focus-visible {
+  background: var(--tint);
+}
+
+.card li a:hover .row-name,
+.card li a:focus-visible .row-name {
+  text-decoration: underline 2px var(--mark);
+  text-underline-offset: 3px;
+}
+
+/* A mission with no checked Google place: its name stands alone, and a quiet chip asks for a
+   location instead of linking to Google's guess (Xavier, 2026-12-04). */
+.card li.unmapped {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  min-height: 30px;
+  font-size: 13px;
+}
+
+.row-label {
+  display: flex;
+  flex: 1 1 auto;
+  gap: 8px;
+  align-items: center;
+  min-width: 0;
+}
+
+.card li a.suggest {
+  display: block;
+  flex: none;
+  min-height: 0;
+  margin: 0 0 0 auto;
+  padding: 1px 8px;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.6;
+  white-space: nowrap;
+}
+
+.card li a.suggest:hover,
+.card li a.suggest:focus-visible {
+  border-color: var(--mark);
+  background: var(--tint);
+  color: var(--ink);
+}
+
+.card li .flag {
+  flex: none;
+  width: auto;
+  height: 12px;
+  box-shadow: 0 0 0 1px var(--rule);
+}
+
+.out {
+  flex: none;
+  width: 14px;
+  height: 14px;
+  margin-left: auto;
+  color: var(--muted);
+}
+
+.card li a:hover .out,
+.card li a:focus-visible .out {
+  color: var(--mark);
+}
+
+.maps-preview {
+  display: flex;
+  gap: 8px;
+  align-items: start;
+  min-height: 2.8em;
+  margin: 10px 0 0;
+  padding-top: 8px;
+  border-top: 1px solid var(--rule);
+  font-size: 12px;
+  line-height: 1.4;
+  color: var(--muted);
+}
+
+.maps-preview b {
+  color: var(--ink);
+  font-weight: 500;
+}
+
+.pin {
+  flex: none;
+  width: 14px;
+  height: 14px;
+  margin-top: 1px;
+  color: var(--mark);
+}
+
+.country-title {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.country-title .flag {
+  width: auto;
+  height: 16px;
+  box-shadow: 0 0 0 1px var(--rule);
+}
+
+.card .city-list {
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1px solid var(--rule);
+}
+
+.city-row {
+  display: flex;
+  gap: 8px;
+  align-items: baseline;
+  width: 100%;
+  min-height: 28px;
+  margin: 0 -6px;
+  padding: 2px 6px;
+  background: none;
+  border: 0;
+  color: inherit;
+  font: inherit;
+  font-size: 13px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.city-row small {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.city-row:hover,
+.city-row:focus-visible {
+  background: var(--tint);
+}
+
+.city-row:hover span,
+.city-row:focus-visible span {
+  text-decoration: underline 2px var(--mark);
+  text-underline-offset: 3px;
+}
+
+/* The card list's own scroll bar, so it shows on every system. Faint at rest, full on hover. */
+.scroll-box {
+  position: relative;
+}
+
+.card .scroll-box ul {
+  padding-right: 14px;
+  scrollbar-width: none;
+}
+
+.card .scroll-box ul::-webkit-scrollbar {
+  display: none;
+}
+
+.scroll-track {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 8px;
+  border-radius: 4px;
+  background: color-mix(in srgb, var(--muted) 10%, transparent);
+  opacity: 0.35;
+  transition: opacity 0.2s ease;
+  cursor: pointer;
+}
+
+.scroll-track[hidden] {
+  display: none;
+}
+
+.card:hover .scroll-track,
+.card:focus-within .scroll-track,
+.scroll-track:has(.held) {
+  opacity: 1;
+}
+
+.scroll-thumb {
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  border-radius: 4px;
+  background: var(--muted);
+  cursor: grab;
+  touch-action: none;
+}
+
+.scroll-thumb.held {
+  cursor: grabbing;
+}
+
+/* The globe, in the map's place when the header's switch picks it. */
+/* Clipped rather than hidden, so focus moving to the card's drawer while it rises never
+   scrolls the pane's contents. */
+.globe-pane {
+  overflow: clip;
+  background: var(--paper);
+}
+
+.globe-pane canvas {
+  position: absolute;
+  inset: 0;
+}
+
+.globe-pane canvas:active {
+  cursor: grabbing;
+}
+
+.pane-status {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  margin: 0;
+  padding: 24px;
+  color: var(--ink);
+  font: 500 12px var(--mono);
+  text-align: center;
+}
+
+.globe-note {
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+  z-index: 3;
+  max-width: min(320px, calc(100% - 80px));
+  margin: 0;
+  padding: 6px 8px;
+  background: var(--surface);
+  box-shadow: 0 0 0 1px var(--rule);
+  color: var(--ink);
+  font: 400 12px/1.4 var(--sans);
+}
+
+/* The handles that resize the table beside the map, and the City column. */
+.resize-handle {
+  position: relative;
+  z-index: 3;
+  /* A 24 px target (WCAG 2.5.8) that takes no room: it overlaps the map side only, so the
+     table's scrollbar, just left of the line, stays free. */
+  width: 24px;
+  margin: 0 -24px 0 0;
+  cursor: col-resize;
+  touch-action: none;
+}
+
+.resize-handle::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 1px;
+  background: var(--rule);
+}
+
+.resize-handle:hover::after,
+.resize-handle:focus-visible::after {
+  width: 3px;
+  background: var(--mark);
+}
+
+.resize-handle:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: -2px;
+}
+
+/* The City column's handle sits wholly inside its header cell, its line on the cell's edge. */
+.matrix .corner .resize-handle {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  margin: 0;
+}
+
+.matrix .corner .resize-handle::after {
+  left: auto;
+  right: 0;
+}
+
+.home-switches {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+/* The app's tools (search and home switches). Away from home they slide right, behind the page
+   switch, as their track folds to nothing: the row keeps its left edge on the track's left
+   edge, which moves right while the right edge holds by the page switch, and the overflow past
+   that edge is clipped. A linear 340 ms move, as the stack toggles (Xavier, 2026-12-02). The
+   search's suggestions still drop below. */
+.app-tools {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  overflow-x: clip;
+  transition:
+    grid-template-columns 0.34s linear,
+    margin-right 0.34s linear;
+}
+
+/* Folded, it also gives back the gap before the page switch. */
+.app-tools.folded {
+  grid-template-columns: minmax(0, 0fr);
+  margin-right: -8px;
+}
+
+.app-tools-row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  width: max-content;
+}
+
+/* The card minimises into a drawer along the pane's flat foot (option B, Xavier, 2026-12-03;
+   the flat map too, 2026-12-04; wider screens too, 2026-12-05): the card slides down out of
+   view, the drawer rises in its place, and the zoom buttons step up above it. The minimise button sits beside the X. */
+.map-pane .card-min {
+  position: absolute;
+  top: 8px;
+  right: 40px;
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  background: none;
+  border: 0;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.map-pane .card-min .icon {
+  width: 18px;
+  height: 18px;
+}
+
+.map-pane .card .card-close {
+  margin-left: 28px;
+}
+
+.map-pane .card.open.minimised {
+  visibility: hidden;
+  opacity: 0;
+  transform: translateY(calc(100% + 16px));
+  pointer-events: none;
+  transition:
+    opacity 0.22s cubic-bezier(0.23, 1, 0.32, 1),
+    transform 0.22s cubic-bezier(0.23, 1, 0.32, 1),
+    visibility 0s linear 0.22s;
+}
+
+.map-pane .card-drawer {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 4;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  height: 44px;
+  padding: 8px 14px 0;
+  background: var(--surface);
+  border: 0;
+  box-shadow:
+    0 -1px 0 var(--rule),
+    0 -6px 16px -10px var(--shadow);
+  color: var(--ink);
+  font: 400 13px var(--sans);
+  text-align: left;
+  cursor: pointer;
+  transition: transform 0.22s cubic-bezier(0.23, 1, 0.32, 1);
+
+  @starting-style {
+    transform: translateY(100%);
+  }
+}
+
+.card-drawer .grab {
+  position: absolute;
+  top: 5px;
+  left: 50%;
+  width: 32px;
+  height: 3px;
+  margin-left: -16px;
+  background: var(--muted);
+  opacity: 0.5;
+}
+
+.card-drawer span:not(.visually-hidden) {
+  flex: 1;
+  overflow: hidden;
+  color: var(--muted);
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.card-drawer b {
+  color: var(--ink);
+  font: 500 15px var(--engraved);
+}
+
+.map-pane:has(.card.minimised) :is(.zoom-controls, .globe-note) {
+  bottom: 56px;
+}
+
+/* Phone and small tablet: the map on top, the table below, the card a bottom sheet. Keep the
+   width in step with PHONE_QUERY in src/ui/map/map-controller.ts. */
+@media (max-width: 820px) {
+  /* Layout E (Xavier, 2026-12-06): the page fills the screen and does not scroll, so neither
+     the map nor the table can trap it. The map sits on top at a height the bar under it sets
+     (a share of the screen, so it holds still while the title folds), and the table fills the
+     rest with its header and totals pinned. The footer ends the table instead of the page. */
+  .tool {
+    height: 100vh;
+    height: 100svh;
+  }
+
+  #app:has(> .tool) > .site-footer {
+    display: none;
+  }
+
+  /* It holds at the pane's left edge, so the table's sideways scroll never hides it. */
+  .table-pane > .site-footer {
+    position: sticky;
+    left: 0;
+    display: flex;
+  }
+
+  .home {
+    grid-template-columns: 1fr;
+    grid-template-rows: var(--map-h, 34svh) 24px minmax(0, 1fr);
+  }
+
+  .home > .map-pane {
+    order: -2;
+  }
+
+  .table-pane {
+    border-right: 0;
+  }
+
+  .home > .map-height-handle {
+    display: block;
+    order: -1;
+    width: auto;
+    height: 24px;
+    margin: 0;
+    background: var(--surface);
+    border-top: 1px solid var(--ink);
+    border-bottom: 1px solid var(--rule);
+    cursor: row-resize;
+  }
+
+  /* A grip in the middle of the bar; it widens and turns coral on hover and focus. */
+  .home > .map-height-handle::after {
+    top: 10px;
+    bottom: auto;
+    left: 50%;
+    width: 36px;
+    height: 3px;
+    margin-left: -18px;
+    background: var(--muted);
+  }
+
+  .home > .map-height-handle:is(:hover, :focus-visible)::after {
+    width: 48px;
+    margin-left: -24px;
+    background: var(--mark);
+  }
+
+  /* The title folds away while the table is scrolled down and comes back at its top: its grid
+     row closes (1fr to 0fr) as it fades and slides up, all on one curve. Only the table grows,
+     so the map never resizes mid-fold. */
+  .tool .site-header {
+    display: grid;
+    grid-template-rows: 1fr auto;
+    min-width: 0;
+    transition:
+      grid-template-rows 0.32s cubic-bezier(0.23, 1, 0.32, 1),
+      row-gap 0.32s cubic-bezier(0.23, 1, 0.32, 1),
+      padding 0.32s cubic-bezier(0.23, 1, 0.32, 1);
+  }
+
+  .tool .site-header > div:first-child {
+    min-width: 0;
+    min-height: 0;
+    overflow: hidden;
+    transition:
+      opacity 0.2s linear,
+      transform 0.32s cubic-bezier(0.23, 1, 0.32, 1);
+  }
+
+  .card,
+  .card.docked {
+    top: auto;
+    right: 12px;
+    bottom: 12px;
+    left: 12px;
+    width: auto;
+    max-width: none;
+    max-height: 60%;
+    overflow: auto;
+  }
+
+  .globe-pane .card.open.waiting {
+    transform: translateY(calc(100% + 16px));
+  }
+
+  .map-pane:not(.globe-pane):has(.card.open:not(.minimised)) .zoom-controls {
+    display: none;
+  }
+
+  /* On the globe the turn-back button stays while a card is open, moved above the sheet,
+     since that is when there is something to turn back to. */
+  .globe-pane:has(.card.open:not(.minimised)) .zoom-controls {
+    top: 12px;
+    bottom: auto;
+  }
+
+  .globe-pane:has(.card.open:not(.minimised)) .zoom-step {
+    display: none;
+  }
+
+  /* On the flat map the zoom buttons lie in a row above the drawer, so on a short landscape
+     pane they stay clear of the Caribbean button at the top. */
+  .map-pane:not(.globe-pane):has(.card.minimised) .zoom-controls {
+    flex-direction: row;
+  }
+
+  .map-pane:not(.globe-pane):has(.card.minimised) .zoom-controls button + button {
+    border-top: 0;
+    border-left: 1px solid var(--rule);
+  }
+
+  .home > .split-handle,
+  .matrix .corner .resize-handle {
+    display: none;
+  }
+
+  /* The search and all five buttons keep one line under the title (Xavier, 2026-12-03): the
+     buttons close up (no stack margins, 4px gaps) and the search gives up width to fit, from
+     220px down to 56px, growing steadily with the screen. 260px is what the line spends besides
+     the search: the header's 20px sides, five 40px buttons and five 4px gaps. Away from home
+     the search and the home switches slide behind the About switch as on wider screens. */
+  .tools {
+    flex: 1 0 100%;
+    flex-wrap: nowrap;
+    justify-content: flex-end;
+  }
+
+  .tools,
+  .app-tools-row,
+  .home-switches {
+    gap: 4px;
+  }
+
+  .tools .stack {
+    margin-right: 0;
+  }
+
+  .app-tools.folded {
+    margin-right: -4px;
+  }
+
+  /* On home the search takes the line's free width from the left, and the buttons keep to the
+     right edge (Xavier, 2026-12-06). The grow eases off with the fold, and the row keeps the
+     width it had, so the search slides behind the About switch whole instead of squashing. */
+  .app-tools {
+    flex: 0 1 auto;
+    transition:
+      grid-template-columns 0.34s linear,
+      margin-right 0.34s linear,
+      flex-grow 0.34s linear;
+  }
+
+  .app-tools:not(.folded) {
+    flex-grow: 1;
+  }
+
+  .app-tools-row {
+    width: var(--tools-row-w, 100%);
+  }
+
+  .app-tools-row .city-search {
+    flex: 1 1 auto;
+    min-width: 56px;
+  }
+
+  .city-search input {
+    width: 100%;
+    padding-inline: 8px;
+  }
+
+  /* The suggestions open wider than the narrowed search, across the row of the three home
+     buttons beside it (132px: three 40px buttons and three 4px gaps); further would be clipped
+     by the tools' fold. */
+  .combo-panel {
+    right: auto;
+    width: min(320px, calc(100% + 132px));
+  }
+}
+
+/* The map and globe swap with an iris from the pane's top right (src/ui/view-swap.ts). Only
+   the pane takes part: the rest of the page changes at once, so the header's own switches keep
+   their tween. */
+.home > .map-pane {
+  view-transition-name: view-pane;
+}
+
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+}
+
+/* The old view holds still under the opening circle (no cross-fade blend). */
+::view-transition-old(view-pane),
+::view-transition-new(view-pane) {
+  mix-blend-mode: normal;
+}
+
+::view-transition-old(view-pane) {
+  animation: none;
+  opacity: 1;
+}
+
+::view-transition-new(view-pane) {
+  animation: iris-open 0.52s cubic-bezier(0.32, 0.72, 0, 1);
+}
+
+@keyframes iris-open {
+  from {
+    clip-path: circle(0% at 100% 0%);
+  }
+
+  to {
+    clip-path: circle(150% at 100% 0%);
+  }
+}
+
+/* A screen too short to fit the title, the map and a useful table (a phone held sideways, or a
+   desktop zoomed to 400%) keeps the page scrolling as before: the table scrolls within at most
+   a screen's height, the title stays, and the footer is under the page. */
+@media (max-width: 820px) and (max-height: 479px) {
+  .tool {
+    height: auto;
+  }
+
+  #app:has(> .tool) > .site-footer {
+    display: flex;
+  }
+
+  .table-pane > .site-footer {
+    display: none;
+  }
+
+  .home {
+    grid-template-rows: var(--map-h, 34svh) 24px auto;
+  }
+
+  .table-pane {
+    max-height: 100svh;
+  }
+}
+
+/* The title folds away while the table is scrolled down, on phones tall enough for the page not
+   to scroll (Xavier, 2026-12-06, layout E); focus inside it brings it back. */
+@media (max-width: 820px) and (min-height: 480px) {
+  .tool.title-folded .site-header:not(:has(> div:first-child:focus-within)) {
+    grid-template-rows: 0fr auto;
+    row-gap: 0;
+    padding-top: 10px;
+    padding-bottom: 10px;
+  }
+
+  .tool.title-folded .site-header:not(:has(> div:first-child:focus-within)) > div:first-child {
+    opacity: 0;
+    transform: translateY(-12px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tool .site-header,
+  .tool .site-header > div:first-child,
+  .app-tools,
+  .card,
+  .map-pane .card.open.minimised,
+  .map-pane .card-drawer,
+  .scroll-track,
+  .stack .tile > *,
+  .zoom-controls button {
+    transition: none;
+  }
+}

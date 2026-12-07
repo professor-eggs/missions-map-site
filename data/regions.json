@@ -1,0 +1,9 @@
+[
+  { "id": "north-america", "name": "North America" },
+  { "id": "caribbean", "name": "Caribbean" },
+  { "id": "latin-america", "name": "Latin America" },
+  { "id": "europe", "name": "Europe" },
+  { "id": "asia-pacific", "name": "Asia-Pacific" },
+  { "id": "africa", "name": "Africa" },
+  { "id": "middle-east", "name": "Middle East" }
+]

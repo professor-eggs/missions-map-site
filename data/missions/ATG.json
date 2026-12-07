@@ -1,0 +1,324 @@
+{
+  "missions": [
+    {
+      "city_id": "ae-abu-dhabi",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJXftQQwBnXj4R5CXqEdAIIms",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://foreignaffairs.gov.ag/pdf/Statement_Opening_of_UAE_Embassy.pdf",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://foreignaffairs.gov.ag/consulates.php",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJXftQQwBnXj4R5CXqEdAIIms&query_place_id=ChIJXftQQwBnXj4R5CXqEdAIIms",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "ca-toronto",
+      "mission_type": "consulate_general",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJnYFS8U8zK4gRstx6Kd3Tua0",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://foreignaffairs.gov.ag/consulates.php",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://w05.international.gc.ca/Protocol-Protocole/Consular-Consulats.aspx?lang=eng",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJnYFS8U8zK4gRstx6Kd3Tua0&query_place_id=ChIJnYFS8U8zK4gRstx6Kd3Tua0",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "ch-geneva",
+      "mission_type": "permanent_mission",
+      "status": "temporarily_closed",
+      "confidence": "likely",
+      "joint_mission": null,
+      "google_place_id": null,
+      "verified_at": "2026-12-01",
+      "evidence": [
+        {
+          "url": "https://www.ungeneva.org/en/blue-book/missions/member-states/antigua-and-barbuda",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Antigua_and_Barbuda",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://ungeneva.org/en/news-media/presentation-of-credentials/2022/10/new-permanent-representative-antigua-and-barbuda",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://lepetitjournal.com/expat-pratique/patrimoine/antigua-et-barbuda-renforce-sa-presence-diplomatique-multilaterale-en-europe-356608",
+          "kind": "news",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "cn-beijing",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "likely",
+      "joint_mission": null,
+      "google_place_id": null,
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://caribbeantoday.com/sections/politics/antigua-and-barbuda-opens-first-embassy-in-china",
+          "kind": "news",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Antigua_and_Barbuda",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "cu-havana",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "likely",
+      "joint_mission": null,
+      "google_place_id": null,
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://foreignaffairs.gov.ag/consulates.php",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://cubaminrex.cu/es/listado-del-cuerpo-diplomatico-acreditado-en-cuba",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "es-madrid",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJ3R6qxYQpQg0RpYCjnGvAU6A",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://foreignaffairs.gov.ag/consulates.php",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJ3R6qxYQpQg0RpYCjnGvAU6A&query_place_id=ChIJ3R6qxYQpQg0RpYCjnGvAU6A",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "fr-paris",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "likely",
+      "joint_mission": null,
+      "google_place_id": null,
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://foreignaffairs.gov.ag/consulates.php",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "gb-london",
+      "mission_type": "high_commission",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJWdfji9IadkgRvrEH8XONBYA",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://assets.publishing.service.gov.uk/media/6af468b6a4004bdbe54e54ee/LONDON_DIPLOMATIC_LIST_-__NOVEMBER_2026.odt",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://foreignaffairs.gov.ag/consulates.php",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJWdfji9IadkgRvrEH8XONBYA&query_place_id=ChIJWdfji9IadkgRvrEH8XONBYA",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "gr-athens",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "likely",
+      "joint_mission": null,
+      "google_place_id": null,
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://foreignaffairs.gov.ag/consulates.php",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "jo-amman",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJHUtLZpihHBUR1qwDnDiufU8",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://foreignaffairs.gov.ag/consulates.php",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJHUtLZpihHBUR1qwDnDiufU8&query_place_id=ChIJHUtLZpihHBUR1qwDnDiufU8",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "lb-beirut",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJS05JLasXHxURY0AVHVuKjFU",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://foreignaffairs.gov.ag/consulates.php",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJS05JLasXHxURY0AVHVuKjFU&query_place_id=ChIJS05JLasXHxURY0AVHVuKjFU",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "us-miami",
+      "mission_type": "consulate_general",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJw9WK0Z222YgRwy5ZI2RDr7o",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://foreignaffairs.gov.ag/consulates.php",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://files.floridados.gov/media/709387/consular-corps-directory-updated-august-2025.pdf",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJw9WK0Z222YgRwy5ZI2RDr7o&query_place_id=ChIJw9WK0Z222YgRwy5ZI2RDr7o",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "us-new-york",
+      "mission_type": "permanent_mission",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJraq6fB1ZwokR5nrn5ZwN04I",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://www.un.org/dgacm/sites/www.un.org.dgacm/files/Documents_Protocol/headsofmissions.pdf",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://foreignaffairs.gov.ag/consulates.php",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJraq6fB1ZwokR5nrn5ZwN04I&query_place_id=ChIJraq6fB1ZwokR5nrn5ZwN04I",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "us-washington-d-c",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJfzOrG-LJt4kR5-hhJU2X1tQ",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://foreignaffairs.gov.ag/consulates.php",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJfzOrG-LJt4kR5-hhJU2X1tQ&query_place_id=ChIJfzOrG-LJt4kR5-hhJU2X1tQ",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    }
+  ],
+  "source_id": "ATG"
+}

@@ -1,0 +1,2109 @@
+[
+  {
+    "source_id": "ATG",
+    "country_iso3": "BEL",
+    "city_name": "Brussels",
+    "claimed_type": "embassy",
+    "origin": "verification",
+    "reason": "restructured",
+    "google_place_id": null,
+    "checked_at": "2026-12-01",
+    "evidence": [
+      {
+        "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Antigua_and_Barbuda",
+        "kind": "ministry_list",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://oecs.int/en/embassies-of-the-eastern-caribbean-states-and-missions-to-the-european-union",
+        "kind": "other",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "ATG",
+    "country_iso3": "KWT",
+    "city_name": "Kuwait City",
+    "claimed_type": "unspecified",
+    "origin": "scan",
+    "reason": "non_resident",
+    "google_place_id": null,
+    "checked_at": "2026-11-30",
+    "evidence": [
+      { "url": "https://timeskuwait.com/?p=23708", "kind": "news", "checked_at": "2026-11-30" },
+      {
+        "url": "https://www.aljarida.com/article/146332",
+        "kind": "news",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Kuwait",
+        "kind": "other",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "ATG",
+    "country_iso3": "MAR",
+    "city_name": "Rabat",
+    "claimed_type": "embassy",
+    "origin": "verification",
+    "reason": "restructured",
+    "google_place_id": "ChIJJbpHmvcVpw0RKNZMxW_pDVQ",
+    "checked_at": "2026-12-01",
+    "evidence": [
+      {
+        "url": "https://oecs.int/en/the-embassies-of-the-eastern-caribbean-states-to-the-kingdom-of-morocco",
+        "kind": "other",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJJbpHmvcVpw0RKNZMxW_pDVQ&query_place_id=ChIJJbpHmvcVpw0RKNZMxW_pDVQ",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://www.nevispages.com/amp/ambassador-of-the-eastern-caribbean-states-presents-letters-of-credence-to-his-majesty-king-mohammed-vi-of-morocco/",
+        "kind": "news",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://www.sknis.gov.kn/2023/05/09/ambassador-queeley-working-to-advance-cooperation-between-st-kitts-and-nevis-and-the-rest-of-the-oecs-with-the-kingdom-of-morocco",
+        "kind": "news",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "BHS",
+    "country_iso3": "ARG",
+    "city_name": "Buenos Aires",
+    "claimed_type": "consulate",
+    "origin": "google",
+    "reason": "honorary",
+    "google_place_id": "ChIJ8e_IybDKvJURbkgg64erpVg",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJ8e_IybDKvJURbkgg64erpVg&query_place_id=ChIJ8e_IybDKvJURbkgg64erpVg",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      { "url": "https://mofa.gov.bs/?p=4274", "kind": "ministry_list", "checked_at": "2026-11-30" }
+    ]
+  },
+  {
+    "source_id": "BHS",
+    "country_iso3": "AUS",
+    "city_name": "Sydney",
+    "claimed_type": "consulate",
+    "origin": "google",
+    "reason": "honorary",
+    "google_place_id": "ChIJv7BtVkeuEmsRml2VAlMJ4K8",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJv7BtVkeuEmsRml2VAlMJ4K8&query_place_id=ChIJv7BtVkeuEmsRml2VAlMJ4K8",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      { "url": "https://mofa.gov.bs/?p=4274", "kind": "ministry_list", "checked_at": "2026-11-30" }
+    ]
+  },
+  {
+    "source_id": "BHS",
+    "country_iso3": "DOM",
+    "city_name": "Santo Domingo",
+    "claimed_type": "consulate",
+    "origin": "google",
+    "reason": "honorary",
+    "google_place_id": "ChIJzwatxdCJr44Rj9qrO7Icx50",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJzwatxdCJr44Rj9qrO7Icx50&query_place_id=ChIJzwatxdCJr44Rj9qrO7Icx50",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      { "url": "https://mofa.gov.bs/?p=4274", "kind": "ministry_list", "checked_at": "2026-11-30" }
+    ]
+  },
+  {
+    "source_id": "BHS",
+    "country_iso3": "ITA",
+    "city_name": "Rome",
+    "claimed_type": "consulate",
+    "origin": "google",
+    "reason": "closed",
+    "google_place_id": "ChIJ8WycQEZgLxMRQJfLRtE1xOU",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJ8WycQEZgLxMRQJfLRtE1xOU&query_place_id=ChIJ8WycQEZgLxMRQJfLRtE1xOU",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://www.esteri.it/wp-content/uploads/2026/07/LDC_200726.docx",
+        "kind": "host_list",
+        "checked_at": "2026-11-30"
+      },
+      { "url": "https://mofa.gov.bs/?p=4274", "kind": "ministry_list", "checked_at": "2026-11-30" }
+    ]
+  },
+  {
+    "source_id": "BHS",
+    "country_iso3": "JAM",
+    "city_name": "Kingston",
+    "claimed_type": "consulate",
+    "origin": "verification",
+    "reason": "honorary",
+    "google_place_id": "ChIJ4QMhx98-244Rux5AoK4jiLs",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJ4QMhx98-244Rux5AoK4jiLs&query_place_id=ChIJ4QMhx98-244Rux5AoK4jiLs",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://mfaft.gov.jm/site/wp-content/uploads/2019/03/Consular-Posts-in-Jamaica-Rev.-July-2024.pdf",
+        "kind": "ministry_list",
+        "checked_at": "2026-11-30"
+      },
+      { "url": "https://mofa.gov.bs/?p=4274", "kind": "ministry_list", "checked_at": "2026-11-30" }
+    ]
+  },
+  {
+    "source_id": "BHS",
+    "country_iso3": "KEN",
+    "city_name": "Nairobi",
+    "claimed_type": "embassy",
+    "origin": "google",
+    "reason": "not_a_mission",
+    "google_place_id": "ChIJIRhVB4YRLxgRhJ1ATR2HQQk",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJIRhVB4YRLxgRhJ1ATR2HQQk&query_place_id=ChIJIRhVB4YRLxgRhJ1ATR2HQQk",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      { "url": "https://mofa.gov.bs/?p=4274", "kind": "ministry_list", "checked_at": "2026-11-30" },
+      {
+        "url": "https://mofa.gov.bs/?p=233506",
+        "kind": "ministry_list",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "BLZ",
+    "country_iso3": "ARE",
+    "city_name": "Abu Dhabi",
+    "claimed_type": "embassy",
+    "origin": "google",
+    "reason": "closed",
+    "google_place_id": "ChIJr3KjQZ9oXj4RWybjjzkI5jg",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJr3KjQZ9oXj4RWybjjzkI5jg&query_place_id=ChIJr3KjQZ9oXj4RWybjjzkI5jg",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://mfa.gov.bz/wp-json/wp/v2/overseas",
+        "kind": "ministry_list",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://www.mofa.gov.ae/en/MediaHub/News/2025/11/9/9-11-2025-UAE-Belize",
+        "kind": "ministry_list",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "BLZ",
+    "country_iso3": "AUT",
+    "city_name": "Vienna",
+    "claimed_type": "embassy",
+    "origin": "google",
+    "reason": "closed",
+    "google_place_id": "ChIJWbbdRKAHbUcRzTXfMYSwgbA",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJWbbdRKAHbUcRzTXfMYSwgbA&query_place_id=ChIJWbbdRKAHbUcRzTXfMYSwgbA",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://www.bmeia.gv.at/fileadmin/user_upload/oracle/gesamtliste_en.pdf",
+        "kind": "host_list",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://www.bmeia.gv.at/fileadmin/user_upload/oracle/konsulliste_de.pdf",
+        "kind": "host_list",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://digitallibrary.un.org/record/4025430/files/Bluebook%28UNOV%29_2023-10-29.pdf",
+        "kind": "host_list",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://www.ris.bka.gv.at/Dokumente/BgblPdf/2002_205_3/2002_205_3.pdf",
+        "kind": "other",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "BLZ",
+    "country_iso3": "BGD",
+    "city_name": "Dhaka",
+    "claimed_type": "consulate",
+    "origin": "google",
+    "reason": "honorary",
+    "google_place_id": "ChIJ4ZlitRG5VTcRGnOWRTfUgUQ",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJ4ZlitRG5VTcRGnOWRTfUgUQ&query_place_id=ChIJ4ZlitRG5VTcRGnOWRTfUgUQ",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://bangladeshpost.net/posts/new-honorary-consul-for-belize-in-bangladesh-55363",
+        "kind": "news",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "BLZ",
+    "country_iso3": "CAN",
+    "city_name": "Calgary",
+    "claimed_type": "consulate",
+    "origin": "google",
+    "reason": "honorary",
+    "google_place_id": "ChIJ5zXabedvcVMRFeeEDd9x2Wc",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJ5zXabedvcVMRFeeEDd9x2Wc&query_place_id=ChIJ5zXabedvcVMRFeeEDd9x2Wc",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://mfa.gov.bz/overseas/canada/",
+        "kind": "ministry_list",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "BLZ",
+    "country_iso3": "CAN",
+    "city_name": "Ottawa",
+    "claimed_type": "unspecified",
+    "origin": "scan",
+    "reason": "non_resident",
+    "google_place_id": "ChIJC3VQ9VMEzkwRgiVk3wHApVc",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://w05.international.gc.ca/Protocol-Protocole/Heads-Chefs.aspx?lang=eng",
+        "kind": "host_list",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJC3VQ9VMEzkwRgiVk3wHApVc&query_place_id=ChIJC3VQ9VMEzkwRgiVk3wHApVc",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "BLZ",
+    "country_iso3": "CRI",
+    "city_name": "San José",
+    "claimed_type": "consulate",
+    "origin": "google",
+    "reason": "honorary",
+    "google_place_id": "ChIJeW638ankoI8RHPqeuO26SKU",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJeW638ankoI8RHPqeuO26SKU&query_place_id=ChIJeW638ankoI8RHPqeuO26SKU",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://mfa.gov.bz/overseas/costa-rica/",
+        "kind": "ministry_list",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "BLZ",
+    "country_iso3": "CYP",
+    "city_name": "Nicosia",
+    "claimed_type": "consulate",
+    "origin": "google",
+    "reason": "honorary",
+    "google_place_id": "ChIJRbSTra0Q3hQRSPjJ0nvaMCI",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJRbSTra0Q3hQRSPjJ0nvaMCI&query_place_id=ChIJRbSTra0Q3hQRSPjJ0nvaMCI",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://embassy-finder.com/belize_in_nicosia_cyprus",
+        "kind": "other",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "BLZ",
+    "country_iso3": "DEU",
+    "city_name": "Groß-Gerau",
+    "claimed_type": "consulate",
+    "origin": "google",
+    "reason": "honorary",
+    "google_place_id": "ChIJ9Q5mjZudvUcRQJGlcF-ZVoo",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJ9Q5mjZudvUcRQJGlcF-ZVoo&query_place_id=ChIJ9Q5mjZudvUcRQJGlcF-ZVoo",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://mfa.gov.bz/overseas/germany/",
+        "kind": "ministry_list",
+        "checked_at": "2026-11-30"
+      },
+      { "url": "https://www.consulate-info.com/", "kind": "other", "checked_at": "2026-11-30" }
+    ]
+  },
+  {
+    "source_id": "BLZ",
+    "country_iso3": "DNK",
+    "city_name": "Copenhagen",
+    "claimed_type": "consulate",
+    "origin": "google",
+    "reason": "honorary",
+    "google_place_id": "ChIJTa1C6A1TUkYRnVhw7_8qNP4",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJTa1C6A1TUkYRnVhw7_8qNP4&query_place_id=ChIJTa1C6A1TUkYRnVhw7_8qNP4",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://mfa.gov.bz/overseas/denmark/",
+        "kind": "ministry_list",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "BLZ",
+    "country_iso3": "ECU",
+    "city_name": "Quito",
+    "claimed_type": "embassy",
+    "origin": "google",
+    "reason": "honorary",
+    "google_place_id": "ChIJbX1_b4Oa1ZERxXZStpYBo20",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJbX1_b4Oa1ZERxXZStpYBo20&query_place_id=ChIJbX1_b4Oa1ZERxXZStpYBo20",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://www.consulate-info.com/consulate/23269/Belize-in-Quito",
+        "kind": "other",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://embassy-finder.com/es/belize_in_quito_ecuador",
+        "kind": "other",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "BLZ",
+    "country_iso3": "IRL",
+    "city_name": "Dublin",
+    "claimed_type": "consulate",
+    "origin": "google",
+    "reason": "honorary",
+    "google_place_id": "ChIJN7ApN4kOZ0gReNKkayMhICg",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJN7ApN4kOZ0gReNKkayMhICg&query_place_id=ChIJN7ApN4kOZ0gReNKkayMhICg",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://mfa.gov.bz/overseas/ireland/",
+        "kind": "ministry_list",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "BLZ",
+    "country_iso3": "ISR",
+    "city_name": "Herzliya",
+    "claimed_type": "consulate",
+    "origin": "google",
+    "reason": "closed",
+    "google_place_id": "ChIJ8yqEq45IHRURkU4oZokmfyU",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJ8yqEq45IHRURkU4oZokmfyU&query_place_id=ChIJ8yqEq45IHRURkU4oZokmfyU",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://www.pressoffice.gov.bz/belize-takes-measures-against-israel/",
+        "kind": "ministry_list",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "BLZ",
+    "country_iso3": "ITA",
+    "city_name": "San Lorenzo di Parabiago",
+    "claimed_type": "consulate",
+    "origin": "google",
+    "reason": "closed",
+    "google_place_id": "ChIJsx_wGr-ShkcRnpOmnqJ3i7c",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJsx_wGr-ShkcRnpOmnqJ3i7c&query_place_id=ChIJsx_wGr-ShkcRnpOmnqJ3i7c",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://www.esteri.it/wp-content/uploads/2026/07/LDC_200726.docx",
+        "kind": "host_list",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://embassy-finder.com/belize_in_milan_italy",
+        "kind": "other",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "BLZ",
+    "country_iso3": "LBN",
+    "city_name": "Matn (Bsalim)",
+    "claimed_type": "consulate",
+    "origin": "google",
+    "reason": "honorary",
+    "google_place_id": "ChIJgcEMdKU_HxURgQ1NyAeMxfo",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJgcEMdKU_HxURgQ1NyAeMxfo&query_place_id=ChIJgcEMdKU_HxURgQ1NyAeMxfo",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://mfa.gov.bz/overseas/lebanon/",
+        "kind": "ministry_list",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "BLZ",
+    "country_iso3": "NGA",
+    "city_name": "Abuja",
+    "claimed_type": "consulate",
+    "origin": "google",
+    "reason": "honorary",
+    "google_place_id": "ChIJs82U7FoKThAREzQAMz7qGSo",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJs82U7FoKThAREzQAMz7qGSo&query_place_id=ChIJs82U7FoKThAREzQAMz7qGSo",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://www.consulate-info.com/consulate/23276/Belize-in-Abuja",
+        "kind": "other",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "BLZ",
+    "country_iso3": "NLD",
+    "city_name": "Amstelveen",
+    "claimed_type": "consulate",
+    "origin": "google",
+    "reason": "honorary",
+    "google_place_id": "ChIJ8SZEtATixUcR6W1LFl8Ka2M",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJ8SZEtATixUcR6W1LFl8Ka2M&query_place_id=ChIJ8SZEtATixUcR6W1LFl8Ka2M",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://mfa.gov.bz/overseas/netherlands/",
+        "kind": "ministry_list",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "BLZ",
+    "country_iso3": "PHL",
+    "city_name": "Manila",
+    "claimed_type": "consulate",
+    "origin": "google",
+    "reason": "honorary",
+    "google_place_id": "ChIJtVcCdybKlzMRkTG-iWg0nIk",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJtVcCdybKlzMRkTG-iWg0nIk&query_place_id=ChIJtVcCdybKlzMRkTG-iWg0nIk",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://embassy-finder.com/belize_in_manila_philippines",
+        "kind": "other",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "BLZ",
+    "country_iso3": "THA",
+    "city_name": "Bangkok",
+    "claimed_type": "embassy",
+    "origin": "google",
+    "reason": "not_a_mission",
+    "google_place_id": "ChIJp0Yuwiyf4jAR7RKFCqJGLVg",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJp0Yuwiyf4jAR7RKFCqJGLVg&query_place_id=ChIJp0Yuwiyf4jAR7RKFCqJGLVg",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://image.mfa.go.th/mfa/0/mkKfL2iULZ/March_2026/March_2026.pdf",
+        "kind": "ministry_list",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://image.mfa.go.th/mfa/0/hgrp7ZiGZj/DIPLOMATIC_AND_CONSULAR_LIST/July_2025.pdf",
+        "kind": "ministry_list",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "BRB",
+    "country_iso3": "AUT",
+    "city_name": "Vienna",
+    "claimed_type": "consulate",
+    "origin": "google",
+    "reason": "honorary",
+    "google_place_id": "ChIJY2DkGXgHbUcREqSeghYrfbA",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJY2DkGXgHbUcREqSeghYrfbA&query_place_id=ChIJY2DkGXgHbUcREqSeghYrfbA",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://www.bmeia.gv.at/fileadmin/user_upload/oracle/konsulliste_de.pdf",
+        "kind": "host_list",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "BRB",
+    "country_iso3": "BGR",
+    "city_name": "Sofia",
+    "claimed_type": "consulate",
+    "origin": "google",
+    "reason": "honorary",
+    "google_place_id": "ChIJzckjaDOFqkAR93WzJl60kCM",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJzckjaDOFqkAR93WzJl60kCM&query_place_id=ChIJzckjaDOFqkAR93WzJl60kCM",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://www.foreign.gov.bb/honorary-consuls/",
+        "kind": "ministry_list",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "BRB",
+    "country_iso3": "CRI",
+    "city_name": "San José",
+    "claimed_type": "consulate",
+    "origin": "google",
+    "reason": "honorary",
+    "google_place_id": "ChIJJ1k6eo_8oI8RZIcaz7FIw08",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJJ1k6eo_8oI8RZIcaz7FIw08&query_place_id=ChIJJ1k6eo_8oI8RZIcaz7FIw08",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://www.foreign.gov.bb/ambassador-martinez-presents-credentials-in-costa-rica/",
+        "kind": "ministry_list",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "BRB",
+    "country_iso3": "DEU",
+    "city_name": "Munich",
+    "claimed_type": "consulate",
+    "origin": "google",
+    "reason": "honorary",
+    "google_place_id": "ChIJhwU4jY51nkcRmfH9Q6DiYJM",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJhwU4jY51nkcRmfH9Q6DiYJM&query_place_id=ChIJhwU4jY51nkcRmfH9Q6DiYJM",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://www.foreign.gov.bb/honorary-consuls/",
+        "kind": "ministry_list",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "BRB",
+    "country_iso3": "NGA",
+    "city_name": "Lagos",
+    "claimed_type": "consulate",
+    "origin": "google",
+    "reason": "honorary",
+    "google_place_id": "ChIJWW8X7jqLOxAR-aIkh68ZMyQ",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJWW8X7jqLOxAR-aIkh68ZMyQ&query_place_id=ChIJWW8X7jqLOxAR-aIkh68ZMyQ",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://www.consulate-info.com/consulate/22481/Barbados-in-Lagos",
+        "kind": "other",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://www.cbc.bb/main-stories/nigeria-and-barbados-strengthen-bilateral-relations/",
+        "kind": "news",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "BRB",
+    "country_iso3": "NLD",
+    "city_name": "The Hague",
+    "claimed_type": "consulate",
+    "origin": "google",
+    "reason": "honorary",
+    "google_place_id": "ChIJt8ezwGe3xUcRJ_b7Prj_sqI",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJt8ezwGe3xUcRJ_b7Prj_sqI&query_place_id=ChIJt8ezwGe3xUcRJ_b7Prj_sqI",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://government.nl/topics/embassies-consulates-and-other-representations/overview-countries-and-regions/barbados",
+        "kind": "host_list",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "DMA",
+    "country_iso3": "BEL",
+    "city_name": "Brussels",
+    "claimed_type": "embassy",
+    "origin": "verification",
+    "reason": "restructured",
+    "google_place_id": "ChIJM2d0r4vEw0cRltO6AynUP6I",
+    "checked_at": "2026-12-01",
+    "evidence": [
+      {
+        "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Dominica",
+        "kind": "ministry_list",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://oecs.int/en/embassies-of-the-eastern-caribbean-states-and-missions-to-the-european-union",
+        "kind": "other",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJM2d0r4vEw0cRltO6AynUP6I&query_place_id=ChIJM2d0r4vEw0cRltO6AynUP6I",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "DMA",
+    "country_iso3": "CAN",
+    "city_name": "Ottawa",
+    "claimed_type": "unspecified",
+    "origin": "scan",
+    "reason": "non_resident",
+    "google_place_id": null,
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://w05.international.gc.ca/Protocol-Protocole/Heads-Chefs.aspx?lang=eng",
+        "kind": "host_list",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://www.international.gc.ca/country-pays/dominica-dominique/relations.aspx?lang=fra",
+        "kind": "host_list",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "DMA",
+    "country_iso3": "FRA",
+    "city_name": "Marseille",
+    "claimed_type": "consulate",
+    "origin": "google",
+    "reason": "not_a_mission",
+    "google_place_id": "ChIJjbreFLHAyRIRkrBUjK5aRtU",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJjbreFLHAyRIRkrBUjK5aRtU&query_place_id=ChIJjbreFLHAyRIRkrBUjK5aRtU",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "DMA",
+    "country_iso3": "GLP",
+    "city_name": "Baie-Mahault",
+    "claimed_type": "consulate",
+    "origin": "google",
+    "reason": "not_a_mission",
+    "google_place_id": "ChIJL74TWQdFE4wRrbl2WM3ia2Y",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJL74TWQdFE4wRrbl2WM3ia2Y&query_place_id=ChIJL74TWQdFE4wRrbl2WM3ia2Y",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "DMA",
+    "country_iso3": "GRC",
+    "city_name": "Athens",
+    "claimed_type": "consulate",
+    "origin": "google",
+    "reason": "honorary",
+    "google_place_id": "ChIJ2fM4Usi9oRQRJYi6qGsNXqY",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJ2fM4Usi9oRQRJYi6qGsNXqY&query_place_id=ChIJ2fM4Usi9oRQRJYi6qGsNXqY",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://mfa.gr/en/bilateral-relations/dominica",
+        "kind": "ministry_list",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://maritimes.gr/en/the-46th-anniversary-of-the-commonwealth-of-dominica/",
+        "kind": "news",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "DMA",
+    "country_iso3": "HTI",
+    "city_name": "Pétion-Ville",
+    "claimed_type": "consulate",
+    "origin": "google",
+    "reason": "not_a_mission",
+    "google_place_id": "ChIJX7dHen_puY4R6CELELPsKpc",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJX7dHen_puY4R6CELELPsKpc&query_place_id=ChIJX7dHen_puY4R6CELELPsKpc",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "DMA",
+    "country_iso3": "MAR",
+    "city_name": "Rabat",
+    "claimed_type": "embassy",
+    "origin": "verification",
+    "reason": "restructured",
+    "google_place_id": "ChIJJbpHmvcVpw0RKNZMxW_pDVQ",
+    "checked_at": "2026-12-01",
+    "evidence": [
+      {
+        "url": "https://oecs.int/en/the-embassies-of-the-eastern-caribbean-states-to-the-kingdom-of-morocco",
+        "kind": "other",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJJbpHmvcVpw0RKNZMxW_pDVQ&query_place_id=ChIJJbpHmvcVpw0RKNZMxW_pDVQ",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://www.nevispages.com/amp/ambassador-of-the-eastern-caribbean-states-presents-letters-of-credence-to-his-majesty-king-mohammed-vi-of-morocco/",
+        "kind": "news",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://www.sknis.gov.kn/2023/05/09/ambassador-queeley-working-to-advance-cooperation-between-st-kitts-and-nevis-and-the-rest-of-the-oecs-with-the-kingdom-of-morocco",
+        "kind": "news",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "GRD",
+    "country_iso3": "ARE",
+    "city_name": "Dubai",
+    "claimed_type": "consulate",
+    "origin": "google",
+    "reason": "unclear",
+    "google_place_id": "ChIJZ836Y_xtXz4R17hME53artY",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJZ836Y_xtXz4R17hME53artY&query_place_id=ChIJZ836Y_xtXz4R17hME53artY",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://www.prnewswire.co.uk/news-releases/grenada-opens-consulate-in-dubai-united-arab-emirates-806468624.html",
+        "kind": "news",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://grenadaconsulatedubai.com/consulate-in-dubai",
+        "kind": "other",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "GRD",
+    "country_iso3": "CHE",
+    "city_name": "Geneva",
+    "claimed_type": "permanent_mission",
+    "origin": "verification",
+    "reason": "non_resident",
+    "google_place_id": null,
+    "checked_at": "2026-12-01",
+    "evidence": [
+      {
+        "url": "https://ungeneva.org/en/blue-book/missions/member-states/grenada",
+        "kind": "host_list",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://ungeneva.org/en/news-media/presentation-of-credentials/2008/10/new-permanent-representative-grenada-presents",
+        "kind": "host_list",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "GRD",
+    "country_iso3": "DOM",
+    "city_name": "Santo Domingo",
+    "claimed_type": "consulate",
+    "origin": "google",
+    "reason": "unclear",
+    "google_place_id": "ChIJQcelgrCJr44ROjDTrjMr-LI",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJQcelgrCJr44ROjDTrjMr-LI&query_place_id=ChIJQcelgrCJr44ROjDTrjMr-LI",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://www.consulate-info.com/consulate/32130/Grenada-in-Santo-Domingo",
+        "kind": "other",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "GRD",
+    "country_iso3": "MAR",
+    "city_name": "Rabat",
+    "claimed_type": "embassy",
+    "origin": "verification",
+    "reason": "restructured",
+    "google_place_id": "ChIJJbpHmvcVpw0RKNZMxW_pDVQ",
+    "checked_at": "2026-12-01",
+    "evidence": [
+      {
+        "url": "https://oecs.int/en/the-embassies-of-the-eastern-caribbean-states-to-the-kingdom-of-morocco",
+        "kind": "other",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Grenada",
+        "kind": "host_list",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJJbpHmvcVpw0RKNZMxW_pDVQ&query_place_id=ChIJJbpHmvcVpw0RKNZMxW_pDVQ",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://www.nevispages.com/amp/ambassador-of-the-eastern-caribbean-states-presents-letters-of-credence-to-his-majesty-king-mohammed-vi-of-morocco/",
+        "kind": "news",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://www.sknis.gov.kn/2023/05/09/ambassador-queeley-working-to-advance-cooperation-between-st-kitts-and-nevis-and-the-rest-of-the-oecs-with-the-kingdom-of-morocco",
+        "kind": "news",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "GRD",
+    "country_iso3": "NGA",
+    "city_name": "Lagos",
+    "claimed_type": "consulate",
+    "origin": "google",
+    "reason": "honorary",
+    "google_place_id": "ChIJU4YFBxX1OxARKIxxsLAZVtM",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJU4YFBxX1OxARKIxxsLAZVtM&query_place_id=ChIJU4YFBxX1OxARKIxxsLAZVtM",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://nairametrics.com/2026/06/05/grenada-opens-visa-free-access-to-nigerian-entrepreneurs-professionals/",
+        "kind": "news",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://www.legit.ng/nigeria/1603520-japa-nigerians-global-citizens-grenada-6-months-caribbean-countrys-envoy",
+        "kind": "news",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "GRD",
+    "country_iso3": "PHL",
+    "city_name": "Makati",
+    "claimed_type": "consulate",
+    "origin": "google",
+    "reason": "honorary",
+    "google_place_id": "ChIJX8C6RwvJlzMR-ywaoJpPNwI",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJX8C6RwvJlzMR-ywaoJpPNwI&query_place_id=ChIJX8C6RwvJlzMR-ywaoJpPNwI",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://mb.com.ph/2026/08/24/grenada-establishes-diplomatic-foothold-in-ph",
+        "kind": "news",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "GRD",
+    "country_iso3": "TTO",
+    "city_name": "Port of Spain",
+    "claimed_type": "consulate",
+    "origin": "google",
+    "reason": "honorary",
+    "google_place_id": "ChIJCaagdeMHNowRW0xtfJrg1gI",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJCaagdeMHNowRW0xtfJrg1gI&query_place_id=ChIJCaagdeMHNowRW0xtfJrg1gI",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://visa-to-travel.com/consulate-general/grenadian-in-port-of-spain-trinidad-and-tobago/",
+        "kind": "other",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "GRD",
+    "country_iso3": "ZAF",
+    "city_name": "Pretoria",
+    "claimed_type": "embassy",
+    "origin": "google",
+    "reason": "not_a_mission",
+    "google_place_id": "ChIJ_9zMKxBilR4RxOfckyq7i3w",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJ_9zMKxBilR4RxOfckyq7i3w&query_place_id=ChIJ_9zMKxBilR4RxOfckyq7i3w",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://dirco.gov.za/foreign-representation-in-south-africa-g/",
+        "kind": "ministry_list",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "GUY",
+    "country_iso3": "ATG",
+    "city_name": "Saint John's",
+    "claimed_type": "consulate",
+    "origin": "google",
+    "reason": "honorary",
+    "google_place_id": "ChIJb9lNDQCTEowRlQh0V8NRlQ4",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJb9lNDQCTEowRlQh0V8NRlQ4&query_place_id=ChIJb9lNDQCTEowRlQh0V8NRlQ4",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://minfor.gov.gy/node?page=10",
+        "kind": "ministry_list",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://antigua.news/2023/05/25/female-police-officer-under-pressure-for-breaching-diplomatic-rules",
+        "kind": "news",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "GUY",
+    "country_iso3": "PHL",
+    "city_name": "Pasig",
+    "claimed_type": "consulate",
+    "origin": "google",
+    "reason": "honorary",
+    "google_place_id": "ChIJ__8_FRTIlzMRGDzsbKPUsDw",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJ__8_FRTIlzMRGDzsbKPUsDw&query_place_id=ChIJ__8_FRTIlzMRGDzsbKPUsDw",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      { "url": "https://guyanaconsulatemanila.org/", "kind": "other", "checked_at": "2026-11-30" },
+      {
+        "url": "https://www.consulate-info.com/consulate/29121/Guyana-in-Manila",
+        "kind": "other",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "HTI",
+    "country_iso3": "AUS",
+    "city_name": "Melbourne",
+    "claimed_type": "consulate",
+    "origin": "google",
+    "reason": "honorary",
+    "google_place_id": "ChIJ9wuHMHRr1moRVRaaltsM3E4",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJ9wuHMHRr1moRVRaaltsM3E4&query_place_id=ChIJ9wuHMHRr1moRVRaaltsM3E4",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://www.dfat.gov.au/geo/haiti/haiti-country-brief",
+        "kind": "host_list",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "HTI",
+    "country_iso3": "CIV",
+    "city_name": "Abidjan",
+    "claimed_type": "consulate",
+    "origin": "google",
+    "reason": "honorary",
+    "google_place_id": "ChIJZby91qLswQ8R8dq6subPS6o",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJZby91qLswQ8R8dq6subPS6o&query_place_id=ChIJZby91qLswQ8R8dq6subPS6o",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://www.fratmat.info/article/57635/Politique/oswald-akouete-consul-honoraire-dhaiti-en-cote-divoire-lobjectif-est-de-creer-un-pont-entre-les-deux-etats",
+        "kind": "news",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Haiti",
+        "kind": "other",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "HTI",
+    "country_iso3": "CRI",
+    "city_name": "San José",
+    "claimed_type": "consulate",
+    "origin": "google",
+    "reason": "honorary",
+    "google_place_id": "ChIJUwQ-LATjoI8R4qUcrlribY4",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJUwQ-LATjoI8R4qUcrlribY4&query_place_id=ChIJUwQ-LATjoI8R4qUcrlribY4",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://www.consulate-info.com/consulate/19370/Haiti-in-San-Jose",
+        "kind": "other",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Haiti",
+        "kind": "other",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "HTI",
+    "country_iso3": "GRC",
+    "city_name": "Marousi",
+    "claimed_type": "consulate",
+    "origin": "google",
+    "reason": "honorary",
+    "google_place_id": "ChIJN1l-qNWYoRQRl2OmeBRgPs4",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJN1l-qNWYoRQRl2OmeBRgPs4&query_place_id=ChIJN1l-qNWYoRQRl2OmeBRgPs4",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://www.mfa.gr/en/bilateral-relations/haiti/",
+        "kind": "ministry_list",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "HTI",
+    "country_iso3": "GTM",
+    "city_name": "Guatemala City",
+    "claimed_type": "consulate",
+    "origin": "google",
+    "reason": "honorary",
+    "google_place_id": "ChIJ6eHzNsajiYURwKjruvbdKag",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJ6eHzNsajiYURwKjruvbdKag&query_place_id=ChIJ6eHzNsajiYURwKjruvbdKag",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Haiti",
+        "kind": "other",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "HTI",
+    "country_iso3": "PHL",
+    "city_name": "Makati",
+    "claimed_type": "consulate",
+    "origin": "google",
+    "reason": "honorary",
+    "google_place_id": "ChIJTzBLgwvJlzMRqIjNHE2fXz8",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJTzBLgwvJlzMRqIjNHE2fXz8&query_place_id=ChIJTzBLgwvJlzMRqIjNHE2fXz8",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Haiti",
+        "kind": "other",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://chanrobles.com/legal1embassies1consulatehaiti.html",
+        "kind": "other",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "JAM",
+    "country_iso3": "AUS",
+    "city_name": "Sydney",
+    "claimed_type": "consulate",
+    "origin": "google",
+    "reason": "honorary",
+    "google_place_id": "ChIJZTvAzVGwEmsR2obgerrA97E",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJZTvAzVGwEmsR2obgerrA97E&query_place_id=ChIJZTvAzVGwEmsR2obgerrA97E",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://mfaft.gov.jm/site/wp-content/uploads/2026/08/Honorary-Consuls-Jamaican-Rev.-August-2026.pdf",
+        "kind": "ministry_list",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "JAM",
+    "country_iso3": "CRI",
+    "city_name": "Alajuela",
+    "claimed_type": "consulate",
+    "origin": "google",
+    "reason": "unclear",
+    "google_place_id": "ChIJGXZ1BI_4oI8Rv-xnWMtAW2g",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJGXZ1BI_4oI8Rv-xnWMtAW2g&query_place_id=ChIJGXZ1BI_4oI8Rv-xnWMtAW2g",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://mfaft.gov.jm/site/wp-content/uploads/2026/08/Honorary-Consuls-Jamaican-Rev.-August-2026.pdf",
+        "kind": "ministry_list",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://albertatravel.org/embassies/jamaica-honorary-consulate-in-san-jose-costa-rica",
+        "kind": "other",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "JAM",
+    "country_iso3": "CYP",
+    "city_name": "Nicosia",
+    "claimed_type": "consulate",
+    "origin": "google",
+    "reason": "honorary",
+    "google_place_id": "ChIJsy-KwgYX3hQRb6k9rRBth7Q",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJsy-KwgYX3hQRb6k9rRBth7Q&query_place_id=ChIJsy-KwgYX3hQRb6k9rRBth7Q",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://mfaft.gov.jm/site/wp-content/uploads/2026/08/Honorary-Consuls-Jamaican-Rev.-August-2026.pdf",
+        "kind": "ministry_list",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "JAM",
+    "country_iso3": "ESP",
+    "city_name": "Madrid",
+    "claimed_type": "consulate",
+    "origin": "google",
+    "reason": "honorary",
+    "google_place_id": "ChIJZ4RLLZEoQg0RYLKKQnEP_SE",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJZ4RLLZEoQg0RYLKKQnEP_SE&query_place_id=ChIJZ4RLLZEoQg0RYLKKQnEP_SE",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://mfaft.gov.jm/site/wp-content/uploads/2026/08/Honorary-Consuls-Jamaican-Rev.-August-2026.pdf",
+        "kind": "ministry_list",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "JAM",
+    "country_iso3": "ETH",
+    "city_name": "Addis Ababa",
+    "claimed_type": "embassy",
+    "origin": "google",
+    "reason": "honorary",
+    "google_place_id": "ChIJJRcdiDeESxYRN0cNVhPYtOQ",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJJRcdiDeESxYRN0cNVhPYtOQ&query_place_id=ChIJJRcdiDeESxYRN0cNVhPYtOQ",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://mfaft.gov.jm/site/wp-content/uploads/2026/08/Honorary-Consuls-Jamaican-Rev.-August-2026.pdf",
+        "kind": "ministry_list",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://mfaft.gov.jm/site/wp-content/uploads/2019/03/Jamaican-Embassies-HCs-Permanent-Missions-Consulates-General-Rev.-October-2025-2.pdf",
+        "kind": "ministry_list",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "JAM",
+    "country_iso3": "GHA",
+    "city_name": "Accra",
+    "claimed_type": "consulate",
+    "origin": "google",
+    "reason": "honorary",
+    "google_place_id": "ChIJuwBJ2GSR3w8R73WGHkWvOKk",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJuwBJ2GSR3w8R73WGHkWvOKk&query_place_id=ChIJuwBJ2GSR3w8R73WGHkWvOKk",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://mfaft.gov.jm/site/wp-content/uploads/2026/08/Honorary-Consuls-Jamaican-Rev.-August-2026.pdf",
+        "kind": "ministry_list",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "JAM",
+    "country_iso3": "GRD",
+    "city_name": "St George's",
+    "claimed_type": "consulate",
+    "origin": "google",
+    "reason": "honorary",
+    "google_place_id": "ChIJ6Zw8C2UhOIwRWNB-BMyLq9Q",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJ6Zw8C2UhOIwRWNB-BMyLq9Q&query_place_id=ChIJ6Zw8C2UhOIwRWNB-BMyLq9Q",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://mfaft.gov.jm/site/wp-content/uploads/2026/08/Honorary-Consuls-Jamaican-Rev.-August-2026.pdf",
+        "kind": "ministry_list",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "JAM",
+    "country_iso3": "HND",
+    "city_name": "Tegucigalpa",
+    "claimed_type": "embassy",
+    "origin": "google",
+    "reason": "honorary",
+    "google_place_id": "ChIJMRaEsQSjb48RWb_9ZiN_UAE",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJMRaEsQSjb48RWb_9ZiN_UAE&query_place_id=ChIJMRaEsQSjb48RWb_9ZiN_UAE",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://mfaft.gov.jm/site/wp-content/uploads/2026/08/Honorary-Consuls-Jamaican-Rev.-August-2026.pdf",
+        "kind": "ministry_list",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "JAM",
+    "country_iso3": "IDN",
+    "city_name": "Jakarta",
+    "claimed_type": "consulate",
+    "origin": "google",
+    "reason": "honorary",
+    "google_place_id": "ChIJr-lpTw30aS4RywPWojkwq9E",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJr-lpTw30aS4RywPWojkwq9E&query_place_id=ChIJr-lpTw30aS4RywPWojkwq9E",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://mfaft.gov.jm/site/wp-content/uploads/2026/08/Honorary-Consuls-Jamaican-Rev.-August-2026.pdf",
+        "kind": "ministry_list",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "JAM",
+    "country_iso3": "KWT",
+    "city_name": "Kuwait City",
+    "claimed_type": "embassy",
+    "origin": "google",
+    "reason": "closed",
+    "google_place_id": "ChIJZwYru0-Zzz8RQeBMdSLxp_Q",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJZwYru0-Zzz8RQeBMdSLxp_Q&query_place_id=ChIJZwYru0-Zzz8RQeBMdSLxp_Q",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://mfaft.gov.jm/site/consular-updates-ministry-of-foreign-affairs-and-foreign-trade/",
+        "kind": "ministry_list",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://mfaft.gov.jm/site/wp-content/uploads/2019/03/Jamaican-Embassies-HCs-Permanent-Missions-Consulates-General-Rev.-October-2025-2.pdf",
+        "kind": "ministry_list",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "JAM",
+    "country_iso3": "LBN",
+    "city_name": "Beirut",
+    "claimed_type": "embassy",
+    "origin": "google",
+    "reason": "honorary",
+    "google_place_id": "ChIJqQzZGiwXHxURM3g9ZBIbzC4",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJqQzZGiwXHxURM3g9ZBIbzC4&query_place_id=ChIJqQzZGiwXHxURM3g9ZBIbzC4",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://mfaft.gov.jm/site/wp-content/uploads/2026/08/Honorary-Consuls-Jamaican-Rev.-August-2026.pdf",
+        "kind": "ministry_list",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "JAM",
+    "country_iso3": "NOR",
+    "city_name": "Oslo",
+    "claimed_type": "consulate",
+    "origin": "google",
+    "reason": "honorary",
+    "google_place_id": "ChIJ3zY_1NBtQUYRCEOthsitIA8",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJ3zY_1NBtQUYRCEOthsitIA8&query_place_id=ChIJ3zY_1NBtQUYRCEOthsitIA8",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://mfaft.gov.jm/site/wp-content/uploads/2026/08/Honorary-Consuls-Jamaican-Rev.-August-2026.pdf",
+        "kind": "ministry_list",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "JAM",
+    "country_iso3": "PER",
+    "city_name": "Lima",
+    "claimed_type": "consulate",
+    "origin": "google",
+    "reason": "unclear",
+    "google_place_id": "ChIJR0YTYFbIBZERaZK4en5xFAU",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJR0YTYFbIBZERaZK4en5xFAU&query_place_id=ChIJR0YTYFbIBZERaZK4en5xFAU",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://mfaft.gov.jm/site/wp-content/uploads/2026/08/Honorary-Consuls-Jamaican-Rev.-August-2026.pdf",
+        "kind": "ministry_list",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "JAM",
+    "country_iso3": "PHL",
+    "city_name": "Makati",
+    "claimed_type": "consulate",
+    "origin": "google",
+    "reason": "honorary",
+    "google_place_id": "ChIJT6_lRBrJlzMRLUQnqidhcDo",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJT6_lRBrJlzMRLUQnqidhcDo&query_place_id=ChIJT6_lRBrJlzMRLUQnqidhcDo",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://mfaft.gov.jm/site/wp-content/uploads/2026/08/Honorary-Consuls-Jamaican-Rev.-August-2026.pdf",
+        "kind": "ministry_list",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "JAM",
+    "country_iso3": "UGA",
+    "city_name": "Kampala",
+    "claimed_type": "consulate",
+    "origin": "google",
+    "reason": "honorary",
+    "google_place_id": "ChIJo1eF8R-7fRcRN10AO75d_Lo",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJo1eF8R-7fRcRN10AO75d_Lo&query_place_id=ChIJo1eF8R-7fRcRN10AO75d_Lo",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://mfaft.gov.jm/site/wp-content/uploads/2026/08/Honorary-Consuls-Jamaican-Rev.-August-2026.pdf",
+        "kind": "ministry_list",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "JAM",
+    "country_iso3": "VEN",
+    "city_name": "Caracas",
+    "claimed_type": "embassy",
+    "origin": "google",
+    "reason": "closed",
+    "google_place_id": "ChIJzXfUr1BYKowRt-jDtnUCpNo",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJzXfUr1BYKowRt-jDtnUCpNo&query_place_id=ChIJzXfUr1BYKowRt-jDtnUCpNo",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://mfaft.gov.jm/site/consular-updates-ministry-of-foreign-affairs-and-foreign-trade/",
+        "kind": "ministry_list",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://jamaica-gleaner.com/article/news/20260306/government-not-considering-reopening-embassy-venezuela",
+        "kind": "news",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "KNA",
+    "country_iso3": "BEL",
+    "city_name": "Brussels",
+    "claimed_type": "embassy",
+    "origin": "verification",
+    "reason": "restructured",
+    "google_place_id": null,
+    "checked_at": "2026-12-01",
+    "evidence": [
+      {
+        "url": "https://oecs.int/en/embassies-of-the-eastern-caribbean-states-and-missions-to-the-european-union",
+        "kind": "other",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Saint_Kitts_and_Nevis",
+        "kind": "other",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "KNA",
+    "country_iso3": "CHE",
+    "city_name": "Zurich",
+    "claimed_type": "consulate",
+    "origin": "google",
+    "reason": "honorary",
+    "google_place_id": "ChIJY997ULSgmkcRDbiz_GtnLao",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJY997ULSgmkcRDbiz_GtnLao&query_place_id=ChIJY997ULSgmkcRDbiz_GtnLao",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://embassy-finder.com/saint-kitts-and-nevis_in_zurich_switzerland",
+        "kind": "other",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "KNA",
+    "country_iso3": "DOM",
+    "city_name": "Santo Domingo",
+    "claimed_type": "consulate",
+    "origin": "google",
+    "reason": "unclear",
+    "google_place_id": "ChIJpZyEBs6Jr44RAMQMQC1N8eY",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJpZyEBs6Jr44RAMQMQC1N8eY&query_place_id=ChIJpZyEBs6Jr44RAMQMQC1N8eY",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "KNA",
+    "country_iso3": "MAR",
+    "city_name": "Rabat",
+    "claimed_type": "embassy",
+    "origin": "verification",
+    "reason": "restructured",
+    "google_place_id": "ChIJJbpHmvcVpw0RKNZMxW_pDVQ",
+    "checked_at": "2026-12-01",
+    "evidence": [
+      {
+        "url": "https://oecs.int/en/the-embassies-of-the-eastern-caribbean-states-to-the-kingdom-of-morocco",
+        "kind": "other",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJJbpHmvcVpw0RKNZMxW_pDVQ&query_place_id=ChIJJbpHmvcVpw0RKNZMxW_pDVQ",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://www.nevispages.com/amp/ambassador-of-the-eastern-caribbean-states-presents-letters-of-credence-to-his-majesty-king-mohammed-vi-of-morocco/",
+        "kind": "news",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://www.sknis.gov.kn/2023/05/09/ambassador-queeley-working-to-advance-cooperation-between-st-kitts-and-nevis-and-the-rest-of-the-oecs-with-the-kingdom-of-morocco",
+        "kind": "news",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "KNA",
+    "country_iso3": "NGA",
+    "city_name": "Abuja",
+    "claimed_type": "consulate",
+    "origin": "google",
+    "reason": "honorary",
+    "google_place_id": "ChIJZZ1OEgl1ThARPhAwCqmAfI4",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJZZ1OEgl1ThARPhAwCqmAfI4&query_place_id=ChIJZZ1OEgl1ThARPhAwCqmAfI4",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://www.sknis.gov.kn/2022/08/10/st-kitts-and-nevis-honorary-consulate-in-nigeria-sends-congratulatory-message-to-prime-minister-hon-dr-terrance-drew",
+        "kind": "news",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "LCA",
+    "country_iso3": "BEL",
+    "city_name": "Brussels",
+    "claimed_type": "embassy",
+    "origin": "verification",
+    "reason": "restructured",
+    "google_place_id": null,
+    "checked_at": "2026-12-01",
+    "evidence": [
+      {
+        "url": "https://oecs.int/en/embassies-of-the-eastern-caribbean-states-and-missions-to-the-european-union",
+        "kind": "other",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Saint_Lucia",
+        "kind": "other",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "LCA",
+    "country_iso3": "CHE",
+    "city_name": "Geneva",
+    "claimed_type": "permanent_mission",
+    "origin": "verification",
+    "reason": "non_resident",
+    "google_place_id": "ChIJF3lFCjhljEcR_ZwGN2VqEPE",
+    "checked_at": "2026-12-01",
+    "evidence": [
+      {
+        "url": "https://ungeneva.org/en/blue-book/missions/member-states/saint-lucia",
+        "kind": "host_list",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJF3lFCjhljEcR_ZwGN2VqEPE&query_place_id=ChIJF3lFCjhljEcR_ZwGN2VqEPE",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://www.importlicensing.wto.org/contact-points?page=20",
+        "kind": "host_list",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "LCA",
+    "country_iso3": "MAR",
+    "city_name": "Rabat",
+    "claimed_type": "embassy",
+    "origin": "verification",
+    "reason": "restructured",
+    "google_place_id": "ChIJJbpHmvcVpw0RKNZMxW_pDVQ",
+    "checked_at": "2026-12-01",
+    "evidence": [
+      {
+        "url": "https://oecs.int/en/the-embassies-of-the-eastern-caribbean-states-to-the-kingdom-of-morocco",
+        "kind": "other",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJJbpHmvcVpw0RKNZMxW_pDVQ&query_place_id=ChIJJbpHmvcVpw0RKNZMxW_pDVQ",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://www.nevispages.com/amp/ambassador-of-the-eastern-caribbean-states-presents-letters-of-credence-to-his-majesty-king-mohammed-vi-of-morocco/",
+        "kind": "news",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://www.sknis.gov.kn/2023/05/09/ambassador-queeley-working-to-advance-cooperation-between-st-kitts-and-nevis-and-the-rest-of-the-oecs-with-the-kingdom-of-morocco",
+        "kind": "news",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "SUR",
+    "country_iso3": "CAN",
+    "city_name": "Ottawa",
+    "claimed_type": "unspecified",
+    "origin": "scan",
+    "reason": "non_resident",
+    "google_place_id": null,
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://w05.international.gc.ca/Protocol-Protocole/Heads-Chefs.aspx?lang=eng",
+        "kind": "host_list",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "SUR",
+    "country_iso3": "TUR",
+    "city_name": "Istanbul",
+    "claimed_type": "consulate",
+    "origin": "google",
+    "reason": "honorary",
+    "google_place_id": "ChIJAbWHTm23yhQRsvyrM4xXWL0",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJAbWHTm23yhQRsvyrM4xXWL0&query_place_id=ChIJAbWHTm23yhQRsvyrM4xXWL0",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "SUR",
+    "country_iso3": "ZAF",
+    "city_name": "Pretoria",
+    "claimed_type": "embassy",
+    "origin": "google",
+    "reason": "closed",
+    "google_place_id": "ChIJRYjICHhhlR4RxFELqe3nwss",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJRYjICHhhlR4RxFELqe3nwss&query_place_id=ChIJRYjICHhhlR4RxFELqe3nwss",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Suriname",
+        "kind": "other",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://dirco.gov.za/foreign-representation-in-south-africa-s/",
+        "kind": "ministry_list",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://dirco1.azurewebsites.net/foreign/bilateral/suriname.html",
+        "kind": "ministry_list",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "TTO",
+    "country_iso3": "COL",
+    "city_name": "Bogotá",
+    "claimed_type": "consulate",
+    "origin": "google",
+    "reason": "honorary",
+    "google_place_id": "ChIJnTAWOiqaP44RKNpxNGztkE4",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJnTAWOiqaP44RKNpxNGztkE4&query_place_id=ChIJnTAWOiqaP44RKNpxNGztkE4",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Colombia%E2%80%93Trinidad_and_Tobago_relations",
+        "kind": "other",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://visa-to-travel.com/consulate-general/trinidadian-in-bogota-colombia/",
+        "kind": "other",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "VCT",
+    "country_iso3": "BEL",
+    "city_name": "Brussels",
+    "claimed_type": "embassy",
+    "origin": "verification",
+    "reason": "restructured",
+    "google_place_id": null,
+    "checked_at": "2026-12-01",
+    "evidence": [
+      {
+        "url": "https://oecs.int/en/embassies-of-the-eastern-caribbean-states-and-missions-to-the-european-union",
+        "kind": "other",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Saint_Vincent_and_the_Grenadines",
+        "kind": "other",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "VCT",
+    "country_iso3": "CHE",
+    "city_name": "Geneva",
+    "claimed_type": "consulate",
+    "origin": "google",
+    "reason": "honorary",
+    "google_place_id": "ChIJA_ArzRNljEcRikOIEK_Acrw",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJA_ArzRNljEcRikOIEK_Acrw&query_place_id=ChIJA_ArzRNljEcRikOIEK_Acrw",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://www.eda.admin.ch/en/st-vincent-and-the-grenadines-representations-in-switzerland",
+        "kind": "host_list",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "VCT",
+    "country_iso3": "LUX",
+    "city_name": "Luxembourg",
+    "claimed_type": "consulate",
+    "origin": "google",
+    "reason": "honorary",
+    "google_place_id": "ChIJI7Ws0JNJlUcRxe2Mc0BA-lM",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJI7Ws0JNJlUcRxe2Mc0BA-lM&query_place_id=ChIJI7Ws0JNJlUcRxe2Mc0BA-lM",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://mae.gouvernement.lu/dam-assets/missions-diplomatiques/annuaire-representations-consulaires-detats-etrangers-au-grand-duche-de-luxembourg.pdf",
+        "kind": "host_list",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "VCT",
+    "country_iso3": "MAR",
+    "city_name": "Rabat",
+    "claimed_type": "embassy",
+    "origin": "verification",
+    "reason": "restructured",
+    "google_place_id": "ChIJJbpHmvcVpw0RKNZMxW_pDVQ",
+    "checked_at": "2026-12-01",
+    "evidence": [
+      {
+        "url": "https://oecs.int/en/the-embassies-of-the-eastern-caribbean-states-to-the-kingdom-of-morocco",
+        "kind": "other",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJJbpHmvcVpw0RKNZMxW_pDVQ&query_place_id=ChIJJbpHmvcVpw0RKNZMxW_pDVQ",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://www.nevispages.com/amp/ambassador-of-the-eastern-caribbean-states-presents-letters-of-credence-to-his-majesty-king-mohammed-vi-of-morocco/",
+        "kind": "news",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://www.sknis.gov.kn/2023/05/09/ambassador-queeley-working-to-advance-cooperation-between-st-kitts-and-nevis-and-the-rest-of-the-oecs-with-the-kingdom-of-morocco",
+        "kind": "news",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "source_id": "VCT",
+    "country_iso3": "NGA",
+    "city_name": "Abuja",
+    "claimed_type": "consulate",
+    "origin": "google",
+    "reason": "honorary",
+    "google_place_id": "ChIJjRKW_9ULThAROkgf8jvqyuw",
+    "checked_at": "2026-11-30",
+    "evidence": [
+      {
+        "url": "https://www.google.com/maps/search/?api=1&query=ChIJjRKW_9ULThAROkgf8jvqyuw&query_place_id=ChIJjRKW_9ULThAROkgf8jvqyuw",
+        "kind": "google",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "url": "https://embassy-finder.com/st-vincent-grenadines_in_abuja_nigeria",
+        "kind": "other",
+        "checked_at": "2026-11-30"
+      }
+    ]
+  }
+]

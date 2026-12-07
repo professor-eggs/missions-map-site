@@ -1,0 +1,50 @@
+# The single pipeline definition. It runs LOCALLY in Claude Code on the web through `act`
+# (npm run ci:local, also run by the pre-push hook). It is not triggered on GitHub, so it uses
+# no GitHub Actions minutes. To move to GitHub runners later, add `push` / `pull_request` triggers.
+name: CI
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 22
+      - run: npm ci
+      - name: Format
+        run: npm run format:check
+      - name: Lint (type-aware, strictest)
+        run: npm run lint
+      - name: Typecheck
+        run: npm run typecheck
+      - name: Config changes have a written rationale
+        run: npm run verify:config-changes
+      - name: No secrets in the branch
+        run: bash scripts/scan-secrets.sh
+      - name: Secret scan catches known key formats
+        run: bash scripts/test-secret-scan.sh
+      - name: Config gate refuses unproposed config changes
+        run: bash scripts/test-config-gate.sh
+      - name: Pre-merge check uses main's scripts
+        run: bash scripts/test-premerge-check.sh
+      - name: Agent bypass hook refuses hook-skipping commands
+        run: bash scripts/test-bypass-hook.sh
+      - name: No inline lint disables
+        run: bash scripts/scan-disables.sh
+      - name: Push gate refuses unreviewed pushes
+        run: bash scripts/test-push-gate.sh
+      - name: Unused code and dependencies
+        run: npm run knip
+      - name: Unit tests
+        run: npm test
+      - name: Seed matches the data files
+        run: npm run seed:check
+      - name: Build
+        run: npm run build

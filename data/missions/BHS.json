@@ -1,0 +1,330 @@
+{
+  "missions": [
+    {
+      "city_id": "ae-abu-dhabi",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "likely",
+      "joint_mission": null,
+      "google_place_id": null,
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://mofa.gov.bs/bahamas-overseas-missions-and-counsel/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_the_Bahamas",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://znsbahamas.com/statement-by-minister-of-foreign-affairs-fred-mitchell-on-the-establishment-of-a-bahamian-embassy-in-abu-dhabi-uae/",
+          "kind": "news",
+          "checked_at": "2026-11-30"
+        },
+        { "url": "https://mofa.gov.bs/?p=236934", "kind": "news", "checked_at": "2026-11-30" }
+      ]
+    },
+    {
+      "city_id": "be-brussels",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJqU4HlkjFw0cR1kFuAlBoxMQ",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://mofa.gov.bs/bahamas-overseas-missions-and-counsel/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJqU4HlkjFw0cR1kFuAlBoxMQ&query_place_id=ChIJqU4HlkjFw0cR1kFuAlBoxMQ",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "ca-ottawa",
+      "mission_type": "high_commission",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJv9GDEVUEzkwRwfwGxosDQvc",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://mofa.gov.bs/bahamas-overseas-missions-and-counsel/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://w05.international.gc.ca/Protocol-Protocole/Missions.aspx?lang=eng",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJv9GDEVUEzkwRwfwGxosDQvc&query_place_id=ChIJv9GDEVUEzkwRwfwGxosDQvc",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "ca-toronto",
+      "mission_type": "consulate_general",
+      "status": "active",
+      "confidence": "likely",
+      "joint_mission": null,
+      "google_place_id": null,
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://mofa.gov.bs/bahamas-overseas-missions-and-counsel/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://w05.international.gc.ca/Protocol-Protocole/Consular-Consulats.aspx?lang=eng",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "ch-geneva",
+      "mission_type": "permanent_mission",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJDeOm7iNljEcRX_xb1MUsvJM",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://mofa.gov.bs/bahamas-overseas-missions-and-counsel/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.ungeneva.org/en/blue-book/missions/member-states/bahamas",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJDeOm7iNljEcRX_xb1MUsvJM&query_place_id=ChIJDeOm7iNljEcRX_xb1MUsvJM",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "cn-beijing",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJPx6EZpqs8TURYZ2qb_Cf7f0",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://mofa.gov.bs/bahamas-overseas-missions-and-counsel/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJPx6EZpqs8TURYZ2qb_Cf7f0&query_place_id=ChIJPx6EZpqs8TURYZ2qb_Cf7f0",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "cu-havana",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJFVUz4-R3zYgRhtRREDZSCF4",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://mofa.gov.bs/bahamas-overseas-missions-and-counsel/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://cubaminrex.cu/es/listado-del-cuerpo-diplomatico-acreditado-en-cuba",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJFVUz4-R3zYgRhtRREDZSCF4&query_place_id=ChIJFVUz4-R3zYgRhtRREDZSCF4",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "gb-london",
+      "mission_type": "high_commission",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJGwaW4S4FdkgRs448AD-4THs",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://assets.publishing.service.gov.uk/media/6af468b6a4004bdbe54e54ee/LONDON_DIPLOMATIC_LIST_-__NOVEMBER_2026.odt",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://mofa.gov.bs/bahamas-overseas-missions-and-counsel/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJGwaW4S4FdkgRs448AD-4THs&query_place_id=ChIJGwaW4S4FdkgRs448AD-4THs",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "ht-port-au-prince",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJxaVmzofouY4Rcj4VjL6pCjg",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://mofa.gov.bs/bahamas-overseas-missions-and-counsel/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJxaVmzofouY4Rcj4VjL6pCjg&query_place_id=ChIJxaVmzofouY4Rcj4VjL6pCjg",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "us-atlanta",
+      "mission_type": "consulate_general",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJU9b_04EI9YgRWl5zsnVgSfw",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://mofa.gov.bs/bahamas-overseas-missions-and-counsel/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJU9b_04EI9YgRWl5zsnVgSfw&query_place_id=ChIJU9b_04EI9YgRWl5zsnVgSfw",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "us-los-angeles",
+      "mission_type": "consulate_general",
+      "status": "active",
+      "confidence": "likely",
+      "joint_mission": null,
+      "google_place_id": null,
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://mofa.gov.bs/bahamas-overseas-missions-and-counsel/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "us-miami",
+      "mission_type": "consulate_general",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJVVVVVZy22YgRNkiDEjtw5y0",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://mofa.gov.bs/bahamas-overseas-missions-and-counsel/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://files.floridados.gov/media/709387/consular-corps-directory-updated-august-2025.pdf",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJVVVVVZy22YgRNkiDEjtw5y0&query_place_id=ChIJVVVVVZy22YgRNkiDEjtw5y0",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "us-new-york",
+      "mission_type": "permanent_mission",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJewrvUh1ZwokRWy_oNtnk8aQ",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://www.un.org/dgacm/sites/www.un.org.dgacm/files/Documents_Protocol/headsofmissions.pdf",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://mofa.gov.bs/bahamas-overseas-missions-and-counsel/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJewrvUh1ZwokRWy_oNtnk8aQ&query_place_id=ChIJewrvUh1ZwokRWy_oNtnk8aQ",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "us-washington-d-c",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJjw4uZ623t4kRF6E9JLT8ALs",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://mofa.gov.bs/bahamas-overseas-missions-and-counsel/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJjw4uZ623t4kRF6E9JLT8ALs&query_place_id=ChIJjw4uZ623t4kRF6E9JLT8ALs",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    }
+  ],
+  "source_id": "BHS"
+}

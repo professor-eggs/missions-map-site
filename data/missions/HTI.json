@@ -1,0 +1,1028 @@
+{
+  "missions": [
+    {
+      "city_id": "ae-abu-dhabi",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "likely",
+      "joint_mission": null,
+      "google_place_id": null,
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Haiti",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.haitilibre.com/en/news-48015-new-dynamic-of-cooperation-between-haiti-and-the-united-arab-emirates.html",
+          "kind": "news",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "ar-buenos-aires",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJ639icWS1vJURoZzpT00hNEE",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Haiti",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJ639icWS1vJURoZzpT00hNEE&query_place_id=ChIJ639icWS1vJURoZzpT00hNEE",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "aw-oranjestad",
+      "mission_type": "consulate_general",
+      "status": "active",
+      "confidence": "likely",
+      "joint_mission": null,
+      "google_place_id": "ChIJuSz-ero5hY4RNU3m72U1pO8",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Haiti",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJuSz-ero5hY4RNU3m72U1pO8&query_place_id=ChIJuSz-ero5hY4RNU3m72U1pO8",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "be-brussels",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJ-ZtzH2DEw0cRZg9R_oy31aw",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Haiti",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJ-ZtzH2DEw0cRZg9R_oy31aw&query_place_id=ChIJ-ZtzH2DEw0cRZg9R_oy31aw",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "bj-cotonou",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJpUYm6y1UIxARDG7GNb-flAM",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Haiti",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.haitilibre.com/en/news-47562-official-reopening-of-the-haitian-embassy-in-benin.html",
+          "kind": "news",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJpUYm6y1UIxARDG7GNb-flAM&query_place_id=ChIJpUYm6y1UIxARDG7GNb-flAM",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "br-brasilia",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJOXjJ_uE6WpMRYducbH9DniA",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Haiti",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJOXjJ_uE6WpMRYducbH9DniA&query_place_id=ChIJOXjJ_uE6WpMRYducbH9DniA",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "bs-nassau",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJNwPUKqp9L4kRfM1lDjCSzuc",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Haiti",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJNwPUKqp9L4kRfM1lDjCSzuc&query_place_id=ChIJNwPUKqp9L4kRfM1lDjCSzuc",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "ca-montreal",
+      "mission_type": "consulate_general",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJixGo40IayUwRjy48wgE4lvs",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://w05.international.gc.ca/Protocol-Protocole/Consular-Consulats.aspx?lang=eng",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Haiti",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJixGo40IayUwRjy48wgE4lvs&query_place_id=ChIJixGo40IayUwRjy48wgE4lvs",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "ca-ottawa",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJTbq0sqoFzkwRua9PWEVcHf8",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Haiti",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://w05.international.gc.ca/Protocol-Protocole/Missions.aspx?lang=eng",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJTbq0sqoFzkwRua9PWEVcHf8&query_place_id=ChIJTbq0sqoFzkwRua9PWEVcHf8",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "ch-geneva",
+      "mission_type": "permanent_mission",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJGRc8GcZkjEcRQ-BX9ri5xrE",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://www.ungeneva.org/en/blue-book/missions/member-states/haiti",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Haiti",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJGRc8GcZkjEcRQ-BX9ri5xrE&query_place_id=ChIJGRc8GcZkjEcRQ-BX9ri5xrE",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.ungeneva.org/en/news-media/presentation-of-credentials/2025/02/new-permanent-representative-haiti-presents",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "cl-santiago",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJZbZx_GXPYpYR1LDwTT2aZCg",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Haiti",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJZbZx_GXPYpYR1LDwTT2aZCg&query_place_id=ChIJZbZx_GXPYpYR1LDwTT2aZCg",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "co-bogota",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJR6s4q_WbP44RxgY8X7OQfV8",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Haiti",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJR6s4q_WbP44RxgY8X7OQfV8&query_place_id=ChIJR6s4q_WbP44RxgY8X7OQfV8",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "cu-havana",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "likely",
+      "joint_mission": null,
+      "google_place_id": "ChIJteTBfh93zYgRaKaOyEOWUb8",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Haiti",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://cubaminrex.cu/es/listado-del-cuerpo-diplomatico-acreditado-en-cuba",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJteTBfh93zYgRaKaOyEOWUb8&query_place_id=ChIJteTBfh93zYgRaKaOyEOWUb8",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "de-berlin",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJpUs69vxQqEcRUaofjN4hi6k",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Haiti",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJpUs69vxQqEcRUaofjN4hi6k&query_place_id=ChIJpUs69vxQqEcRUaofjN4hi6k",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "do-barahona",
+      "mission_type": "consulate_general",
+      "status": "active",
+      "confidence": "likely",
+      "joint_mission": null,
+      "google_place_id": "ChIJacpuXf31uo4RP0VVTFZo9fU",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Haiti",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJacpuXf31uo4RP0VVTFZo9fU&query_place_id=ChIJacpuXf31uo4RP0VVTFZo9fU",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "do-dajabon",
+      "mission_type": "consulate_general",
+      "status": "active",
+      "confidence": "likely",
+      "joint_mission": null,
+      "google_place_id": "ChIJFdcXa04lsY4RDFF56hWBlwM",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Haiti",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJFdcXa04lsY4RDFF56hWBlwM&query_place_id=ChIJFdcXa04lsY4RDFF56hWBlwM",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "do-higuey",
+      "mission_type": "consulate_general",
+      "status": "active",
+      "confidence": "likely",
+      "joint_mission": null,
+      "google_place_id": "ChIJyw2v0163qI4R4J-b_O6BaUM",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Haiti",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJyw2v0163qI4R4J-b_O6BaUM&query_place_id=ChIJyw2v0163qI4R4J-b_O6BaUM",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "do-santiago-de-los-caballeros",
+      "mission_type": "consulate_general",
+      "status": "active",
+      "confidence": "likely",
+      "joint_mission": null,
+      "google_place_id": "ChIJsXpCaGbPsY4R_a9_OBcLTBo",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Haiti",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJsXpCaGbPsY4R_a9_OBcLTBo&query_place_id=ChIJsXpCaGbPsY4R_a9_OBcLTBo",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "do-santo-domingo",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJFX6ITtSJr44R23M7bQn7E9Q",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Haiti",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJFX6ITtSJr44R23M7bQn7E9Q&query_place_id=ChIJFX6ITtSJr44R23M7bQn7E9Q",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "ec-quito",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJa7Jzx3Oa1ZER5dkQK2hlW20",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Haiti",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.cancilleria.gob.ec/wp-content/uploads/2025/02/Lista_Diplomatica_Ecuador_02_25.pdf",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJa7Jzx3Oa1ZER5dkQK2hlW20&query_place_id=ChIJa7Jzx3Oa1ZER5dkQK2hlW20",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "es-madrid",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJFWLFRnAlQg0Rr1drESHWJKk",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Haiti",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJFWLFRnAlQg0Rr1drESHWJKk&query_place_id=ChIJFWLFRnAlQg0Rr1drESHWJKk",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "fr-paris",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJgbPKeJVv5kcRpF8IGAGUUcw",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Haiti",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJgbPKeJVv5kcRpF8IGAGUUcw&query_place_id=ChIJgbPKeJVv5kcRpF8IGAGUUcw",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "gb-london",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJoSHbezQbdkgRFCyMDp6LGXE",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://assets.publishing.service.gov.uk/media/6af468b6a4004bdbe54e54ee/LONDON_DIPLOMATIC_LIST_-__NOVEMBER_2026.odt",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Haiti",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJoSHbezQbdkgRFCyMDp6LGXE&query_place_id=ChIJoSHbezQbdkgRFCyMDp6LGXE",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "gf-cayenne",
+      "mission_type": "consulate_general",
+      "status": "active",
+      "confidence": "likely",
+      "joint_mission": null,
+      "google_place_id": "ChIJpTjTFgA9Eo0RontKvGh0AZI",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Haiti",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJpTjTFgA9Eo0RontKvGh0AZI&query_place_id=ChIJpTjTFgA9Eo0RontKvGh0AZI",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "gp-pointe-a-pitre",
+      "mission_type": "consulate",
+      "status": "active",
+      "confidence": "likely",
+      "joint_mission": null,
+      "google_place_id": "ChIJn3DlHE5FE4wR1nDy7JwRVLk",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Haiti",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJn3DlHE5FE4wR1nDy7JwRVLk&query_place_id=ChIJn3DlHE5FE4wR1nDy7JwRVLk",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "it-rome",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJY55HrXRhLxMRBxi7s47IcUg",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Haiti",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJY55HrXRhLxMRBxi7s47IcUg&query_place_id=ChIJY55HrXRhLxMRBxi7s47IcUg",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "jp-tokyo",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJrZeJdACLGGARSLqpgUQ41Ms",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Haiti",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJrZeJdACLGGARSLqpgUQ41Ms&query_place_id=ChIJrZeJdACLGGARSLqpgUQ41Ms",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "ma-dakhla",
+      "mission_type": "consulate_general",
+      "status": "active",
+      "confidence": "likely",
+      "joint_mission": null,
+      "google_place_id": "ChIJUZ9qPABJIgwRBcIWH_Tw9fM",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Haiti",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJUZ9qPABJIgwRBcIWH_Tw9fM&query_place_id=ChIJUZ9qPABJIgwRBcIWH_Tw9fM",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "ma-rabat",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJTy4Mo7Ftpw0RLDoYqDZQtK4",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Haiti",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJTy4Mo7Ftpw0RLDoYqDZQtK4&query_place_id=ChIJTy4Mo7Ftpw0RLDoYqDZQtK4",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "mx-mexico-city",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJEbPiI5wB0oURiPU_wxDaWrQ",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Haiti",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJEbPiI5wB0oURiPU_wxDaWrQ&query_place_id=ChIJEbPiI5wB0oURiPU_wxDaWrQ",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "mx-tapachula",
+      "mission_type": "consulate_general",
+      "status": "active",
+      "confidence": "likely",
+      "joint_mission": null,
+      "google_place_id": "ChIJsw2nZhUPjoURtiyUt3Bo_Co",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Haiti",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://re.sre.gob.mx/acreditadas/",
+          "kind": "other",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJsw2nZhUPjoURtiyUt3Bo_Co&query_place_id=ChIJsw2nZhUPjoURtiyUt3Bo_Co",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "mx-tijuana",
+      "mission_type": "consulate_general",
+      "status": "active",
+      "confidence": "likely",
+      "joint_mission": null,
+      "google_place_id": null,
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Haiti",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        { "url": "https://re.sre.gob.mx/acreditadas/", "kind": "other", "checked_at": "2026-11-30" }
+      ]
+    },
+    {
+      "city_id": "pa-panama-city",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJzRmrmAKprI8R5QbQ8xsgxr4",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Haiti",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJzRmrmAKprI8R5QbQ8xsgxr4&query_place_id=ChIJzRmrmAKprI8R5QbQ8xsgxr4",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "qa-doha",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJPWYPz0fDRT4R71F3ELWRJXM",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Haiti",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJPWYPz0fDRT4R71F3ELWRJXM&query_place_id=ChIJPWYPz0fDRT4R71F3ELWRJXM",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "sr-paramaribo",
+      "mission_type": "consulate_general",
+      "status": "active",
+      "confidence": "likely",
+      "joint_mission": null,
+      "google_place_id": "ChIJISVAKsbLCY0R-paWOzMgohI",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Haiti",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJISVAKsbLCY0R-paWOzMgohI&query_place_id=ChIJISVAKsbLCY0R-paWOzMgohI",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "tw-taipei",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJEVrD7IiuQjQRTdfc6rwHDEM",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Haiti",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJEVrD7IiuQjQRTdfc6rwHDEM&query_place_id=ChIJEVrD7IiuQjQRTdfc6rwHDEM",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "us-atlanta",
+      "mission_type": "consulate_general",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJYyYbM-4F9YgRjRV9SJwIca8",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://www.haiti.org/jurisdiction/",
+          "kind": "other",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJYyYbM-4F9YgRjRV9SJwIca8&query_place_id=ChIJYyYbM-4F9YgRjRV9SJwIca8",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "us-boston",
+      "mission_type": "consulate_general",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJkySvggx644kRKjrHGGRp33U",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://www.haiti.org/jurisdiction/",
+          "kind": "other",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJkySvggx644kRKjrHGGRp33U&query_place_id=ChIJkySvggx644kRKjrHGGRp33U",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "us-chicago",
+      "mission_type": "consulate_general",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJi-X3NqMsDogRyTdJ6CJKPe0",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://www.haiti.org/jurisdiction/",
+          "kind": "other",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJi-X3NqMsDogRyTdJ6CJKPe0&query_place_id=ChIJi-X3NqMsDogRyTdJ6CJKPe0",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "us-miami",
+      "mission_type": "consulate_general",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJQ0zIIYa22YgRdCiqAWiIq1I",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://www.haiti.org/jurisdiction/",
+          "kind": "other",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://files.floridados.gov/media/709387/consular-corps-directory-updated-august-2025.pdf",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJQ0zIIYa22YgRdCiqAWiIq1I&query_place_id=ChIJQ0zIIYa22YgRdCiqAWiIq1I",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "us-new-york",
+      "mission_type": "permanent_mission",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": null,
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://www.un.org/dgacm/sites/www.un.org.dgacm/files/Documents_Protocol/headsofmissions.pdf",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.haiti.org/jurisdiction/",
+          "kind": "other",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "us-orlando",
+      "mission_type": "consulate_general",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJm9F1TcJ654gRgw94QtIQWEk",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://www.haiti.org/jurisdiction/",
+          "kind": "other",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://files.floridados.gov/media/709387/consular-corps-directory-updated-august-2025.pdf",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJm9F1TcJ654gRgw94QtIQWEk&query_place_id=ChIJm9F1TcJ654gRgw94QtIQWEk",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "us-washington-d-c",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJY5wK-Mu3t4kRHB7GXNuTc70",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://www.haiti.org/jurisdiction/",
+          "kind": "other",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Haiti",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJY5wK-Mu3t4kRHB7GXNuTc70&query_place_id=ChIJY5wK-Mu3t4kRHB7GXNuTc70",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "ve-caracas",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJ2cge16ZZKowR4BDuBweVC9o",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Haiti",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJ2cge16ZZKowR4BDuBweVC9o&query_place_id=ChIJ2cge16ZZKowR4BDuBweVC9o",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "vn-hanoi",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJe7kZHQCrNTERhZEkFGf3s9E",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Haiti",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        { "url": "https://vietnamhaitiembassy.org", "kind": "other", "checked_at": "2026-11-30" },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJe7kZHQCrNTERhZEkFGf3s9E&query_place_id=ChIJe7kZHQCrNTERhZEkFGf3s9E",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "za-pretoria",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJ0airrcRhlR4R62SDUgzLylk",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Haiti",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJ0airrcRhlR4R62SDUgzLylk&query_place_id=ChIJ0airrcRhlR4R62SDUgzLylk",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    }
+  ],
+  "source_id": "HTI"
+}

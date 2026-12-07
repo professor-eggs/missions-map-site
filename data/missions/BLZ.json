@@ -1,0 +1,319 @@
+{
+  "missions": [
+    {
+      "city_id": "be-brussels",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJh0qw6tHFw0cRHvXKWJOYcLg",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://mfa.gov.bz/overseas/belgium/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJh0qw6tHFw0cRHvXKWJOYcLg&query_place_id=ChIJh0qw6tHFw0cRHvXKWJOYcLg",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "ch-geneva",
+      "mission_type": "permanent_mission",
+      "status": "active",
+      "confidence": "likely",
+      "joint_mission": null,
+      "google_place_id": null,
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://mfa.gov.bz/overseas/united-nations/",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://ungeneva.org/en/blue-book/missions/member-states/belize",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "cu-havana",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJRROabQB3zYgR_7k8A5NtGhA",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://mfa.gov.bz/overseas/republic-of-cuba/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJRROabQB3zYgR_7k8A5NtGhA&query_place_id=ChIJRROabQB3zYgR_7k8A5NtGhA",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "do-santo-domingo",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJBSPc1SyKr44RvIGFwvP1Nlo",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://mfa.gov.bz/overseas/dominican-republic/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJBSPc1SyKr44RvIGFwvP1Nlo&query_place_id=ChIJBSPc1SyKr44RvIGFwvP1Nlo",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "gb-london",
+      "mission_type": "high_commission",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJLVen8rUadkgRqxi3ztQObgc",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://mfa.gov.bz/overseas/united-kingdom/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJLVen8rUadkgRqxi3ztQObgc&query_place_id=ChIJLVen8rUadkgRqxi3ztQObgc",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "gt-guatemala-city",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJGUxK1VijiYURqs65oiLKq0o",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://mfa.gov.bz/overseas/guatemala/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJGUxK1VijiYURqs65oiLKq0o&query_place_id=ChIJGUxK1VijiYURqs65oiLKq0o",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "gy-georgetown",
+      "mission_type": "high_commission",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJY_eBe8FgqaoREhJaOpBdGN8",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://mfa.gov.bz/overseas/guyana/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://pressoffice.gov.bz/?p=14588",
+          "kind": "news",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJY_eBe8FgqaoREhJaOpBdGN8&query_place_id=ChIJY_eBe8FgqaoREhJaOpBdGN8",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "hn-tegucigalpa",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJQ10OfgCjb48RvdZoAOm-APU",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://mfa.gov.bz/overseas/honduras/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJQ10OfgCjb48RvdZoAOm-APU&query_place_id=ChIJQ10OfgCjb48RvdZoAOm-APU",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "mx-mexico-city",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJ_RDjPfIB0oUR9-mEs50mqLo",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://mfa.gov.bz/overseas/mexico/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJ_RDjPfIB0oUR9-mEs50mqLo&query_place_id=ChIJ_RDjPfIB0oUR9-mEs50mqLo",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "sv-san-salvador",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJO_guBAAvY48R_P-rN85GiFk",
+      "verified_at": "2026-12-01",
+      "evidence": [
+        {
+          "url": "https://mfa.gov.bz/overseas/republic-of-el-salvador/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJO_guBAAvY48R_P-rN85GiFk&query_place_id=ChIJO_guBAAvY48R_P-rN85GiFk",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.devex.com/organizations/fundacion-salvadorena-para-el-desarrollo-economico-y-social-95972",
+          "kind": "other",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Antiguo_Cuscatl%C3%A1n",
+          "kind": "other",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "tw-taipei",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJq8x984iuQjQRz71ZtHo1ZUs",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://mfa.gov.bz/overseas/republic-of-china-taiwan/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJq8x984iuQjQRz71ZtHo1ZUs&query_place_id=ChIJq8x984iuQjQRz71ZtHo1ZUs",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "us-los-angeles",
+      "mission_type": "consulate_general",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJ6xmXJea4woARWou1YtH0xHQ",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://mfa.gov.bz/overseas/united-states-of-america-2/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJ6xmXJea4woARWou1YtH0xHQ&query_place_id=ChIJ6xmXJea4woARWou1YtH0xHQ",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "us-new-york",
+      "mission_type": "permanent_mission",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJA-wmpgNZwokR_swkh-LkRV4",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://mfa.gov.bz/overseas/united-nations/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJA-wmpgNZwokR_swkh-LkRV4&query_place_id=ChIJA-wmpgNZwokR_swkh-LkRV4",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "us-washington-d-c",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJ9Sw5K823t4kRCVwjQwIUKH8",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://mfa.gov.bz/overseas/united-states-of-america/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://w05.international.gc.ca/Protocol-Protocole/Missions.aspx?lang=eng",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJ9Sw5K823t4kRCVwjQwIUKH8&query_place_id=ChIJ9Sw5K823t4kRCVwjQwIUKH8",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    }
+  ],
+  "source_id": "BLZ"
+}

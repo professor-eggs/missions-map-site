@@ -1,0 +1,138 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "ask": [
+      "Edit(./**/knip.json)",
+      "Edit(./.actrc)",
+      "Edit(./.github/workflows/**)",
+      "Edit(./.claude/settings.json)",
+      "Edit(./scripts/**)",
+      "Write(./**/knip.json)",
+      "Write(./.actrc)",
+      "Write(./.github/workflows/**)",
+      "Write(./.claude/settings.json)",
+      "Write(./scripts/**)",
+      "Edit(./AGENTS.md)",
+      "Write(./AGENTS.md)",
+      "Edit(./CLAUDE.md)",
+      "Write(./CLAUDE.md)",
+      "Edit(./package.json)",
+      "Write(./package.json)",
+      "Edit(./wrangler.*)",
+      "Write(./wrangler.*)",
+      "Edit(./.lefthook/**)",
+      "Write(./.lefthook/**)",
+      "Edit(./lefthook*)",
+      "Write(./lefthook*)",
+      "Edit(./.claude/hooks/**)",
+      "Write(./.claude/hooks/**)",
+      "Edit(./.claude/agents/**)",
+      "Write(./.claude/agents/**)",
+      "Edit(./.claude/skills/adversarial-review/**)",
+      "Write(./.claude/skills/adversarial-review/**)",
+      "Edit(./.gitignore)",
+      "Write(./.gitignore)",
+      "Edit(./.npmrc)",
+      "Write(./.npmrc)",
+      "Edit(./.prettierignore)",
+      "Write(./.prettierignore)",
+      "Edit(./.editorconfig)",
+      "Write(./.editorconfig)",
+      "Edit(./**/.oxlintrc.json)",
+      "Write(./**/.oxlintrc.json)",
+      "Edit(./**/.oxfmtrc.json)",
+      "Write(./**/.oxfmtrc.json)",
+      "Edit(./**/.oxlintrc.jsonc)",
+      "Write(./**/.oxlintrc.jsonc)",
+      "Edit(./**/oxlint.config.*)",
+      "Write(./**/oxlint.config.*)",
+      "Edit(./**/.oxfmtrc.jsonc)",
+      "Write(./**/.oxfmtrc.jsonc)",
+      "Edit(./**/oxfmt.config.*)",
+      "Write(./**/oxfmt.config.*)",
+      "Edit(./**/tsconfig*.json)",
+      "Write(./**/tsconfig*.json)",
+      "Edit(./**/vitest.config.*)",
+      "Write(./**/vitest.config.*)",
+      "Edit(./.lefthook.*)",
+      "Write(./.lefthook.*)",
+      "Edit(./.config/lefthook.*)",
+      "Write(./.config/lefthook.*)",
+      "Edit(./.gitattributes)",
+      "Write(./.gitattributes)",
+      "Edit(./docs/config-changes/**)",
+      "Write(./docs/config-changes/**)"
+    ],
+    "deny": [
+      "Bash(*--no-veri*)",
+      "Bash(*LEFTHOOK=*)",
+      "Bash(*LEFTHOOK:=*)",
+      "Bash(*LEFTHOOK_*)",
+      "Bash(*hooksPath*)",
+      "Bash(*hookspath*)",
+      "Bash(*HOOKSPATH*)",
+      "Bash(*GIT_CONFIG_*)",
+      "Edit(./lefthook-local.*)",
+      "Write(./lefthook-local.*)",
+      "Edit(./.lefthook-local.*)",
+      "Write(./.lefthook-local.*)",
+      "Edit(./.lefthook-local)",
+      "Write(./.lefthook-local)",
+      "Edit(./.lefthook-local/**)",
+      "Write(./.lefthook-local/**)",
+      "Edit(./.config/lefthook-local.*)",
+      "Write(./.config/lefthook-local.*)",
+      "Edit(./.claude/settings.local.json)",
+      "Write(./.claude/settings.local.json)",
+      "Edit(./.git/**)",
+      "Edit(~/.gitconfig)",
+      "Edit(~/.config/git/**)",
+      "Edit(~/.actrc)",
+      "Edit(~/.config/act/**)",
+      "Edit(//etc/gitconfig)",
+      "Write(./.git/**)",
+      "Write(~/.gitconfig)",
+      "Write(~/.config/git/**)",
+      "Write(~/.actrc)",
+      "Write(~/.config/act/**)",
+      "Write(//etc/gitconfig)"
+    ]
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"$CLAUDE_PROJECT_DIR\"/scripts/setup-cloud-env.sh",
+            "timeout": 600
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write|MultiEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"$CLAUDE_PROJECT_DIR\"/.claude/hooks/lint-edited-file.sh",
+            "timeout": 60
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "f=\"$CLAUDE_PROJECT_DIR/.claude/hooks/block-hook-bypass.sh\"; [ -f \"$f\" ] || { echo \"Blocked by the guardrails: the bypass hook script is missing.\" >&2; exit 2; }; bash \"$f\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

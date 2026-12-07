@@ -1,0 +1,30 @@
+name: Correction
+description: Suggest a correction or an update to the diplomatic missions map.
+title: "Correction: "
+labels: ["correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping keep the map accurate. You can also use the corrections page on the site: https://caricom-missions-map.mangobyte.dev/corrections
+  - type: input
+    id: location
+    attributes:
+      label: Which mission or city?
+      description: The country that keeps the mission and the city it is in, for example "Jamaica in Ottawa".
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What should change?
+      description: Say what is wrong or missing, such as a moved embassy, a new mission or a wrong map location.
+    validations:
+      required: true
+  - type: input
+    id: evidence
+    attributes:
+      label: Source
+      description: A link to an official page that shows it, such as a foreign ministry website.
+    validations:
+      required: false

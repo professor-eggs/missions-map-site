@@ -1,0 +1,4 @@
+-P ubuntu-latest=catthehacker/ubuntu@sha256:041c3c06112706d01f607d8f127ccd6cf65589469063152aeca5550cad4e7a27
+--pull=false
+--env RUNNER_TOOL_CACHE=/opt/hostedtoolcache
+--env RUNNER_TEMP=/tmp

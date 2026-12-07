@@ -1,0 +1,98 @@
+[
+  {
+    "id": "un",
+    "acronym": "UN",
+    "name": "United Nations",
+    "website": "https://www.un.org",
+    "locations": [
+      ["us-new-york", "headquarters"],
+      ["ch-geneva", "office"],
+      ["at-vienna", "office"],
+      ["ke-nairobi", "office"]
+    ]
+  },
+  {
+    "id": "oas",
+    "acronym": "OAS",
+    "name": "Organization of American States",
+    "website": "https://www.oas.org",
+    "locations": [["us-washington-d-c", "headquarters"]]
+  },
+  {
+    "id": "eu",
+    "acronym": "EU",
+    "name": "European Union",
+    "website": "https://european-union.europa.eu",
+    "locations": [["be-brussels", "headquarters"]]
+  },
+  {
+    "id": "oacps",
+    "acronym": "OACPS",
+    "name": "Organisation of African, Caribbean and Pacific States",
+    "website": "https://www.oacps.org",
+    "locations": [["be-brussels", "headquarters"]]
+  },
+  {
+    "id": "wto",
+    "acronym": "WTO",
+    "name": "World Trade Organization",
+    "website": "https://www.wto.org",
+    "locations": [["ch-geneva", "headquarters"]]
+  },
+  {
+    "id": "unesco",
+    "acronym": "UNESCO",
+    "name": "United Nations Educational, Scientific and Cultural Organization",
+    "website": "https://www.unesco.org",
+    "locations": [["fr-paris", "headquarters"]]
+  },
+  {
+    "id": "fao",
+    "acronym": "FAO",
+    "name": "Food and Agriculture Organization of the United Nations",
+    "website": "https://www.fao.org",
+    "locations": [["it-rome", "headquarters"]]
+  },
+  {
+    "id": "imo",
+    "acronym": "IMO",
+    "name": "International Maritime Organization",
+    "website": "https://www.imo.org",
+    "locations": [["gb-london", "headquarters"]]
+  },
+  {
+    "id": "commonwealth",
+    "acronym": "ComSec",
+    "name": "Commonwealth Secretariat",
+    "website": "https://thecommonwealth.org",
+    "locations": [["gb-london", "headquarters"]]
+  },
+  {
+    "id": "au",
+    "acronym": "AU",
+    "name": "African Union",
+    "website": "https://au.int",
+    "locations": [["et-addis-ababa", "headquarters"]]
+  },
+  {
+    "id": "caricom",
+    "acronym": "CARICOM",
+    "name": "Caribbean Community Secretariat",
+    "website": "https://caricom.org",
+    "locations": [["gy-georgetown", "headquarters"]]
+  },
+  {
+    "id": "oecs",
+    "acronym": "OECS",
+    "name": "Organisation of Eastern Caribbean States",
+    "website": "https://www.oecs.int",
+    "locations": [["lc-castries", "headquarters"]]
+  },
+  {
+    "id": "acs",
+    "acronym": "ACS",
+    "name": "Association of Caribbean States",
+    "website": "https://www.acs-aec.org",
+    "locations": [["tt-port-of-spain", "headquarters"]]
+  }
+]

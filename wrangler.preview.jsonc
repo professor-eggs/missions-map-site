@@ -1,0 +1,14 @@
+// The preview site (missions-map-preview.professor-eggs.workers.dev): static files only. It has no
+// Worker code, no database and no secrets, so it cannot reach production data or send mail. Its
+// /api/atlas is a file made from the local seeded database by scripts/deploy-preview.sh, which is
+// the supported way to deploy it (docs/config-changes/0019-static-preview-config.md).
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "missions-map-preview",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": true,
+  "assets": {
+    "directory": "dist/preview",
+    "not_found_handling": "single-page-application",
+  },
+}

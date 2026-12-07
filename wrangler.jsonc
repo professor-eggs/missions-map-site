@@ -1,0 +1,52 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "missions-map",
+  "compatibility_date": "2026-11-01",
+  "main": "src/server/worker.ts",
+  // Production answers only on its own domain: no workers.dev address and no per-version preview
+  // URLs. The preview site is a separate, static Worker (wrangler.preview.jsonc).
+  "workers_dev": false,
+  "preview_urls": false,
+  // The production address (docs/config-changes/0015-production-domain.md).
+  "routes": [{ "pattern": "caricom-missions-map.mangobyte.dev", "custom_domain": true }],
+  "assets": {
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api", "/api/*"],
+  },
+  // The corrections form (POST /api/corrections): where it sends, and the secrets it reads from
+  // the account's Secrets Store (docs/config-changes/0014-corrections-form-bindings.md; address
+  // changed in 0016).
+  "vars": {
+    "CORRECTIONS_TO": "cmm-corrections@mangobyte.dev",
+    "CORRECTIONS_FROM": "Missions map corrections <cmm-corrections@mangobyte.dev>",
+  },
+  "secrets_store_secrets": [
+    {
+      "binding": "RESEND_API_KEY",
+      "store_id": "0f141374d3d847b0a745c3bbf32649d4",
+      "secret_name": "MISSIONS_MAP_PROD_RESEND_API_KEY",
+    },
+    {
+      "binding": "TURNSTILE_SECRET_KEY",
+      "store_id": "0f141374d3d847b0a745c3bbf32649d4",
+      "secret_name": "MISSIONS_MAP_PROD_TURNSTILE_SECRET_KEY",
+    },
+  ],
+  // A rate limit on the corrections form: 5 sends a minute per visitor address, approximate and
+  // counted per Cloudflare location (docs/config-changes/0018-corrections-rate-limit.md).
+  "ratelimits": [
+    {
+      "name": "CORRECTIONS_LIMIT",
+      "namespace_id": "1801",
+      "simple": { "limit": 5, "period": 60 },
+    },
+  ],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "missions-map",
+      "database_id": "513be977-480a-49bc-ab35-d653d074ee02",
+      "migrations_dir": "migrations",
+    },
+  ],
+}
