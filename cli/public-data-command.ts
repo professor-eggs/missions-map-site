@@ -1,9 +1,27 @@
+import { spawn } from "node:child_process";
+import { once } from "node:events";
 import { access, mkdir, readdir, readFile, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 
 import { complain, say } from "./output.ts";
 import { droppedFields } from "./public-data/dropped-fields.ts";
 import { isPublicFileName, publicCopy } from "./public-data/redact.ts";
+
+/**
+ * The files every data checkout has. A checkout missing one is partial or old, and exporting it
+ * would delete the file here.
+ */
+const REQUIRED_FILES = [
+  "countries.json",
+  "extra-cities.json",
+  "organizations.json",
+  "regions.json",
+  "rejected-claims.json",
+  "source-states.json",
+] as const;
+
+/** This repository's formatter, so the export's output is final without a separate step. */
+const FORMATTER = path.join(import.meta.dirname, "..", "node_modules", ".bin", "oxfmt");
 
 /** One data file's public copy, with what was left out of it besides notes. */
 interface PublicFile {
@@ -90,6 +108,39 @@ async function exists(file: string): Promise<boolean> {
 }
 
 /**
+ * The files every data checkout has that this source lacks.
+ * @param data The source's data/ directory.
+ * @returns The missing files, by their path under data/.
+ */
+async function missingFiles(data: string): Promise<string[]> {
+  const present = await Promise.all(
+    REQUIRED_FILES.map(async (name) => {
+      const found = await exists(path.join(data, name));
+      return found;
+    }),
+  );
+  return REQUIRED_FILES.filter((_name, index) => present[index] !== true);
+}
+
+/**
+ * Lays out the written files with this repository's formatter.
+ * @param target This repository's root.
+ * @param names The written files, by their path under data/.
+ */
+async function format(target: string, names: readonly string[]): Promise<void> {
+  const files = names.map((name) => path.join("data", name));
+  const formatter = spawn(FORMATTER, files, {
+    cwd: target,
+    stdio: ["ignore", "ignore", "inherit"],
+  });
+  const closed: readonly unknown[] = await once(formatter, "close");
+  const code = closed.at(0);
+  if (code !== 0) {
+    throw new Error(`The formatter failed on the exported files (exit ${String(code)}).`);
+  }
+}
+
+/**
  * Writes the public copies into this repository's data/, then deletes the JSON files the data
  * repository no longer has.
  * @param target This repository's root.
@@ -106,9 +157,12 @@ async function replaceData(target: string, copies: readonly PublicFile[]): Promi
     copies.map(async ({ copy, name }) => {
       const destination = path.join(target, "data", name);
       await mkdir(path.dirname(destination), { recursive: true });
-      // Written compact; npm run format in this checkout lays it out.
       await writeFile(destination, `${JSON.stringify(copy)}\n`);
     }),
+  );
+  await format(
+    target,
+    copies.map(({ name }) => name),
   );
   // Deleted only once every copy is written.
   await Promise.all(
@@ -138,7 +192,7 @@ function report(source: string, copies: readonly PublicFile[], stale: readonly s
   if (stale.length > 0) {
     say(`Deleted files the data repository no longer has: ${stale.join(", ")}.`);
   }
-  say("Next: npm run format, then npm run seed:build.");
+  say("Next: npm run seed:build.");
 }
 
 /**
@@ -146,11 +200,11 @@ function report(source: string, copies: readonly PublicFile[], stale: readonly s
  * repository's data/, and deletes JSON files here that the data repository no longer has. Its
  * text files (the original scan, the open questions) stay private; data/LICENSE.md and
  * data/flags/SOURCE.md are kept in this repository. Stops, writing nothing, if the source is not
- * a data checkout or any file cannot be published (an unknown file, or a mission with no public
+ * a full data checkout (one of the files every checkout has is missing) or any file cannot be published (an unknown file, or a mission with no public
  * source). A failed write (a full disk, say) can leave data/ partly updated; `git checkout data/`
  * restores it. Rejected claims keep the latest check date of all
  * their evidence, private sources included.
- * Afterwards: npm run format, then npm run seed:build.
+ * Afterwards: npm run seed:build.
  * @param source A checkout of professor-eggs/missions-map-data.
  * @param target This repository's root.
  * @returns The exit code.
@@ -162,6 +216,13 @@ async function runPublicExport(source: string, target: string): Promise<number> 
     !(await exists(path.join(data, "missions")))
   ) {
     complain(`${source} is not a checkout of the data repository (no data/missions/).`);
+    return 1;
+  }
+  const missing = await missingFiles(data);
+  if (missing.length > 0) {
+    complain(
+      `Nothing written. ${source} is a partial data checkout; missing: ${missing.join(", ")}.`,
+    );
     return 1;
   }
   const copies = await publicFiles(data).catch(String);

@@ -1,4 +1,4 @@
-import { mkdir, mkdtemp, readFile, writeFile } from "node:fs/promises";
+import { mkdir, mkdtemp, readFile, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import path from "node:path";
 
@@ -11,6 +11,15 @@ const MISSION = {
   evidence: [{ checked_at: "2026-11-30", kind: "host_list", url: "https://example.gov/list" }],
   notes: "Private",
 };
+
+/** The list files every data checkout has besides countries.json. */
+const LISTS = [
+  "extra-cities.json",
+  "organizations.json",
+  "regions.json",
+  "rejected-claims.json",
+  "source-states.json",
+] as const;
 
 /**
  * Writes a JSON file, creating its folder.
@@ -34,6 +43,12 @@ async function checkouts(): Promise<{ readonly source: string; readonly target: 
     missions: [MISSION],
     source_id: "JAM",
   });
+  await put(path.join(source, "data", "countries.json"), { countries: [] });
+  await Promise.all(
+    LISTS.map(async (name) => {
+      await put(path.join(source, "data", name), []);
+    }),
+  );
   await put(path.join(target, "data", "missions", "OLD.json"), { missions: [], source_id: "OLD" });
   return { source, target };
 }
@@ -89,5 +104,29 @@ describe("the public data export", () => {
     vi.spyOn(console, "error").mockReturnValue();
     const { target } = await checkouts();
     await expect(runPublicExport(target, target)).resolves.toBe(1);
+  });
+});
+
+describe("the public data export's safeguards", () => {
+  it("refuses a partial data checkout and deletes nothing", async () => {
+    expect.hasAssertions();
+    const complaint = vi.spyOn(console, "error").mockReturnValue();
+    const { source, target } = await checkouts();
+    await put(path.join(target, "data", "organizations.json"), []);
+    await rm(path.join(source, "data", "organizations.json"));
+    await expect(runPublicExport(source, target)).resolves.toBe(1);
+    expect(complaint).toHaveBeenCalledWith(expect.stringMatching(/missing: organizations\.json/u));
+    await expect(readFile(path.join(target, "data", "organizations.json"), "utf8")).resolves.toBe(
+      "[]",
+    );
+  });
+
+  it("writes formatted files", async () => {
+    expect.hasAssertions();
+    vi.spyOn(console, "log").mockReturnValue();
+    const { source, target } = await checkouts();
+    await expect(runPublicExport(source, target)).resolves.toBe(0);
+    const written = await readFile(path.join(target, "data", "missions", "JAM.json"), "utf8");
+    expect(written).toContain('\n  "missions": [\n');
   });
 });
