@@ -1,0 +1,33 @@
+[
+  {
+    "country_iso3": "USA",
+    "name": "New York",
+    "lat": 40.7128,
+    "lng": -74.006,
+    "label_organization": "un"
+  },
+  { "country_iso3": "CHE", "name": "Geneva", "lat": 46.2044, "lng": 6.1432 },
+  { "country_iso3": "NLD", "name": "The Hague", "lat": 52.0705, "lng": 4.3007 },
+  { "country_iso3": "BEN", "name": "Cotonou", "lat": 6.3703, "lng": 2.3912 },
+  { "country_iso3": "CAN", "name": "Toronto", "lat": 43.7019, "lng": -79.422 },
+  { "country_iso3": "CAN", "name": "Montreal", "lat": 45.5019, "lng": -73.5852 },
+  { "country_iso3": "USA", "name": "Miami", "lat": 25.7896, "lng": -80.2261 },
+  { "country_iso3": "USA", "name": "Coral Gables", "lat": 25.7154, "lng": -80.2911 },
+  { "country_iso3": "USA", "name": "Atlanta", "lat": 33.832, "lng": -84.4019 },
+  { "country_iso3": "USA", "name": "Los Angeles", "lat": 33.9919, "lng": -118.1819 },
+  { "country_iso3": "USA", "name": "Orlando", "lat": 28.5119, "lng": -81.382 },
+  { "country_iso3": "USA", "name": "Boston", "lat": 42.3319, "lng": -71.072 },
+  { "country_iso3": "USA", "name": "Chicago", "lat": 41.8319, "lng": -87.752 },
+  { "country_iso3": "SUR", "name": "Nieuw Nickerie", "lat": 5.9504, "lng": -56.99 },
+  { "country_iso3": "BRA", "name": "Boa Vista", "lat": 2.8161, "lng": -60.666 },
+  { "country_iso3": "BRA", "name": "Belém", "lat": -1.4481, "lng": -48.482 },
+  { "country_iso3": "DOM", "name": "Santiago de los Caballeros", "lat": 19.5, "lng": -70.67 },
+  { "country_iso3": "DOM", "name": "Barahona", "lat": 18.2004, "lng": -71.1 },
+  { "country_iso3": "DOM", "name": "Dajabón", "lat": 19.548, "lng": -71.705 },
+  { "country_iso3": "DOM", "name": "Higüey", "lat": 18.616, "lng": -68.708 },
+  { "country_iso3": "MEX", "name": "Tapachula", "lat": 14.9, "lng": -92.27 },
+  { "country_iso3": "MEX", "name": "Tijuana", "lat": 32.502, "lng": -117.0819 },
+  { "country_iso3": "GLP", "name": "Pointe-à-Pitre", "lat": 16.2415, "lng": -61.533 },
+  { "country_iso3": "GUF", "name": "Saint-Laurent-du-Maroni", "lat": 5.4976, "lng": -54.0325 },
+  { "country_iso3": "MAR", "name": "Dakhla", "lat": 23.7141, "lng": -15.9368 }
+]

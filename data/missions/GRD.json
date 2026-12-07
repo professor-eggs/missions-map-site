@@ -1,0 +1,301 @@
+{
+  "missions": [
+    {
+      "city_id": "be-brussels",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJvTmeFITDw0cR5Mt-YPqsDX0",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Grenada",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://grenadaembassyusa.org/directory/",
+          "kind": "other",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.government.nl/topics/embassies-consulates-and-other-representations/overview-countries-and-regions/grenada/embassy-of-grenada-1050-bruxelles",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJvTmeFITDw0cR5Mt-YPqsDX0&query_place_id=ChIJvTmeFITDw0cR5Mt-YPqsDX0",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "ca-ottawa",
+      "mission_type": "high_commission",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJg3WIotEFzkwRr9jYUd_5EEg",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://drealfmgrenada.com/?p=13546",
+          "kind": "other",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://search.open.canada.ca/briefingt/record/pco-bcp%2CTBD-PM-00840",
+          "kind": "other",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJg3WIotEFzkwRr9jYUd_5EEg&query_place_id=ChIJg3WIotEFzkwRr9jYUd_5EEg",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "ca-toronto",
+      "mission_type": "consulate_general",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJE9ztMsk0K4gRAYLE9TtBC9k",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Grenada",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://grenadaembassyusa.org/directory/",
+          "kind": "other",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://international.gc.ca/country-pays/grenada-grenade/relations.aspx?lang=eng",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJE9ztMsk0K4gRAYLE9TtBC9k&query_place_id=ChIJE9ztMsk0K4gRAYLE9TtBC9k",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "cn-beijing",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJyXm6C5qs8TURqJRRdsiGAxg",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Grenada",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://grenadaembassyusa.org/directory/",
+          "kind": "other",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJyXm6C5qs8TURqJRRdsiGAxg&query_place_id=ChIJyXm6C5qs8TURqJRRdsiGAxg",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "cu-havana",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJWfs2VYB3zYgRTSHXXWniCMM",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Grenada",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://grenadaembassyusa.org/directory/",
+          "kind": "other",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJWfs2VYB3zYgRTSHXXWniCMM&query_place_id=ChIJWfs2VYB3zYgRTSHXXWniCMM",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "gb-london",
+      "mission_type": "high_commission",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJtYO7OpEPdkgRS2RWDh2l6gU",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Grenada",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://grenadaembassyusa.org/directory/",
+          "kind": "other",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJtYO7OpEPdkgRS2RWDh2l6gU&query_place_id=ChIJtYO7OpEPdkgRS2RWDh2l6gU",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "ru-moscow",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJa-gPQkpKtUYRao8olJVUyC8",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Grenada",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://grenadaembassyusa.org/directory/",
+          "kind": "other",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJa-gPQkpKtUYRao8olJVUyC8&query_place_id=ChIJa-gPQkpKtUYRao8olJVUyC8",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "us-miami",
+      "mission_type": "consulate_general",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJDQdBGm-z2YgRiKs2cxQFtew",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Grenada",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://grenadaembassyusa.org/directory/",
+          "kind": "other",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJDQdBGm-z2YgRiKs2cxQFtew&query_place_id=ChIJDQdBGm-z2YgRiKs2cxQFtew",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "us-new-york",
+      "mission_type": "permanent_mission",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJwzshOANZwokR_-cQInJkyfE",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Grenada",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://grenadaembassyusa.org/directory/",
+          "kind": "other",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJwzshOANZwokR_-cQInJkyfE&query_place_id=ChIJwzshOANZwokR_-cQInJkyfE",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "us-washington-d-c",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJJedtEcS3t4kRAV2SgI8VYpw",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Grenada",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://grenadaembassyusa.org/directory/",
+          "kind": "other",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJJedtEcS3t4kRAV2SgI8VYpw&query_place_id=ChIJJedtEcS3t4kRAV2SgI8VYpw",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "ve-caracas",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJeXZSRU9ZKowRVvkExdNYBQ8",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Grenada",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://grenadaembassyusa.org/directory/",
+          "kind": "other",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJeXZSRU9ZKowRVvkExdNYBQ8&query_place_id=ChIJeXZSRU9ZKowRVvkExdNYBQ8",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    }
+  ],
+  "source_id": "GRD"
+}

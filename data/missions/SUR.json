@@ -1,0 +1,492 @@
+{
+  "missions": [
+    {
+      "city_id": "be-brussels",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJuxlufe7Ew0cRoK92wau6d10",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Suriname",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJuxlufe7Ew0cRoK92wau6d10&query_place_id=ChIJuxlufe7Ew0cRoK92wau6d10",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "br-belem",
+      "mission_type": "consulate_general",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJ9_eX55GOpJIRd8_PUVOgksE",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Suriname",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJ9_eX55GOpJIRd8_PUVOgksE&query_place_id=ChIJ9_eX55GOpJIRd8_PUVOgksE",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "br-brasilia",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJbUaA02kkWpMR2L2QoozFYaA",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Suriname",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJbUaA02kkWpMR2L2QoozFYaA&query_place_id=ChIJbUaA02kkWpMR2L2QoozFYaA",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "ch-geneva",
+      "mission_type": "permanent_mission",
+      "status": "active",
+      "confidence": "likely",
+      "joint_mission": null,
+      "google_place_id": null,
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://ungeneva.org/en/blue-book/missions/member-states/suriname",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.ungeneva.org/en/news-media/presentation-of-credentials/2026/08/new-permanent-representative-suriname-presents",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "cn-beijing",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJKRzFsjyt8TUR8J2gB7Fct1g",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Suriname",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJKRzFsjyt8TUR8J2gB7Fct1g&query_place_id=ChIJKRzFsjyt8TUR8J2gB7Fct1g",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "cu-havana",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJuZ9Tzkl3zYgRNOMge3ry5JM",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Suriname",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJuZ9Tzkl3zYgRNOMge3ry5JM&query_place_id=ChIJuZ9Tzkl3zYgRNOMge3ry5JM",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "cw-willemstad",
+      "mission_type": "consulate_general",
+      "status": "active",
+      "confidence": "likely",
+      "joint_mission": null,
+      "google_place_id": null,
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Suriname",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.government.nl/topics/embassies-consulates-and-other-representations/overview-countries-and-regions/suriname",
+          "kind": "other",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "fr-paris",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJP82NG6165kcR1_5m29KduPo",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Suriname",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJP82NG6165kcR1_5m29KduPo&query_place_id=ChIJP82NG6165kcR1_5m29KduPo",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "gf-cayenne",
+      "mission_type": "consulate_general",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJY40pwzM9Eo0ReXPJlBQACrc",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Suriname",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJY40pwzM9Eo0ReXPJlBQACrc&query_place_id=ChIJY40pwzM9Eo0ReXPJlBQACrc",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "gf-saint-laurent-du-maroni",
+      "mission_type": "consulate_general",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJEwtfNzzLDo0RONXJI6MgKsQ",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Suriname",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJEwtfNzzLDo0RONXJI6MgKsQ&query_place_id=ChIJEwtfNzzLDo0RONXJI6MgKsQ",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "gh-accra",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "likely",
+      "joint_mission": null,
+      "google_place_id": null,
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://mfa.gov.gh/?p=3695",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Suriname",
+          "kind": "other",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://ghanaiantimes.com.gh/suriname-establishes-1st-african-embassy-in-accra",
+          "kind": "news",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://keynews.sr/ambassadeur-graand-galon-overhandigt-geloofsbrieven-aan-president-ghana",
+          "kind": "news",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.ghanaweb.com/blogs/attractivenews/Suriname-Ambassador-to-Ghana-H-E-Fidelia-Graand-Galon-Installed-as-Development-Queen-Mother-of-Otublohum-12221",
+          "kind": "news",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "gy-georgetown",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJqcvq_gPvr40RbGdweBlHHCs",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Suriname",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJqcvq_gPvr40RbGdweBlHHCs&query_place_id=ChIJqcvq_gPvr40RbGdweBlHHCs",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "id-jakarta",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJ0Ut9Lhb0aS4R8bP6SAcj-Lw",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Suriname",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJ0Ut9Lhb0aS4R8bP6SAcj-Lw&query_place_id=ChIJ0Ut9Lhb0aS4R8bP6SAcj-Lw",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "in-new-delhi",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "likely",
+      "joint_mission": null,
+      "google_place_id": "ChIJVVVVVWEdDTkRob-dR4lijBo",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Suriname",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJVVVVVWEdDTkRob-dR4lijBo&query_place_id=ChIJVVVVVWEdDTkRob-dR4lijBo",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "ma-dakhla",
+      "mission_type": "consulate_general",
+      "status": "active",
+      "confidence": "likely",
+      "joint_mission": null,
+      "google_place_id": null,
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://diplomatie.ma/en/republic-suriname-opens-consulate-general-dakhla",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Suriname",
+          "kind": "other",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "ma-rabat",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "likely",
+      "joint_mission": null,
+      "google_place_id": null,
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://diplomatie.ma/en/suriname-announces-forthcoming-opening-embassy-rabat-and-consulate-dakhla",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://medias24.com/2022/05/25/le-suriname-ouvre-une-ambassade-a-rabat-et-un-consulat-general-a-dakhla/",
+          "kind": "news",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://snrtnews.com/fr/article/inauguration-a-rabat-de-lambassade-du-suriname-43652",
+          "kind": "news",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://keynews.sr/sherif-abdoelrahman-nieuwe-surinaamse-ambassadeur-voor-marokko",
+          "kind": "news",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "nl-amsterdam",
+      "mission_type": "consulate_general",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJu1eF7HQKxkcRMkwL_536SAc",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://www.government.nl/topics/embassies-consulates-and-other-representations/overview-countries-and-regions/suriname",
+          "kind": "other",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJu1eF7HQKxkcRMkwL_536SAc&query_place_id=ChIJu1eF7HQKxkcRMkwL_536SAc",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "nl-the-hague",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJgcLrKMmwxUcRgO0daq7bYvM",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://government.nl/topics/embassies-consulates-and-other-representations/overview-countries-and-regions/suriname/embassy-of-the-republic-of-suriname-s-gravenhage",
+          "kind": "other",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJgcLrKMmwxUcRgO0daq7bYvM&query_place_id=ChIJgcLrKMmwxUcRgO0daq7bYvM",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "us-miami",
+      "mission_type": "consulate_general",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJ2SkIQr-52YgRxxjJ_gabLxk",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Suriname",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJ2SkIQr-52YgRxxjJ_gabLxk&query_place_id=ChIJ2SkIQr-52YgRxxjJ_gabLxk",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "us-new-york",
+      "mission_type": "permanent_mission",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJ62gVTjNZwokRdg7NlmqgJGY",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Suriname",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJ62gVTjNZwokRdg7NlmqgJGY&query_place_id=ChIJ62gVTjNZwokRdg7NlmqgJGY",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "us-washington-d-c",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJVXtius7Jt4kR025dasAlH5I",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://w05.international.gc.ca/Protocol-Protocole/Missions.aspx?lang=eng",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJVXtius7Jt4kR025dasAlH5I&query_place_id=ChIJVXtius7Jt4kR025dasAlH5I",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "ve-caracas",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJBSb_3KZZKowRFRKKnqwsbBA",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Suriname",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJBSb_3KZZKowRFRKKnqwsbBA&query_place_id=ChIJBSb_3KZZKowRFRKKnqwsbBA",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    }
+  ],
+  "source_id": "SUR"
+}

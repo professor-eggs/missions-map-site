@@ -1,0 +1,225 @@
+{
+  "missions": [
+    {
+      "city_id": "ca-toronto",
+      "mission_type": "consulate_general",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJZQy8fvzM1IkR9nXS6RPEFdY",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://w05.international.gc.ca/Protocol-Protocole/Consular-Consulats.aspx?lang=eng",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://stluciaconsulate.ca/resources/overseas-missions/",
+          "kind": "other",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJZQy8fvzM1IkR9nXS6RPEFdY&query_place_id=ChIJZQy8fvzM1IkR9nXS6RPEFdY",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "cu-havana",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "likely",
+      "joint_mission": null,
+      "google_place_id": null,
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://stluciaconsulate.ca/resources/overseas-missions/",
+          "kind": "other",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "fr-paris",
+      "mission_type": "permanent_mission",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJEViA4uVv5kcRl91zdGcB4D0",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://ich.unesco.org/en/state/saint-lucia-LC?info=contacts",
+          "kind": "other",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.govt.lc/diplomatic-representatives",
+          "kind": "other",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJEViA4uVv5kcRl91zdGcB4D0&query_place_id=ChIJEViA4uVv5kcRl91zdGcB4D0",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "gb-london",
+      "mission_type": "high_commission",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJgXFgLmAFdkgR0ksKau4DgGk",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://stluciaconsulate.ca/resources/overseas-missions/",
+          "kind": "other",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJgXFgLmAFdkgR0ksKau4DgGk&query_place_id=ChIJgXFgLmAFdkgR0ksKau4DgGk",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "mq-fort-de-france",
+      "mission_type": "consulate_general",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJJymUcRynaowR9sfEtw9UBQk",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://stluciaconsulate.ca/resources/overseas-missions/",
+          "kind": "other",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJJymUcRynaowR9sfEtw9UBQk&query_place_id=ChIJJymUcRynaowR9sfEtw9UBQk",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "tw-taipei",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJh1zH8E-vQjQR9gKOfRTM7Ro",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://stluciaconsulate.ca/resources/overseas-missions/",
+          "kind": "other",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJh1zH8E-vQjQR9gKOfRTM7Ro&query_place_id=ChIJh1zH8E-vQjQR9gKOfRTM7Ro",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "us-coral-gables",
+      "mission_type": "consulate_general",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJ4dbSfZi32YgRB1z4SPqSWOA",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://stluciaconsulate.ca/resources/overseas-missions/",
+          "kind": "other",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJ4dbSfZi32YgRB1z4SPqSWOA&query_place_id=ChIJ4dbSfZi32YgRB1z4SPqSWOA",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "us-new-york",
+      "mission_type": "consulate_general",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJ-0TrNgNZwokR5CBp0GAD7Yc",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://stluciaconsulate.ca/resources/overseas-missions/",
+          "kind": "other",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJ-0TrNgNZwokR5CBp0GAD7Yc&query_place_id=ChIJ-0TrNgNZwokR5CBp0GAD7Yc",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "us-new-york",
+      "mission_type": "permanent_mission",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJD7StNgNZwokRA93A_LRhjBA",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://stluciaconsulate.ca/resources/overseas-missions/",
+          "kind": "other",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJD7StNgNZwokRA93A_LRhjBA&query_place_id=ChIJD7StNgNZwokRA93A_LRhjBA",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "us-washington-d-c",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJfzOrG-LJt4kRjFJJ9ABaM5s",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://stluciaconsulate.ca/resources/overseas-missions/",
+          "kind": "other",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://w05.international.gc.ca/Protocol-Protocole/Missions.aspx?lang=eng",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJfzOrG-LJt4kRjFJJ9ABaM5s&query_place_id=ChIJfzOrG-LJt4kRjFJJ9ABaM5s",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    }
+  ],
+  "source_id": "LCA"
+}

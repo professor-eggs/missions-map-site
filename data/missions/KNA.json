@@ -1,0 +1,254 @@
+{
+  "missions": [
+    {
+      "city_id": "ae-abu-dhabi",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJNyjSL0xnXj4RCM-8oPNQ0kI",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Saint_Kitts_and_Nevis",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJNyjSL0xnXj4RCM-8oPNQ0kI&query_place_id=ChIJNyjSL0xnXj4RCM-8oPNQ0kI",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "ca-ottawa",
+      "mission_type": "high_commission",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJw9qoDq0FzkwRjJ7H6K9ZjsE",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://w05.international.gc.ca/Protocol-Protocole/Missions.aspx?lang=eng",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJw9qoDq0FzkwRjJ7H6K9ZjsE&query_place_id=ChIJw9qoDq0FzkwRjJ7H6K9ZjsE",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "ca-toronto",
+      "mission_type": "consulate_general",
+      "status": "active",
+      "confidence": "likely",
+      "joint_mission": null,
+      "google_place_id": null,
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://w05.international.gc.ca/Protocol-Protocole/Consular-Consulats.aspx?lang=eng",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        { "url": "https://www.skncgtoronto.gov.kn/", "kind": "news", "checked_at": "2026-11-30" }
+      ]
+    },
+    {
+      "city_id": "cu-havana",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "likely",
+      "joint_mission": null,
+      "google_place_id": null,
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://www.caribjournal.com/2014/07/01/st-kitts-and-nevis-opens-embassy-in-cuba/",
+          "kind": "news",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.sknis.gov.kn/2023/09/20/embassy-of-st-kitts-and-nevis-in-havana-cuba-celebrates-40th-anniversary-of-independence-with-church-service",
+          "kind": "other",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "gb-london",
+      "mission_type": "high_commission",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJnbTbjlgFdkgRc4H6l-Sfuaw",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Saint_Kitts_and_Nevis",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJnbTbjlgFdkgRc4H6l-Sfuaw&query_place_id=ChIJnbTbjlgFdkgRc4H6l-Sfuaw",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "in-new-delhi",
+      "mission_type": "high_commission",
+      "status": "active",
+      "confidence": "likely",
+      "joint_mission": null,
+      "google_place_id": null,
+      "verified_at": "2026-11-30",
+      "evidence": [
+        { "url": "https://sknis.gov.kn/?p=101360", "kind": "news", "checked_at": "2026-11-30" },
+        {
+          "url": "https://www.newsonair.gov.in/eam-dr-s-jaishankar-his-counterpart-dr-denzil-l-douglas-inaugurate-hc-of-saint-kitts-and-nevis/",
+          "kind": "news",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "sg-singapore",
+      "mission_type": "high_commission",
+      "status": "active",
+      "confidence": "likely",
+      "joint_mission": null,
+      "google_place_id": "ChIJX3LfzNoZ2jERnoOFEoSfzgg",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://www.sknis.gov.kn/2026/05/07/saint-kitts-and-nevis-to-establish-high-commission-in-singapore/",
+          "kind": "other",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.mfa.gov.sg/newsroom/press-statements-transcripts-and-photos/presentation-of-credentials-ceremony--6-january-2026/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJX3LfzNoZ2jERnoOFEoSfzgg&query_place_id=ChIJX3LfzNoZ2jERnoOFEoSfzgg",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "tw-taipei",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJUdnV7IiuQjQRRGhkmA6NQiE",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Saint_Kitts_and_Nevis",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJUdnV7IiuQjQRRGhkmA6NQiE&query_place_id=ChIJUdnV7IiuQjQRRGhkmA6NQiE",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "us-los-angeles",
+      "mission_type": "consulate_general",
+      "status": "active",
+      "confidence": "likely",
+      "joint_mission": null,
+      "google_place_id": "ChIJFa8qjDq7woARj9ICAdhKyXI",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Saint_Kitts_and_Nevis",
+          "kind": "other",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJFa8qjDq7woARj9ICAdhKyXI&query_place_id=ChIJFa8qjDq7woARj9ICAdhKyXI",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "us-new-york",
+      "mission_type": "consulate_general",
+      "status": "active",
+      "confidence": "likely",
+      "joint_mission": null,
+      "google_place_id": "ChIJYaSoRYdZwokRG-j901wHYNE",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Saint_Kitts_and_Nevis",
+          "kind": "other",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJYaSoRYdZwokRG-j901wHYNE&query_place_id=ChIJYaSoRYdZwokRG-j901wHYNE",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "us-new-york",
+      "mission_type": "permanent_mission",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJB-2lzcBYwokRLxHBxbcCDIM",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Saint_Kitts_and_Nevis",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJB-2lzcBYwokRLxHBxbcCDIM&query_place_id=ChIJB-2lzcBYwokRLxHBxbcCDIM",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "us-washington-d-c",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJnTV1hTW3t4kRl2Oi-J-KsgY",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://www.embassydc.gov.kn/?p=157",
+          "kind": "other",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJnTV1hTW3t4kRl2Oi-J-KsgY&query_place_id=ChIJnTV1hTW3t4kRl2Oi-J-KsgY",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    }
+  ],
+  "source_id": "KNA"
+}

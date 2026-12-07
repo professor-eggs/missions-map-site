@@ -1,0 +1,23 @@
+[
+  { "id": "ATG", "name": "Antigua and Barbuda", "short_name": "Antigua" },
+  { "id": "BHS", "name": "The Bahamas", "short_name": "Bahamas" },
+  { "id": "BRB", "name": "Barbados", "short_name": "Barbados" },
+  { "id": "BLZ", "name": "Belize", "short_name": "Belize" },
+  { "id": "DMA", "name": "Dominica", "short_name": "Dominica" },
+  { "id": "GRD", "name": "Grenada", "short_name": "Grenada" },
+  { "id": "GUY", "name": "Guyana", "short_name": "Guyana" },
+  { "id": "HTI", "name": "Haiti", "short_name": "Haiti" },
+  { "id": "JAM", "name": "Jamaica", "short_name": "Jamaica" },
+  { "id": "KNA", "name": "Saint Kitts and Nevis", "short_name": "SKN" },
+  { "id": "LCA", "name": "Saint Lucia", "short_name": "Saint Lucia" },
+  { "id": "VCT", "name": "Saint Vincent and the Grenadines", "short_name": "SVG" },
+  { "id": "SUR", "name": "Suriname", "short_name": "Suriname" },
+  { "id": "TTO", "name": "Trinidad and Tobago", "short_name": "Trinidad" },
+  {
+    "id": "OECS",
+    "name": "Organisation of Eastern Caribbean States",
+    "short_name": "OECS",
+    "kind": "organization",
+    "organization_id": "oecs"
+  }
+]

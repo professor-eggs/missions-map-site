@@ -1,0 +1,162 @@
+{
+  "missions": [
+    {
+      "city_id": "ae-abu-dhabi",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJVb87M6JnXj4RyYPpp1lorg8",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://www.dominicaembassyuae.com",
+          "kind": "other",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Dominica",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJVb87M6JnXj4RyYPpp1lorg8&query_place_id=ChIJVb87M6JnXj4RyYPpp1lorg8",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "ch-geneva",
+      "mission_type": "permanent_mission",
+      "status": "active",
+      "confidence": "likely",
+      "joint_mission": null,
+      "google_place_id": null,
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://www.ungeneva.org/en/blue-book/missions/member-states/dominica",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "cn-beijing",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJZxzwNJes8TURhAiVNrZ1daE",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Dominica",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.dom767.com/dompedia/ambassador-of-dominica-to-the-peoples-republic-of-china/",
+          "kind": "other",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJZxzwNJes8TURhAiVNrZ1daE&query_place_id=ChIJZxzwNJes8TURhAiVNrZ1daE",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "cu-havana",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJVSa5PZl3zYgRqnutWkCoU_c",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://cubaminrex.cu/es/listado-del-cuerpo-diplomatico-acreditado-en-cuba",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Dominica",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJVSa5PZl3zYgRqnutWkCoU_c&query_place_id=ChIJVSa5PZl3zYgRqnutWkCoU_c",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "gb-london",
+      "mission_type": "high_commission",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJgXFgLmAFdkgRjJjpe7QN1Yg",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://assets.publishing.service.gov.uk/media/6af468b6a4004bdbe54e54ee/LONDON_DIPLOMATIC_LIST_-__NOVEMBER_2026.odt",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJgXFgLmAFdkgRjJjpe7QN1Yg&query_place_id=ChIJgXFgLmAFdkgRjJjpe7QN1Yg",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "us-new-york",
+      "mission_type": "permanent_mission",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJwzshOANZwokRSCyzyHnWRh4",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://www.un.org/dgacm/sites/www.un.org.dgacm/files/Documents_Protocol/headsofmissions.pdf",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJwzshOANZwokRSCyzyHnWRh4&query_place_id=ChIJwzshOANZwokRSCyzyHnWRh4",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "us-washington-d-c",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "likely",
+      "joint_mission": null,
+      "google_place_id": null,
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://w05.international.gc.ca/Protocol-Protocole/Missions.aspx?lang=eng",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Dominica",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    }
+  ],
+  "source_id": "DMA"
+}

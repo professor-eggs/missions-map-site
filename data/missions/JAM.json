@@ -1,0 +1,424 @@
+{
+  "missions": [
+    {
+      "city_id": "be-brussels",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJ8ctHqbbEw0cRKINWxwSWZzg",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://mfaft.gov.jm/site/wp-content/uploads/2019/03/Jamaican-Embassies-HCs-Permanent-Missions-Consulates-General-Rev.-October-2025-2.pdf",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJ8ctHqbbEw0cRKINWxwSWZzg&query_place_id=ChIJ8ctHqbbEw0cRKINWxwSWZzg",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "ca-ottawa",
+      "mission_type": "high_commission",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJe6VCWLYFzkwRr6Mdgw_GP6A",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://mfaft.gov.jm/site/wp-content/uploads/2019/03/Jamaican-Embassies-HCs-Permanent-Missions-Consulates-General-Rev.-October-2025-2.pdf",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJe6VCWLYFzkwRr6Mdgw_GP6A&query_place_id=ChIJe6VCWLYFzkwRr6Mdgw_GP6A",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "ca-toronto",
+      "mission_type": "consulate_general",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJkdIdXy4zK4gRMkS3q8NfV30",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://mfaft.gov.jm/site/wp-content/uploads/2019/03/Jamaican-Embassies-HCs-Permanent-Missions-Consulates-General-Rev.-October-2025-2.pdf",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJkdIdXy4zK4gRMkS3q8NfV30&query_place_id=ChIJkdIdXy4zK4gRMkS3q8NfV30",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "ch-geneva",
+      "mission_type": "permanent_mission",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJDz4pw-FkjEcR15Di-lYISR0",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://mfaft.gov.jm/site/wp-content/uploads/2019/03/Jamaican-Embassies-HCs-Permanent-Missions-Consulates-General-Rev.-October-2025-2.pdf",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://ungeneva.org/en/blue-book/missions/member-states/jamaica",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJDz4pw-FkjEcR15Di-lYISR0&query_place_id=ChIJDz4pw-FkjEcR15Di-lYISR0",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "cn-beijing",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJ1djEsjyt8TURw0pCMt0vUww",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://mfaft.gov.jm/site/wp-content/uploads/2019/03/Jamaican-Embassies-HCs-Permanent-Missions-Consulates-General-Rev.-October-2025-2.pdf",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJ1djEsjyt8TURw0pCMt0vUww&query_place_id=ChIJ1djEsjyt8TURw0pCMt0vUww",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "co-bogota",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJbeM1WvGbP44RvkqglqO9_xo",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://mfaft.gov.jm/site/wp-content/uploads/2019/03/Jamaican-Embassies-HCs-Permanent-Missions-Consulates-General-Rev.-October-2025-2.pdf",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJbeM1WvGbP44RvkqglqO9_xo&query_place_id=ChIJbeM1WvGbP44RvkqglqO9_xo",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "cu-havana",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJBRx-STt3zYgRMfrOBSwLACg",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://mfaft.gov.jm/site/wp-content/uploads/2019/03/Jamaican-Embassies-HCs-Permanent-Missions-Consulates-General-Rev.-October-2025-2.pdf",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJBRx-STt3zYgRMfrOBSwLACg&query_place_id=ChIJBRx-STt3zYgRMfrOBSwLACg",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "de-berlin",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJheKkR3pQqEcRWid7ERdXAOU",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://mfaft.gov.jm/site/wp-content/uploads/2019/03/Jamaican-Embassies-HCs-Permanent-Missions-Consulates-General-Rev.-October-2025-2.pdf",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJheKkR3pQqEcRWid7ERdXAOU&query_place_id=ChIJheKkR3pQqEcRWid7ERdXAOU",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "do-santo-domingo",
+      "mission_type": "embassy",
+      "status": "temporarily_closed",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJXyelig5ipY4RBWJ1DYSCFQ8",
+      "verified_at": "2026-12-01",
+      "evidence": [
+        {
+          "url": "https://mfaft.gov.jm/site/wp-content/uploads/2019/03/Jamaican-Embassies-HCs-Permanent-Missions-Consulates-General-Rev.-October-2025-2.pdf",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://jamaica-gleaner.com/article/news/20260730/jamaicas-embassy-dominican-republic-be-closed-temporarily",
+          "kind": "news",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJXyelig5ipY4RBWJ1DYSCFQ8&query_place_id=ChIJXyelig5ipY4RBWJ1DYSCFQ8",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.caribbeannationalweekly.com/posts/jamaica-temporarily-closes-embassy-in-dominican-republic-over-funding-challenges",
+          "kind": "news",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.jamaicaobserver.com/2026/07/30/jamaican-embassy-dom-rep-shuttered/",
+          "kind": "news",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "gb-london",
+      "mission_type": "high_commission",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJUyY7vkQFdkgRH-IydXXn-i8",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://mfaft.gov.jm/site/wp-content/uploads/2019/03/Jamaican-Embassies-HCs-Permanent-Missions-Consulates-General-Rev.-October-2025-2.pdf",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJUyY7vkQFdkgRH-IydXXn-i8&query_place_id=ChIJUyY7vkQFdkgRH-IydXXn-i8",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "in-new-delhi",
+      "mission_type": "high_commission",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJjRy25T8dDTkRQEnHyZv68aY",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://mfaft.gov.jm/site/wp-content/uploads/2019/03/Jamaican-Embassies-HCs-Permanent-Missions-Consulates-General-Rev.-October-2025-2.pdf",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJjRy25T8dDTkRQEnHyZv68aY&query_place_id=ChIJjRy25T8dDTkRQEnHyZv68aY",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "jp-tokyo",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJeyPewZOLGGARWcdcvq9LBS4",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://mfaft.gov.jm/site/wp-content/uploads/2019/03/Jamaican-Embassies-HCs-Permanent-Missions-Consulates-General-Rev.-October-2025-2.pdf",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJeyPewZOLGGARWcdcvq9LBS4&query_place_id=ChIJeyPewZOLGGARWcdcvq9LBS4",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "mx-mexico-city",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJ58j6WI8B0oUR_hgzdtvR89Y",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://mfaft.gov.jm/site/wp-content/uploads/2019/03/Jamaican-Embassies-HCs-Permanent-Missions-Consulates-General-Rev.-October-2025-2.pdf",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJ58j6WI8B0oUR_hgzdtvR89Y&query_place_id=ChIJ58j6WI8B0oUR_hgzdtvR89Y",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "ng-abuja",
+      "mission_type": "high_commission",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJ_____6ALThARnNzkoG1qbz0",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://mfaft.gov.jm/site/wp-content/uploads/2019/03/Jamaican-Embassies-HCs-Permanent-Missions-Consulates-General-Rev.-October-2025-2.pdf",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJ_____6ALThARnNzkoG1qbz0&query_place_id=ChIJ_____6ALThARnNzkoG1qbz0",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "tt-port-of-spain",
+      "mission_type": "high_commission",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJR6vWG0YJNowRfWdttS22gpQ",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://mfaft.gov.jm/site/wp-content/uploads/2019/03/Jamaican-Embassies-HCs-Permanent-Missions-Consulates-General-Rev.-October-2025-2.pdf",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJR6vWG0YJNowRfWdttS22gpQ&query_place_id=ChIJR6vWG0YJNowRfWdttS22gpQ",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "us-miami",
+      "mission_type": "consulate_general",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJw9WK0Z222YgRDw3xYbf1YqE",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://mfaft.gov.jm/site/wp-content/uploads/2019/03/Jamaican-Embassies-HCs-Permanent-Missions-Consulates-General-Rev.-October-2025-2.pdf",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://jamaica-gleaner.com/article/news/20260820/rose-howell-set-take-charge-jamaicas-miami-consulate-johnson-green-named",
+          "kind": "news",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJw9WK0Z222YgRDw3xYbf1YqE&query_place_id=ChIJw9WK0Z222YgRDw3xYbf1YqE",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "us-new-york",
+      "mission_type": "permanent_mission",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJ35-iTv1YwokRVIZj5W1NYKQ",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://mfaft.gov.jm/site/wp-content/uploads/2019/03/Jamaican-Embassies-HCs-Permanent-Missions-Consulates-General-Rev.-October-2025-2.pdf",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJ35-iTv1YwokRVIZj5W1NYKQ&query_place_id=ChIJ35-iTv1YwokRVIZj5W1NYKQ",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "us-washington-d-c",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJpSzPQsa3t4kR-tuVMKZ3paY",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://mfaft.gov.jm/site/wp-content/uploads/2019/03/Jamaican-Embassies-HCs-Permanent-Missions-Consulates-General-Rev.-October-2025-2.pdf",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJpSzPQsa3t4kR-tuVMKZ3paY&query_place_id=ChIJpSzPQsa3t4kR-tuVMKZ3paY",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "za-pretoria",
+      "mission_type": "high_commission",
+      "status": "active",
+      "confidence": "likely",
+      "joint_mission": null,
+      "google_place_id": null,
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://mfaft.gov.jm/site/wp-content/uploads/2019/03/Jamaican-Embassies-HCs-Permanent-Missions-Consulates-General-Rev.-October-2025-2.pdf",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    }
+  ],
+  "source_id": "JAM"
+}

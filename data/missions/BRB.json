@@ -1,0 +1,357 @@
+{
+  "missions": [
+    {
+      "city_id": "ae-abu-dhabi",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJw3oVX2pnXj4RNMEqBoci_vY",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://www.foreign.gov.bb/embassies-high-commissions-and-permanent-missions/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJw3oVX2pnXj4RNMEqBoci_vY&query_place_id=ChIJw3oVX2pnXj4RNMEqBoci_vY",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "be-brussels",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJq6qqqtnEw0cRATLgUmtmPHc",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://www.foreign.gov.bb/embassies-high-commissions-and-permanent-missions/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJq6qqqtnEw0cRATLgUmtmPHc&query_place_id=ChIJq6qqqtnEw0cRATLgUmtmPHc",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "br-brasilia",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJm8zZC_skWpMRp8vQI8xsTTM",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://www.foreign.gov.bb/embassies-high-commissions-and-permanent-missions/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJm8zZC_skWpMRp8vQI8xsTTM&query_place_id=ChIJm8zZC_skWpMRp8vQI8xsTTM",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "ca-ottawa",
+      "mission_type": "high_commission",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJXxaX-k4FzkwRqcM4s7pblHI",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://www.foreign.gov.bb/embassies-high-commissions-and-permanent-missions/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJXxaX-k4FzkwRqcM4s7pblHI&query_place_id=ChIJXxaX-k4FzkwRqcM4s7pblHI",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "ca-toronto",
+      "mission_type": "consulate_general",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJYZvPvGctK4gRuOMeOPRO_oo",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://www.foreign.gov.bb/embassies-high-commissions-and-permanent-missions/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJYZvPvGctK4gRuOMeOPRO_oo&query_place_id=ChIJYZvPvGctK4gRuOMeOPRO_oo",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "ch-geneva",
+      "mission_type": "permanent_mission",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJ8zbJ44xkjEcRXzlNhy_uqwE",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://www.foreign.gov.bb/embassies-high-commissions-and-permanent-missions/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://ungeneva.org/en/blue-book/missions/member-states/barbados",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJ8zbJ44xkjEcRXzlNhy_uqwE&query_place_id=ChIJ8zbJ44xkjEcRXzlNhy_uqwE",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "cn-beijing",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "likely",
+      "joint_mission": null,
+      "google_place_id": null,
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://www.foreign.gov.bb/embassies-high-commissions-and-permanent-missions/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "cu-havana",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "likely",
+      "joint_mission": null,
+      "google_place_id": null,
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://www.foreign.gov.bb/embassies-high-commissions-and-permanent-missions/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "gb-london",
+      "mission_type": "high_commission",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJ1-WfFEEQdkgR5PRVWVCZu3c",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://www.foreign.gov.bb/embassies-high-commissions-and-permanent-missions/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJ1-WfFEEQdkgR5PRVWVCZu3c&query_place_id=ChIJ1-WfFEEQdkgR5PRVWVCZu3c",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "gh-accra",
+      "mission_type": "high_commission",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJ2ZimUACb3w8RVkRcYKc0p9Y",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://www.foreign.gov.bb/embassies-high-commissions-and-permanent-missions/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJ2ZimUACb3w8RVkRcYKc0p9Y&query_place_id=ChIJ2ZimUACb3w8RVkRcYKc0p9Y",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "ie-dublin",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJtWLAEgAPZ0gRIZ3oc0iQKRU",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://www.foreign.gov.bb/embassies-high-commissions-and-permanent-missions/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJtWLAEgAPZ0gRIZ3oc0iQKRU&query_place_id=ChIJtWLAEgAPZ0gRIZ3oc0iQKRU",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "ke-nairobi",
+      "mission_type": "high_commission",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJG6pPGQc9LxgRqqP1bJakISs",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://www.foreign.gov.bb/embassies-high-commissions-and-permanent-missions/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJG6pPGQc9LxgRqqP1bJakISs&query_place_id=ChIJG6pPGQc9LxgRqqP1bJakISs",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "pa-panama-city",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJ5R1Gk-eprI8R6s14nold6MM",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://www.foreign.gov.bb/embassies-high-commissions-and-permanent-missions/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJ5R1Gk-eprI8R6s14nold6MM&query_place_id=ChIJ5R1Gk-eprI8R6s14nold6MM",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "us-miami",
+      "mission_type": "consulate_general",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJ_____5i32YgR35nB3_-oXyw",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://www.foreign.gov.bb/embassies-high-commissions-and-permanent-missions/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJ_____5i32YgR35nB3_-oXyw&query_place_id=ChIJ_____5i32YgR35nB3_-oXyw",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "us-new-york",
+      "mission_type": "permanent_mission",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJm8ab1RxZwokRdY23m_Z6Gig",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://www.foreign.gov.bb/embassies-high-commissions-and-permanent-missions/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJm8ab1RxZwokRdY23m_Z6Gig&query_place_id=ChIJm8ab1RxZwokRdY23m_Z6Gig",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "us-washington-d-c",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJE_FxOc63t4kRurdHz3HbqtM",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://www.foreign.gov.bb/embassies-high-commissions-and-permanent-missions/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJE_FxOc63t4kRurdHz3HbqtM&query_place_id=ChIJE_FxOc63t4kRurdHz3HbqtM",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "ve-caracas",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJs1urWnFfKowR4L0SyMosulM",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://www.foreign.gov.bb/embassies-high-commissions-and-permanent-missions/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJs1urWnFfKowR4L0SyMosulM&query_place_id=ChIJs1urWnFfKowR4L0SyMosulM",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    }
+  ],
+  "source_id": "BRB"
+}

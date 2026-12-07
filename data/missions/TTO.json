@@ -1,0 +1,409 @@
+{
+  "missions": [
+    {
+      "city_id": "be-brussels",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJsevO-Z_bw0cR41HLcIQZrXw",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://foreign.gov.tt/missions-consuls/tt-missions-abroad/diplomatic-missions/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJsevO-Z_bw0cR41HLcIQZrXw&query_place_id=ChIJsevO-Z_bw0cR41HLcIQZrXw",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "br-brasilia",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJp-XeaI8kWpMR9lzF1UJOPXI",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://foreign.gov.tt/missions-consuls/tt-missions-abroad/diplomatic-missions/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJp-XeaI8kWpMR9lzF1UJOPXI&query_place_id=ChIJp-XeaI8kWpMR9lzF1UJOPXI",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "ca-ottawa",
+      "mission_type": "high_commission",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJc683WrgFzkwRUKow1ajWjyg",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://foreign.gov.tt/missions-consuls/tt-missions-abroad/diplomatic-missions/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJc683WrgFzkwRUKow1ajWjyg&query_place_id=ChIJc683WrgFzkwRUKow1ajWjyg",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "ca-toronto",
+      "mission_type": "consulate_general",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJIaNJ9uVLV0ARWQqxEocrzeI",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://foreign.gov.tt/missions-consuls/tt-missions-abroad/diplomatic-missions/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJIaNJ9uVLV0ARWQqxEocrzeI&query_place_id=ChIJIaNJ9uVLV0ARWQqxEocrzeI",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "ch-geneva",
+      "mission_type": "permanent_mission",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJ8zPJF-dkjEcRRl5qnGhFFAg",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://foreign.gov.tt/missions-consuls/tt-missions-abroad/diplomatic-missions/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://ungeneva.org/en/blue-book/missions/member-states/trinidad-and-tobago",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJ8zPJF-dkjEcRRl5qnGhFFAg&query_place_id=ChIJ8zPJF-dkjEcRRl5qnGhFFAg",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "cn-beijing",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "likely",
+      "joint_mission": null,
+      "google_place_id": null,
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://foreign.gov.tt/missions-consuls/tt-missions-abroad/diplomatic-missions/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "cr-san-jose",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJe2HN8Kn8oI8RioPAn8K3LQ4",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://foreign.gov.tt/missions-consuls/tt-missions-abroad/diplomatic-missions/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJe2HN8Kn8oI8RioPAn8K3LQ4&query_place_id=ChIJe2HN8Kn8oI8RioPAn8K3LQ4",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "cu-havana",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJBaWPKQB3zYgRKjtKKmh-1sI",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://foreign.gov.tt/missions-consuls/tt-missions-abroad/diplomatic-missions/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJBaWPKQB3zYgRKjtKKmh-1sI&query_place_id=ChIJBaWPKQB3zYgRKjtKKmh-1sI",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "gb-london",
+      "mission_type": "high_commission",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJqbzirSQFdkgRhOZwejQ2J2c",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://foreign.gov.tt/missions-consuls/tt-missions-abroad/diplomatic-missions/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJqbzirSQFdkgRhOZwejQ2J2c&query_place_id=ChIJqbzirSQFdkgRhOZwejQ2J2c",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "gy-georgetown",
+      "mission_type": "high_commission",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJWW7eScbvr40RQ_4qkwMwV7E",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://foreign.gov.tt/missions-consuls/tt-missions-abroad/diplomatic-missions/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJWW7eScbvr40RQ_4qkwMwV7E&query_place_id=ChIJWW7eScbvr40RQ_4qkwMwV7E",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "in-new-delhi",
+      "mission_type": "high_commission",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJUat99aYdDTkRrnCCiQ7wq8c",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://foreign.gov.tt/missions-consuls/tt-missions-abroad/diplomatic-missions/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJUat99aYdDTkRrnCCiQ7wq8c&query_place_id=ChIJUat99aYdDTkRrnCCiQ7wq8c",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "jm-kingston",
+      "mission_type": "high_commission",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJEe-7sAc_244RY1gssZzgnu0",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://foreign.gov.tt/missions-consuls/tt-missions-abroad/diplomatic-missions/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJEe-7sAc_244RY1gssZzgnu0&query_place_id=ChIJEe-7sAc_244RY1gssZzgnu0",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "ng-abuja",
+      "mission_type": "high_commission",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJ6QmzKuQKThAR372jVUrbR_k",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://foreign.gov.tt/missions-consuls/tt-missions-abroad/diplomatic-missions/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJ6QmzKuQKThAR372jVUrbR_k&query_place_id=ChIJ6QmzKuQKThAR372jVUrbR_k",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "pa-panama-city",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "likely",
+      "joint_mission": null,
+      "google_place_id": null,
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://foreign.gov.tt/missions-consuls/tt-missions-abroad/diplomatic-missions/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "us-miami",
+      "mission_type": "consulate_general",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJFaZRCoO22YgRkII4dWegARM",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://foreign.gov.tt/missions-consuls/tt-missions-abroad/diplomatic-missions/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJFaZRCoO22YgRkII4dWegARM&query_place_id=ChIJFaZRCoO22YgRkII4dWegARM",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "us-new-york",
+      "mission_type": "permanent_mission",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJVbC4mgNZwokR2wpEV5lv2ag",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://foreign.gov.tt/missions-consuls/tt-missions-abroad/diplomatic-missions/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJVbC4mgNZwokR2wpEV5lv2ag&query_place_id=ChIJVbC4mgNZwokR2wpEV5lv2ag",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "us-washington-d-c",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJh7CqtcC3t4kRkMQNSEKpCrg",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://foreign.gov.tt/missions-consuls/tt-missions-abroad/diplomatic-missions/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJh7CqtcC3t4kRkMQNSEKpCrg&query_place_id=ChIJh7CqtcC3t4kRkMQNSEKpCrg",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "ve-caracas",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJm02EtqdZKowRAPyxUsumnhM",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://foreign.gov.tt/missions-consuls/tt-missions-abroad/diplomatic-missions/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://guardian.co.tt/news/govt-tt-embassy-staff-nationals-safe-in-caracas-6.2.2483433.7ca28e9f93",
+          "kind": "news",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://foreign.gov.tt/resources/news/safe-return-of-trinidad-and-tobago-nationals-in-venezuela/",
+          "kind": "news",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJm02EtqdZKowRAPyxUsumnhM&query_place_id=ChIJm02EtqdZKowRAPyxUsumnhM",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "za-pretoria",
+      "mission_type": "high_commission",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJj3nemBFhlR4RnlvkdjKCDEY",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://foreign.gov.tt/missions-consuls/tt-missions-abroad/diplomatic-missions/",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJj3nemBFhlR4RnlvkdjKCDEY&query_place_id=ChIJj3nemBFhlR4RnlvkdjKCDEY",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    }
+  ],
+  "source_id": "TTO"
+}

@@ -1,0 +1,476 @@
+{
+  "missions": [
+    {
+      "city_id": "bb-bridgetown",
+      "mission_type": "consulate_general",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJpypGqvr2Q4wR2NAVF5k4zro",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://minfor.gov.gy/consulates/barbados-0",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJpypGqvr2Q4wR2NAVF5k4zro&query_place_id=ChIJpypGqvr2Q4wR2NAVF5k4zro",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "be-brussels",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJxb23OIorckERRWh7L-sDrS4",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://minfor.gov.gy/consulates/belgium",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Guyana",
+          "kind": "other",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJxb23OIorckERRWh7L-sDrS4&query_place_id=ChIJxb23OIorckERRWh7L-sDrS4",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "br-boa-vista",
+      "mission_type": "consulate",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJdcKxdRsGk40R2f4p26Yuceg",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://minfor.gov.gy/consulates/brazil-federative-republic-boa-vista",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Guyana",
+          "kind": "other",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJdcKxdRsGk40R2f4p26Yuceg&query_place_id=ChIJdcKxdRsGk40R2f4p26Yuceg",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "br-brasilia",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJgy6bThIlWpMRNYo_L3lurI8",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://minfor.gov.gy/consulates/brazil-federative-republic-brasilia",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJgy6bThIlWpMRNYo_L3lurI8&query_place_id=ChIJgy6bThIlWpMRNYo_L3lurI8",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "ca-ottawa",
+      "mission_type": "high_commission",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJr6tbKVUEzkwRoj5mpXN4CBk",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://minfor.gov.gy/consulates/canada-ottawa",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://w05.international.gc.ca/Protocol-Protocole/Missions.aspx?lang=eng",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJr6tbKVUEzkwRoj5mpXN4CBk&query_place_id=ChIJr6tbKVUEzkwRoj5mpXN4CBk",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "ca-toronto",
+      "mission_type": "consulate_general",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJneq9sVzS1IkRoAsh4UFKUg4",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://minfor.gov.gy/consulates/canada-toronto",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://w05.international.gc.ca/Protocol-Protocole/Consular-Consulats.aspx?lang=eng",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJneq9sVzS1IkRoAsh4UFKUg4&query_place_id=ChIJneq9sVzS1IkRoAsh4UFKUg4",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "ch-geneva",
+      "mission_type": "permanent_mission",
+      "status": "active",
+      "confidence": "likely",
+      "joint_mission": null,
+      "google_place_id": null,
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://minfor.gov.gy/consulates/switzerland-swiss-confederation",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://ungeneva.org/en/blue-book/missions/member-states/guyana",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "cn-beijing",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJ4fGjBx6t8TURkNKAcHhHY-k",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://minfor.gov.gy/consulates/china-peoples-republic",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJ4fGjBx6t8TURkNKAcHhHY-k&query_place_id=ChIJ4fGjBx6t8TURkNKAcHhHY-k",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "cu-havana",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJM72l2j53zYgRrxA11lXs-Gk",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://minfor.gov.gy/consulates/cuba-republic",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJM72l2j53zYgRrxA11lXs-Gk&query_place_id=ChIJM72l2j53zYgRrxA11lXs-Gk",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "gb-london",
+      "mission_type": "high_commission",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJR6CBxv4PdkgRyXEvqXm4Xqk",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://minfor.gov.gy/consulates/united-kingdom",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJR6CBxv4PdkgRyXEvqXm4Xqk&query_place_id=ChIJR6CBxv4PdkgRyXEvqXm4Xqk",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "in-new-delhi",
+      "mission_type": "high_commission",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJq6qqqq8dDTkR3Fk2a3mAz_4",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://minfor.gov.gy/consulates/india-republic",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJq6qqqq8dDTkR3Fk2a3mAz_4&query_place_id=ChIJq6qqqq8dDTkR3Fk2a3mAz_4",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "kw-kuwait-city",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJpbp5Rlqezz8RM9stCoIpz5A",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://minfor.gov.gy/consulates/kuwait-state",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJpbp5Rlqezz8RM9stCoIpz5A&query_place_id=ChIJpbp5Rlqezz8RM9stCoIpz5A",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "qa-doha",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJl3lIFyzFRT4RMpBh1y7JSBQ",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://minfor.gov.gy/consulates/qatar",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJl3lIFyzFRT4RMpBh1y7JSBQ&query_place_id=ChIJl3lIFyzFRT4RMpBh1y7JSBQ",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "sr-nieuw-nickerie",
+      "mission_type": "consulate_general",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJo64OtT8rpI0RC27x_guW8TU",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://minfor.gov.gy/consulates/suriname-republic-nickerie",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJo64OtT8rpI0RC27x_guW8TU&query_place_id=ChIJo64OtT8rpI0RC27x_guW8TU",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "sr-paramaribo",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJmwhJNrXKCY0R4jMwV6YgcAU",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://minfor.gov.gy/consulates/suriname-republic-paramaribo",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJmwhJNrXKCY0R4jMwV6YgcAU&query_place_id=ChIJmwhJNrXKCY0R4jMwV6YgcAU",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "tt-port-of-spain",
+      "mission_type": "consulate_general",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJU08zbwAJNowRwCuTIy7HCCg",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://minfor.gov.gy/consulates/trinidad-tobago-republic",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJU08zbwAJNowRwCuTIy7HCCg&query_place_id=ChIJU08zbwAJNowRwCuTIy7HCCg",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "us-new-york",
+      "mission_type": "consulate_general",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJJRPLGa1ZwokRH4KP5fWWNY8",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://minfor.gov.gy/consulates/united-states-america-new-york",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJJRPLGa1ZwokRH4KP5fWWNY8&query_place_id=ChIJJRPLGa1ZwokRH4KP5fWWNY8",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "us-new-york",
+      "mission_type": "permanent_mission",
+      "status": "active",
+      "confidence": "likely",
+      "joint_mission": null,
+      "google_place_id": "ChIJsVwSMANZwokRv5WJsAj1TjY",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://minfor.gov.gy/consulates/united-nations",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJsVwSMANZwokRv5WJsAj1TjY&query_place_id=ChIJsVwSMANZwokRv5WJsAj1TjY",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "us-washington-d-c",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJGyE5MM23t4kRqQDwuM61JDY",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://minfor.gov.gy/consulates/united-states-america-washington-dc",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJGyE5MM23t4kRqQDwuM61JDY&query_place_id=ChIJGyE5MM23t4kRqQDwuM61JDY",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "ve-caracas",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJI_4slKBZKowRbYufKvxsTfg",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://minfor.gov.gy/consulates/venezuela-bolivarian-republic",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Guyana",
+          "kind": "other",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJI_4slKBZKowRbYufKvxsTfg&query_place_id=ChIJI_4slKBZKowRbYufKvxsTfg",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://guyanatimesgy.com/venezuela-accredits-dr-van-west-charles-as-guyanas-ambassador-in-caracas",
+          "kind": "news",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "za-pretoria",
+      "mission_type": "high_commission",
+      "status": "active",
+      "confidence": "likely",
+      "joint_mission": null,
+      "google_place_id": null,
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://minfor.gov.gy/consulates/south-africa",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Guyana",
+          "kind": "other",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    }
+  ],
+  "source_id": "GUY"
+}

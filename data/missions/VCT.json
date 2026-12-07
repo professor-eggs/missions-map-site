@@ -1,0 +1,209 @@
+{
+  "missions": [
+    {
+      "city_id": "ca-toronto",
+      "mission_type": "consulate_general",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJeQl4Ja_R1IkRKkjI0BEEtt0",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://w05.international.gc.ca/Protocol-Protocole/Consular-Consulats.aspx?lang=eng",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.svgconsulate.vc/documents/diaspora/overseas-diplomatic-missions-consulates.pdf",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJeQl4Ja_R1IkRKkjI0BEEtt0&query_place_id=ChIJeQl4Ja_R1IkRKkjI0BEEtt0",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "cu-havana",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "likely",
+      "joint_mission": null,
+      "google_place_id": null,
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://onenewsstvincent.com/2026/01/22/svg-government-announces-new-heads-of-missions-and-consulates/",
+          "kind": "news",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.svgconsulate.vc/documents/diaspora/overseas-diplomatic-missions-consulates.pdf",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "fr-paris",
+      "mission_type": "permanent_mission",
+      "status": "active",
+      "confidence": "unconfirmed",
+      "joint_mission": null,
+      "google_place_id": null,
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://www.svgconsulate.vc/documents/diaspora/overseas-diplomatic-missions-consulates.pdf",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Saint_Vincent_and_the_Grenadines",
+          "kind": "other",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "gb-london",
+      "mission_type": "high_commission",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJnbTbjlgFdkgRyex6kuwYPxU",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://onenewsstvincent.com/2026/01/22/svg-government-announces-new-heads-of-missions-and-consulates/",
+          "kind": "news",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://foreign.gov.vc/foreign/index.php/news/942-new-high-commissioner-of-saint-vincent-and-the-grenadines-to-the-united-kingdom-presents-credentials",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJnbTbjlgFdkgRyex6kuwYPxU&query_place_id=ChIJnbTbjlgFdkgRyex6kuwYPxU",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "tw-taipei",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJSxgkTwCvQjQRaN80smQOnDs",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://onenewsstvincent.com/2026/01/22/svg-government-announces-new-heads-of-missions-and-consulates/",
+          "kind": "news",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJSxgkTwCvQjQRaN80smQOnDs&query_place_id=ChIJSxgkTwCvQjQRaN80smQOnDs",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "us-new-york",
+      "mission_type": "consulate_general",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJsVwSMANZwokRb-IkgnBrIqA",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://onenewsstvincent.com/2026/01/22/svg-government-announces-new-heads-of-missions-and-consulates/",
+          "kind": "news",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJsVwSMANZwokRb-IkgnBrIqA&query_place_id=ChIJsVwSMANZwokRb-IkgnBrIqA",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "us-new-york",
+      "mission_type": "permanent_mission",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJ_Q3TqvJZwokR4gluenErvvQ",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://onenewsstvincent.com/2026/01/22/svg-government-announces-new-heads-of-missions-and-consulates/",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJ_Q3TqvJZwokR4gluenErvvQ&query_place_id=ChIJ_Q3TqvJZwokR4gluenErvvQ",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "us-washington-d-c",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJD-BdKN23t4kRghOU77XMAuA",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://w05.international.gc.ca/Protocol-Protocole/Missions.aspx?lang=eng",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJD-BdKN23t4kRghOU77XMAuA&query_place_id=ChIJD-BdKN23t4kRghOU77XMAuA",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "ve-caracas",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": null,
+      "google_place_id": "ChIJQ1kAOadZKowRhM7tPBL1KZU",
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Saint_Vincent_and_the_Grenadines",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.svgconsulate.vc/documents/diaspora/overseas-diplomatic-missions-consulates.pdf",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJQ1kAOadZKowRhM7tPBL1KZU&query_place_id=ChIJQ1kAOadZKowRhM7tPBL1KZU",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    }
+  ],
+  "source_id": "VCT"
+}

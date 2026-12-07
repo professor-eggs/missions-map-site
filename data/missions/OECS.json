@@ -1,0 +1,148 @@
+{
+  "missions": [
+    {
+      "city_id": "ch-geneva",
+      "mission_type": "permanent_mission",
+      "status": "active",
+      "confidence": "likely",
+      "joint_mission": null,
+      "google_place_id": null,
+      "verified_at": "2026-11-30",
+      "evidence": [
+        {
+          "url": "https://ungeneva.org/en/blue-book/missions/intergovernmental/organization-eastern-caribbean-states",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://oecs.int/en/our-work/diplomatic",
+          "kind": "other",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.ungeneva.org/en/news-media/presentation-of-credentials/2021/12/new-permanent-observer-organization-eastern",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.sknis.gov.kn/2021/12/07/oecs-ambassador-makes-courtesy-call-on-wto-director-general",
+          "kind": "news",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "be-brussels",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": "oecs-brussels",
+      "google_place_id": "ChIJM2d0r4vEw0cRltO6AynUP6I",
+      "verified_at": "2026-12-01",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Antigua_and_Barbuda",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://oecs.int/en/embassies-of-the-eastern-caribbean-states-and-missions-to-the-european-union",
+          "kind": "other",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Dominica",
+          "kind": "ministry_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJM2d0r4vEw0cRltO6AynUP6I&query_place_id=ChIJM2d0r4vEw0cRltO6AynUP6I",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Saint_Kitts_and_Nevis",
+          "kind": "other",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Saint_Lucia",
+          "kind": "other",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Saint_Vincent_and_the_Grenadines",
+          "kind": "other",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.eeas.europa.eu/corp/antigua-and-barbuda_en",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.eeas.europa.eu/corp/dominica_en",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.eeas.europa.eu/corp/saint-kitts-and-nevis_en",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.eeas.europa.eu/corp/saint-lucia_en",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.eeas.europa.eu/corp/saint-vincent-and-grenadines_en",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.eeas.europa.eu/corp/grenada_en",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "city_id": "ma-rabat",
+      "mission_type": "embassy",
+      "status": "active",
+      "confidence": "confirmed",
+      "joint_mission": "oecs-rabat",
+      "google_place_id": "ChIJJbpHmvcVpw0RKNZMxW_pDVQ",
+      "verified_at": "2026-12-01",
+      "evidence": [
+        {
+          "url": "https://oecs.int/en/the-embassies-of-the-eastern-caribbean-states-to-the-kingdom-of-morocco",
+          "kind": "other",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=ChIJJbpHmvcVpw0RKNZMxW_pDVQ&query_place_id=ChIJJbpHmvcVpw0RKNZMxW_pDVQ",
+          "kind": "google",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.nevispages.com/amp/ambassador-of-the-eastern-caribbean-states-presents-letters-of-credence-to-his-majesty-king-mohammed-vi-of-morocco/",
+          "kind": "news",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://www.sknis.gov.kn/2023/05/09/ambassador-queeley-working-to-advance-cooperation-between-st-kitts-and-nevis-and-the-rest-of-the-oecs-with-the-kingdom-of-morocco",
+          "kind": "news",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_diplomatic_missions_of_Grenada",
+          "kind": "host_list",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    }
+  ],
+  "source_id": "OECS"
+}

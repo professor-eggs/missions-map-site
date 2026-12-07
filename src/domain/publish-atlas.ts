@@ -12,7 +12,7 @@ type Published = { readonly ok: true; readonly atlas: DisplayedAtlas } | Problem
 /**
  * Finds labelled city rows that show a mission not accredited to the label's organisation. The
  * row label sits on the city, so it is only true while every post shown there is a permanent
- * mission (data/OPEN_QUESTIONS.md, "Row labels and accreditation").
+ * mission (OPEN_QUESTIONS.md in the private data repository, "Row labels and accreditation").
  * @param cities The public cities.
  * @param missions The displayed missions.
  * @returns The problems found.
