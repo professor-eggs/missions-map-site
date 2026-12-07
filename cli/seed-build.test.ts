@@ -259,3 +259,35 @@ describe("buildSeed row label checks", () => {
     );
   });
 });
+
+/**
+ * Builds the fixture with one rejected claim checked on a given date.
+ * @param checkedAt The claim's own check date.
+ * @returns The seed SQL.
+ */
+function seedWithClaimCheckedOn(checkedAt: string): string {
+  const claim = {
+    checked_at: checkedAt,
+    city_name: "Montego Bay",
+    country_iso3: "JAM",
+    evidence: [{ checked_at: "2026-12-05", kind: "news", url: "https://example.org/a" }],
+    origin: "verification",
+    reason: "honorary",
+    source_id: "JAM",
+  };
+  const data = new Map([...FIXTURE, ["data/rejected-claims.json", [claim]]]);
+  return buildSeed((name: string): unknown => data.get(name)).sql;
+}
+
+describe("buildSeed claim dates", () => {
+  it("dates a claim by its evidence when that is later than its own date", () => {
+    expect.hasAssertions();
+    expect(seedWithClaimCheckedOn("2026-11-30")).toContain("'2026-12-05'");
+    expect(seedWithClaimCheckedOn("2026-11-30")).not.toContain("'2026-11-30'");
+  });
+
+  it("dates a claim by its own date when that is later than its evidence", () => {
+    expect.hasAssertions();
+    expect(seedWithClaimCheckedOn("2026-12-06")).toContain("'2026-12-06'");
+  });
+});
