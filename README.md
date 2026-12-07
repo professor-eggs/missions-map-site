@@ -1,9 +1,46 @@
-# CARICOM Missions Map
+# CARICOM diplomatic missions
 
-Where the CARICOM states keep resident diplomatic missions around the world.
-The database is Cloudflare D1 (SQLite). The maps and the website are views of it.
+Where the CARICOM countries and the OECS keep resident diplomatic missions around the world:
+embassies, high commissions and permanent missions, on a map, a globe and a table.
 
-## Quick start (local, no Cloudflare account needed)
+- **Site:** https://caricom-missions-map.mangobyte.dev
+- **Corrections:** use the [corrections form](https://caricom-missions-map.mangobyte.dev/corrections)
+  on the site, or open a correction issue here.
+- A MangoByte project.
+
+The source of truth is the private data repository. This repository's `data/`, the database
+(Cloudflare D1, SQLite) and the site with its maps are views of it.
+
+## Running the site
+
+```sh
+npm install
+npm run db:reset:local     # create the local database and load the data
+npm run dev                # the site, on http://localhost:5173
+npm run check              # formatting, lint, types, unused code, tests, seed freshness
+```
+
+The site is Solid 2 with Vite, drawn with D3 and TopoJSON on canvas, and served by a
+Cloudflare Worker (`src/server/`) that answers `/api/atlas` and the corrections form. Code
+layout and the rules every change follows (including agents) are in [AGENTS.md](AGENTS.md).
+
+## Licences
+
+- Code: MIT (see [LICENSE](LICENSE)). The MIT licence covers the code only, not the data.
+- The project's own data (missions, rejected claims, organisations, regions, source states and
+  the list of extra host cities): CC BY 4.0. Host-city coordinates have no stated licence yet.
+- `data/countries.json` stays under ODbL 1.0. The flags, fonts and map outlines keep their own
+  licences. Details in [data/LICENSE.md](data/LICENSE.md).
+
+## Where the data comes from
+
+The research behind the data (notes, source listings, review records) lives in a private
+repository, `professor-eggs/missions-map-data`. `data/` here is its public copy, written by
+`node cli/main.ts data export <data-checkout>`, which keeps only the published fields and drops
+notes and links to private documents. Corrections are welcome through the site's corrections
+form or a GitHub issue.
+
+## Database quick start (local, no Cloudflare account needed)
 
 ```sh
 npm install
@@ -16,19 +53,18 @@ pulling a change to `wrangler.jsonc`, run `npm run db:reset:local`.
 
 ## Layout
 
-| Path                              | What it is                                                                                                                                            |
-| --------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `migrations/`                     | D1 schema migrations, applied in order by `wrangler d1 migrations apply`.                                                                             |
-| `data/missions/<SOURCE>.json`     | **Source of truth for missions.** One file per source: city, type, status, confidence, Google place id, evidence.                                     |
-| `data/caricom-diplomatic-scan.md` | The original scan, verbatim. Kept for history; the mission files started from it.                                                                     |
-| `data/countries.json`             | 202 countries and territories (193 UN members, Holy See, Palestine, Kosovo, Taiwan, and five territories that host missions) with region and capital. |
-| `data/extra-cities.json`          | Host cities that are not capitals (New York, Geneva, Toronto, Miami, Dakhla and so on).                                                               |
-| `data/organizations.json`         | International organisations and the cities they sit in.                                                                                               |
-| `data/source-states.json`         | The 14 CARICOM states plus the OECS.                                                                                                                  |
-| `data/rejected-claims.json`       | Missions verification ruled out (non-resident, honorary, closed, mislabelled), with evidence. Never displayed.                                        |
-| `data/regions.json`               | Display regions, in order.                                                                                                                            |
-| `cli/`                            | The project CLI (`node cli/main.ts`). `seed build` writes `seed/seed.sql` from `data/`; `db` runs migrations and seeding through wrangler.            |
-| `seed/seed.sql`                   | Generated. Replaces all reference data and missions when run.                                                                                         |
+| Path                          | What it is                                                                                                                                            |
+| ----------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `migrations/`                 | D1 schema migrations, applied in order by `wrangler d1 migrations apply`.                                                                             |
+| `data/missions/<SOURCE>.json` | Public copy of the missions. One file per source: city, type, status, confidence, Google place id, evidence.                                          |
+| `data/countries.json`         | 202 countries and territories (193 UN members, Holy See, Palestine, Kosovo, Taiwan, and five territories that host missions) with region and capital. |
+| `data/extra-cities.json`      | Host cities that are not capitals (New York, Geneva, Toronto, Miami, Dakhla and so on).                                                               |
+| `data/organizations.json`     | International organisations and the cities they sit in.                                                                                               |
+| `data/source-states.json`     | The 14 CARICOM states plus the OECS.                                                                                                                  |
+| `data/rejected-claims.json`   | Missions verification ruled out (non-resident, honorary, closed, mislabelled), with evidence. Never displayed.                                        |
+| `data/regions.json`           | Display regions, in order.                                                                                                                            |
+| `cli/`                        | The project CLI (`node cli/main.ts`). `seed build` writes `seed/seed.sql` from `data/`; `db` runs migrations and seeding through wrangler.            |
+| `seed/seed.sql`               | Generated. Replaces all reference data and missions when run.                                                                                         |
 
 ## Schema
 
@@ -42,7 +78,7 @@ pulling a change to `wrangler.jsonc`, run `npm run db:reset:local`.
   - `status`: active, temporarily_closed or closed.
   - `confidence`: confirmed (web source and Google agree), likely (one strong source) or unconfirmed.
   - `google_place_id` powers "Open in Google Maps" links: `https://www.google.com/maps/search/?api=1&query=<name>&query_place_id=<id>`. Google's terms forbid storing Google coordinates, so we don't.
-  - `joint_mission` tags a shared embassy, e.g. `oecs-rabat`. The notes name the member states that share it.
+  - `joint_mission` tags a shared embassy, e.g. `oecs-rabat`. The member states that share it are recorded in the private data repository.
 - **mission_evidence**: the sources behind each mission (scan, ministry list, host-country list, news, Google, Wikidata), with the date each was checked.
 - **rejected_claims** and **rejected_claim_evidence**: claims we checked and ruled out, from the scan, an earlier verification pass or Google. `reason` is non_resident, honorary, closed, not_a_mission, moved, restructured or unclear. `claimed_type` is what was claimed (the scan entry or Google's place name), not what we found. `city_id` is set only when the city is already in `cities`. Check here before adding a mission, so a ruled-out claim is not re-added without new evidence.
 - **mission_presence** (view): what the matrix and map show. One row per source and city: active missions, consulates excluded.
@@ -50,20 +86,34 @@ pulling a change to `wrangler.jsonc`, run `npm run db:reset:local`.
 
 ## Editing the data
 
-1. Edit the JSON files in `data/`. A new host city goes in `data/extra-cities.json`, with coordinates we may keep (Natural Earth, OpenStreetMap or Wikidata, never Google).
+1. Edit the data in the private data repository, then run `node cli/main.ts data export <data-checkout>` here, `npm run format` and `npm run seed:build`. Never hand-edit `data/`. A new host city goes in `data/extra-cities.json` of the data repository, with coordinates we may keep (Natural Earth, OpenStreetMap or Wikidata, never Google).
 2. `npm run seed:build` regenerates `seed/seed.sql`. It fails with a clear message on an unknown city, a duplicate, or a bad type, status or confidence.
 3. `npm run db:seed:local` loads it locally. For the remote database, run `npm run db:seed:remote` with `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` set (see "Remote database" below).
 
 `npm run seed:check` fails if `seed/seed.sql` is stale, for CI.
 
-Data decisions so far:
+Data rules in force. Who decided each one, when and why is recorded in `DECISIONS.md` in the
+private data repository; read it before changing the data or answering a suggested correction.
 
-- Brussels and Rabat host joint embassies of OECS member states. They are held as OECS missions, not as each member's (1 December 2026): selecting Dominica does not show Rabat, selecting the OECS does. Grenada's own Brussels embassy is a separate row. The member-state rows are kept in `data/rejected-claims.json` with reason `restructured`.
-- Dakhla is coded under Morocco, and the project refers only to Morocco (30 November 2026). There is no Western Sahara country row. The maps follow this by drawing no border between Morocco and Western Sahara (`src/ui/map/world-paths.ts`); Xavier confirmed this map treatment on 2 December 2026 ("No border, Morocco only").
-- Verification run 1 (30 November 2026) checked every mission against web sources and Google Places. Four non-resident missions were removed, one was marked temporarily closed, and 71 missions were added.
-- A review of the matrix (30 November and 1 December 2026) decided: Belize's embassy is shown under San Salvador (the building is in Antiguo Cuscatlán), Grenada and Saint Lucia have no resident mission in Geneva, Antigua and Barbuda's Geneva mission is temporarily closed, and Taiwan was first named China (Taiwan); on 6 December 2026 Xavier changed it to the UN style, Taiwan, Province of China. The matrix labels the New York row United Nations.
-- Cities are listed by region, then A to Z within each region (Xavier, 2 December 2026). San Salvador's place out of order in the reviewed matrix came from a renamed row, not a rule, so no row order is stored.
-- A follow-up the same day searched Google Places for every state and country pair with no embassy on record. It found no new resident missions; ruled-out claims, including the removed ones, are in `data/rejected-claims.json`.
+- Shared OECS embassies (Brussels, Rabat) are OECS missions, not each member's: selecting
+  Dominica does not show Rabat, selecting the OECS does. Grenada's own Brussels embassy is a
+  separate row. The member-state rows are rejected claims with reason `restructured`.
+- Dakhla is coded under Morocco, and the project refers only to Morocco. There is no Western
+  Sahara country row, and the maps draw no border between Morocco and Western Sahara
+  (`src/ui/map/world-paths.ts`).
+- Belize's embassy in El Salvador is shown under San Salvador (the building is in Antiguo
+  Cuscatlán). Grenada and Saint Lucia have no resident mission in Geneva. Antigua and Barbuda's
+  Geneva mission and Jamaica's embassy in Santo Domingo are temporarily closed.
+- A mission whose place could not be confirmed has no Google place id; its city card offers
+  "suggest a map location" instead of a Maps link.
+- Consulates are stored with their mission type but not displayed.
+- Taipei's country is named in the UN style, Taiwan, Province of China. The matrix labels the
+  New York row United Nations.
+- Columns follow a fixed order of the CARICOM countries, OECS last. When names replace flags, a
+  column shows the country's full name from the data ("Antigua and Barbuda").
+- Cities are listed by region, then A to Z within each region; no row order is stored.
+- Every mission was checked against web sources and Google Places (30 November 2026); claims
+  ruled out are in `data/rejected-claims.json`. Check there before adding a mission.
 
 States with no published data simply have no rows yet.
 
@@ -118,6 +168,8 @@ Agents can read the Secrets Store but not write to it; a person adds and rotates
 - Country names and UN regions: [mledoze/countries](https://github.com/mledoze/countries) (npm `world-countries`), ODbL 1.0.
 - Capital coordinates: [Natural Earth](https://www.naturalearthdata.com/) populated places, public domain, with manual fixes.
 - Map outlines: [world-atlas](https://github.com/topojson/world-atlas), built from Natural Earth, public domain.
+- Flags: Wikimedia Commons, unaltered, public domain (see `data/flags/SOURCE.md`).
+- Fonts: IBM Plex Sans, IBM Plex Mono and Spectral SC, each under the licence file beside it in `public/fonts/`.
 
 ## Site decisions
 
@@ -126,8 +178,8 @@ checked against it:
 
 - Credit: "A MangoByte project", linking to mangobyte.dev. No one else is named
   or credited on the site.
-- Licences: the list of diplomatic missions is CC BY 4.0 (other parts keep their own licences,
-  see the data credits below); the code is MIT.
+- Licences: as in "Licences" above (code MIT, list of diplomatic missions CC BY 4.0, other
+  data under its own licence).
 - About page (light rewrite 2026-12-03): AI tools were used for the research, and the data was then checked by someone in
   the foreign service (Xavier added the AI line on 2026-12-02). Say nothing more about how the
   data was checked. Consulates are left out for now; honorary consuls and non-resident
@@ -136,7 +188,8 @@ checked against it:
   page (`/credits`) credits mledoze/countries for country names (ODbL 1.0, which keeps its
   licence), Natural Earth for capital coordinates and map outlines (public domain) and Wikimedia
   Commons for the flags (unaltered, public domain); the list of diplomatic missions is CC BY 4.0.
-  Host-city coordinates outside Natural Earth have no recorded source yet (see
-  `data/OPEN_QUESTIONS.md`). The footer names the mission data's licence ("Mission data licence:
+  Host-city coordinates outside Natural Earth have no recorded source yet (an open question
+  in the private data repository). The footer names the mission data's licence ("Mission data licence:
   CC BY 4.0") and links to that page, not to About (Xavier, 2026-12-03). Old links to About's
-  sources section open the new page.
+  sources section open the new page. The footer's last link is the source code on GitHub
+  (Xavier, 2026-12-04).

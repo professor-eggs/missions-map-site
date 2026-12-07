@@ -2,6 +2,7 @@
   "name": "missions-map",
   "private": true,
   "description": "Data and map of CARICOM diplomatic missions around the world.",
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "seed:build": "node cli/main.ts seed build",

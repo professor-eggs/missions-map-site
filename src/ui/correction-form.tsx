@@ -10,7 +10,7 @@ import { TurnstileWidget } from "@/ui/turnstile-widget.tsx";
 
 /** The GitHub issue form for corrections, for visitors who prefer to write there. */
 const GITHUB_ISSUE =
-  "https://github.com/professor-eggs/missions-map/issues/new?template=correction.yml";
+  "https://github.com/professor-eggs/missions-map-site/issues/new?template=correction.yml";
 
 /** What the typed fields take: the topic line's id, errors and the input handler. */
 type FieldsProps = ReturnType<typeof useCorrectionForm>["fields"];

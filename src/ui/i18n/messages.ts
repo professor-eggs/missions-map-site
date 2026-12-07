@@ -179,6 +179,8 @@ interface Messages {
   /** The card footer's lead-in when that row is hovered or focused. */
   readonly noMapLocation: string;
   readonly dataLicence: string;
+  /** The footer's link to the project's repository on GitHub. */
+  readonly sourceCode: string;
   readonly aboutTitle: string;
   /** About's decorative file tabs and the seal's ring, as a despatch (style C). */
   readonly aboutFileTab: string;

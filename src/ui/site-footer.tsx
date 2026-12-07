@@ -5,6 +5,8 @@ import { ABOUT_ROUTE, CORRECTIONS_ROUTE, CREDITS_ROUTE } from "@/ui/route.ts";
 import { SiteLink } from "@/ui/site-link.tsx";
 
 const MANGOBYTE = "https://mangobyte.dev";
+/** The project's repository on GitHub. */
+const REPOSITORY = "https://github.com/professor-eggs/missions-map-site";
 
 /**
  * The footer, one scroll below the tool (on phones, where the page does not scroll, it ends the
@@ -13,7 +15,8 @@ const MANGOBYTE = "https://mangobyte.dev";
  * 6). The non-affiliation line was taken out on request (2026-12-03). The
  * sources and licences have their own page, linked quietly from here rather than from About
  * (Xavier, 2026-12-03). The plain About link gives About an address to open in a new tab or
- * find in a links list, beside the header's switch.
+ * find in a links list, beside the header's switch. The last link is the source code on GitHub
+ * (launch, Xavier, 2026-12-04).
  * @param props The data's last-updated date, as an ISO date.
  * @returns The footer.
  */
@@ -35,6 +38,9 @@ function SiteFooter(props: Readonly<{ updatedOn: string }>): JSX.Element {
           </li>
           <li>
             <SiteLink to={CREDITS_ROUTE} text={messages.dataLicence} />
+          </li>
+          <li>
+            <a href={REPOSITORY}>{messages.sourceCode}</a>
           </li>
         </ul>
       </nav>
