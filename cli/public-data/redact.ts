@@ -126,6 +126,20 @@ function publicEvidence(value: unknown, where: string, placeId: string): Record<
 }
 
 /**
+ * Names a mission that has no public source, with the links that were left out of it, so a public
+ * page the link check refused by mistake can be found and fixed.
+ * @param mission The mission from the data repository.
+ * @returns Its city and its links.
+ */
+function unsourcedMission(mission: JsonObject): string {
+  const city = String(mission["city_id"]);
+  const links = asArray(mission["evidence"] ?? [], `${city} evidence`).map((entry) =>
+    String(asObject(entry, `${city} evidence entry`)["url"]),
+  );
+  return links.length === 0 ? `${city} (no evidence)` : `${city} (left out: ${links.join(" ")})`;
+}
+
+/**
  * The public copy of one source's missions file (data/missions/<SOURCE>.json).
  * @param value The parsed file.
  * @param file Its path, for errors.
@@ -133,18 +147,20 @@ function publicEvidence(value: unknown, where: string, placeId: string): Record<
  */
 function publicMissionFile(value: unknown, file: string): Record<string, unknown> {
   const parsed = asObject(value, file);
-  const missions = asArray(parsed["missions"], `${file} missions`).map((entry) => {
-    const mission = asObject(entry, `${file} mission`);
+  const originals = asArray(parsed["missions"], `${file} missions`).map((entry) =>
+    asObject(entry, `${file} mission`),
+  );
+  const missions = originals.map((mission) => {
     const where = `${file} ${String(mission["city_id"])}`;
     const evidence = publicEvidence(mission["evidence"], where, placeIdOf(mission));
     return Object.assign(pick(mission, MISSION_FIELDS), { evidence });
   });
-  const unsourced = missions
-    .filter(({ evidence }) => evidence.length === 0)
-    .map(({ city_id: city }) => String(city));
+  const unsourced = originals
+    .filter((_mission, index) => missions[index]?.evidence.length === 0)
+    .map((mission) => unsourcedMission(mission));
   if (unsourced.length > 0) {
     throw new Error(
-      `${file}: no public source for ${unsourced.join(", ")}; add one before they can be published`,
+      `${file}: no public source for ${unsourced.join("; ")}; add one before they can be published`,
     );
   }
   return { missions, source_id: parsed["source_id"] };

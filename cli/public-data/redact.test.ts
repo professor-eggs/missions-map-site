@@ -73,7 +73,15 @@ describe("missions with no public source", () => {
       ],
       source_id: "GRD",
     };
-    expect(() => publicCopy("missions/GRD.json", file)).toThrow(/ch-geneva, be-brussels/u);
+    expect(() => publicCopy("missions/GRD.json", file)).toThrow(
+      "ch-geneva (left out: https://docs.google.com/x); be-brussels (left out: https://docs.google.com/x)",
+    );
+  });
+
+  it("says when a mission has no evidence at all", () => {
+    expect.hasAssertions();
+    const file = { missions: [{ city_id: "ch-geneva" }], source_id: "GRD" };
+    expect(() => publicCopy("missions/GRD.json", file)).toThrow("ch-geneva (no evidence)");
   });
 
   it("leaves out a Maps link when the mission has no place id of its own", () => {
