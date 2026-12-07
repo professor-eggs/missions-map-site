@@ -26,6 +26,8 @@ interface ClaimRows {
 
 /** A claim's own fields, read once. */
 interface Claim {
+  /** The date the claim was last checked, when the data gives it (the public copy does). */
+  readonly checked_at: SqlValue;
   readonly city_name: string;
   readonly claimed_type: SqlValue;
   readonly country_iso3: string;
@@ -83,6 +85,7 @@ function claimEvidenceRow(
  */
 function readClaimFields(fields: Fields, report: Report): Claim {
   return {
+    checked_at: optionalText(fields, "checked_at", report),
     city_name: text(fields, "city_name", report),
     claimed_type: optionalText(fields, "claimed_type", report),
     country_iso3: text(fields, "country_iso3", report),
@@ -131,6 +134,31 @@ function claimCity(claim: Claim, reference: Reference): SqlValue {
 }
 
 /**
+ * When a claim was last checked: its own date when the data gives one (the public copy does,
+ * because private evidence is left out of it), otherwise the latest date of its evidence.
+ * @param claim The claim.
+ * @param evidence Its evidence rows.
+ * @param report Where to record problems.
+ * @returns The date, or NONE.
+ */
+function claimCheckedAt(
+  claim: Claim,
+  evidence: readonly RowOf<"rejected_claim_evidence">[],
+  report: Report,
+): SqlValue {
+  if (claim.checked_at === NONE) {
+    const dates = evidence
+      .map((row) => row["checked_at"])
+      .filter((date) => typeof date === "string");
+    return dates.toSorted().at(-1) ?? NONE;
+  }
+  if (!ISO_DATE.test(String(claim.checked_at))) {
+    report.add("checked_at must be a date (YYYY-MM-DD)");
+  }
+  return claim.checked_at;
+}
+
+/**
  * Reads one claim and its evidence.
  * @param fields The raw claim.
  * @param id The claim's sequence number.
@@ -159,9 +187,8 @@ function readClaim(
   ) {
     report.add(`rejected, but a mission is held in ${String(city)}`);
   }
-  const dates = evidence.map((row) => row["checked_at"]).filter((date) => typeof date === "string");
   return {
-    claim: { ...claim, checked_at: dates.toSorted().at(-1) ?? NONE, city_id: city, id },
+    claim: { ...claim, checked_at: claimCheckedAt(claim, evidence, report), city_id: city, id },
     evidence,
   };
 }
