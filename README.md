@@ -86,7 +86,7 @@ pulling a change to `wrangler.jsonc`, run `npm run db:reset:local`.
 
 ## Editing the data
 
-1. Edit the data in the private data repository, then run `node cli/main.ts data export <data-checkout>` here, `npm run format` and `npm run seed:build`. Never hand-edit `data/`. A new host city goes in `data/extra-cities.json` of the data repository, with coordinates we may keep (Natural Earth, OpenStreetMap or Wikidata, never Google).
+1. Edit the data in the private data repository, then run `node cli/main.ts data export <data-checkout>` here, then `npm run seed:build`. Never hand-edit `data/`. A new host city goes in `data/extra-cities.json` of the data repository, with coordinates we may keep (Natural Earth, OpenStreetMap or Wikidata, never Google).
 2. `npm run seed:build` regenerates `seed/seed.sql`. It fails with a clear message on an unknown city, a duplicate, or a bad type, status or confidence.
 3. `npm run db:seed:local` loads it locally. For the remote database, run `npm run db:seed:remote` with `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` set (see "Remote database" below).
 

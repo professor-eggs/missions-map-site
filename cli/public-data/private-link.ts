@@ -5,6 +5,7 @@
  */
 
 import { hostOf, isGoogleHost } from "./link-host.ts";
+import { PRIVATE_REPOSITORIES, PRIVATE_REPOSITORY_PATTERN } from "./private-repositories.ts";
 
 /** The only public Google links: Maps search and place links on www.google.com. */
 const PUBLIC_GOOGLE_HOST = "www.google.com";
@@ -47,11 +48,7 @@ const GITHUB_HOSTS = new Set([
 const GITHUB_API_HOST = "api.github.com";
 /** Gists can be secret, so none is public evidence. */
 const GIST_HOSTS = new Set(["gist.github.com", "gist.githubusercontent.com"]);
-/** Private repositories, as owner/name in lower case. */
-const PRIVATE_REPOSITORIES = new Set([
-  "professor-eggs/missions-map",
-  "professor-eggs/missions-map-data",
-]);
+const PRIVATE_REPOSITORY_SET: ReadonlySet<string> = new Set(PRIVATE_REPOSITORIES);
 /**
  * Whether a host is a domain or one of its subdomains.
  * @param host The lower-case host.
@@ -99,7 +96,7 @@ function isPrivateRepository(host: string, pathname: string): boolean {
     return false;
   }
   const [owner = "", name = ""] = segments.slice(start);
-  return PRIVATE_REPOSITORIES.has(`${owner}/${name.replace(/\.git$/u, "")}`);
+  return PRIVATE_REPOSITORY_SET.has(`${owner}/${name.replace(/\.git$/u, "")}`);
 }
 
 /**
@@ -164,7 +161,7 @@ const NAMED_DOMAIN = new RegExp(
   "iu",
 );
 /** The private repositories, written anywhere. */
-const NAMED_REPOSITORY = /professor-eggs\/missions-map(?:-data)?(?![\w-])/iu;
+const NAMED_REPOSITORY = new RegExp(PRIVATE_REPOSITORY_PATTERN, "iu");
 
 /**
  * Whether a link wraps another link (an archive copy, a redirect) or names a private or Google

@@ -3,6 +3,7 @@ import path from "node:path";
 
 import { describe, expect, it } from "vitest";
 
+import { PRIVATE_REPOSITORY_PATTERN } from "./private-repositories.ts";
 import { publicCopy } from "./redact.ts";
 
 const DATA = path.join(import.meta.dirname, "..", "..", "data");
@@ -26,8 +27,11 @@ async function dataFiles(): Promise<ReadonlyMap<string, unknown>> {
 }
 
 /** Text that only private material contains. */
-const PRIVATE_TEXT =
-  /docs\.google|drive\.google|forms\.gle|googleusercontent|professor-eggs\/missions-map(?:-data)?(?![\w-])|OPERATIONAL|sponsor/iu;
+const PRIVATE_TEXT = new RegExp(
+  String.raw`docs\.google|drive\.google|forms\.gle|googleusercontent|OPERATIONAL|sponsor|` +
+    PRIVATE_REPOSITORY_PATTERN,
+  "iu",
+);
 
 const SEED = path.join(import.meta.dirname, "..", "..", "seed", "seed.sql");
 

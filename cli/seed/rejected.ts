@@ -134,8 +134,9 @@ function claimCity(claim: Claim, reference: Reference): SqlValue {
 }
 
 /**
- * When a claim was last checked: its own date when the data gives one (the public copy does,
- * because private evidence is left out of it), otherwise the latest date of its evidence.
+ * When a claim was last checked: the latest of its own date, when the data gives one (the public
+ * copy does, because private evidence is left out of it), and its evidence dates. The export
+ * computes the same date, so a seed built from either repository agrees.
  * @param claim The claim.
  * @param evidence Its evidence rows.
  * @param report Where to record problems.
@@ -146,16 +147,13 @@ function claimCheckedAt(
   evidence: readonly RowOf<"rejected_claim_evidence">[],
   report: Report,
 ): SqlValue {
-  if (claim.checked_at === NONE) {
-    const dates = evidence
-      .map((row) => row["checked_at"])
-      .filter((date) => typeof date === "string");
-    return dates.toSorted().at(-1) ?? NONE;
-  }
-  if (!ISO_DATE.test(String(claim.checked_at))) {
+  if (claim.checked_at !== NONE && !ISO_DATE.test(String(claim.checked_at))) {
     report.add("checked_at must be a date (YYYY-MM-DD)");
   }
-  return claim.checked_at;
+  const dates = [claim.checked_at, ...evidence.map((row) => row["checked_at"])].filter(
+    (date) => typeof date === "string",
+  );
+  return dates.toSorted().at(-1) ?? NONE;
 }
 
 /**
