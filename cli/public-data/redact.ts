@@ -10,6 +10,7 @@
  *   Google listings and record the research and its review;
  * - evidence that links to private material (see private-link.ts).
  */
+import { hostOf } from "./link-host.ts";
 import { publicMapsLink } from "./maps-link.ts";
 import { isPrivateLink } from "./private-link.ts";
 
@@ -50,11 +51,13 @@ const COUNTRY_FIELDS = [
 ] as const;
 const CAPITAL_FIELDS = ["name", "lat", "lng"] as const;
 
+const SOURCE_STATES_FILE = "source-states.json";
+
 /** The plain reference lists, with the fields each entry may publish. */
 const REFERENCE_LISTS: ReadonlyMap<string, readonly string[]> = new Map([
   ["extra-cities.json", ["country_iso3", "name", "lat", "lng", "label_organization"]],
   ["regions.json", ["id", "name"]],
-  ["source-states.json", ["id", "name", "short_name", "kind", "organization_id"]],
+  [SOURCE_STATES_FILE, ["id", "name", "short_name", "kind", "organization_id"]],
 ]);
 
 /**
@@ -126,7 +129,21 @@ function publicEvidence(value: unknown, where: string, placeId: string): Record<
 }
 
 /**
- * Names a mission that has no public source, with the links that were left out of it, so a public
+ * How a left-out link is shown in an error: by its host only, which is enough to find the entry
+ * in the data file and never copies a private document's address into an error that may be
+ * pasted somewhere public.
+ * @param url The link.
+ * @returns Its host, or a note when there is none.
+ */
+function shownLink(url: unknown): string {
+  if (typeof url !== "string" || !URL.canParse(url)) {
+    return "(entry without a valid url)";
+  }
+  return `a link on ${hostOf(url)}`;
+}
+
+/**
+ * Names a mission that has no public source, with where its left-out links point, so a public
  * page the link check refused by mistake can be found and fixed.
  * @param mission The mission from the data repository.
  * @returns Its city and its links.
@@ -134,9 +151,9 @@ function publicEvidence(value: unknown, where: string, placeId: string): Record<
 function unsourcedMission(mission: JsonObject): string {
   const city = String(mission["city_id"]);
   const links = asArray(mission["evidence"] ?? [], `${city} evidence`).map((entry) =>
-    String(asObject(entry, `${city} evidence entry`)["url"]),
+    shownLink(asObject(entry, `${city} evidence entry`)["url"]),
   );
-  return links.length === 0 ? `${city} (no evidence)` : `${city} (left out: ${links.join(" ")})`;
+  return links.length === 0 ? `${city} (no evidence)` : `${city} (left out: ${links.join(", ")})`;
 }
 
 /**
@@ -147,23 +164,21 @@ function unsourcedMission(mission: JsonObject): string {
  */
 function publicMissionFile(value: unknown, file: string): Record<string, unknown> {
   const parsed = asObject(value, file);
-  const originals = asArray(parsed["missions"], `${file} missions`).map((entry) =>
-    asObject(entry, `${file} mission`),
-  );
-  const missions = originals.map((mission) => {
+  const pairs = asArray(parsed["missions"], `${file} missions`).map((entry) => {
+    const mission = asObject(entry, `${file} mission`);
     const where = `${file} ${String(mission["city_id"])}`;
     const evidence = publicEvidence(mission["evidence"], where, placeIdOf(mission));
-    return Object.assign(pick(mission, MISSION_FIELDS), { evidence });
+    return { copy: Object.assign(pick(mission, MISSION_FIELDS), { evidence }), mission };
   });
-  const unsourced = originals
-    .filter((_mission, index) => missions[index]?.evidence.length === 0)
-    .map((mission) => unsourcedMission(mission));
+  const unsourced = pairs
+    .filter(({ copy }) => copy.evidence.length === 0)
+    .map(({ mission }) => unsourcedMission(mission));
   if (unsourced.length > 0) {
     throw new Error(
       `${file}: no public source for ${unsourced.join("; ")}; add one before they can be published`,
     );
   }
-  return { missions, source_id: parsed["source_id"] };
+  return { missions: pairs.map(({ copy }) => copy), source_id: parsed["source_id"] };
 }
 
 /**
@@ -322,4 +337,18 @@ function isPublicFileName(name: string): boolean {
   return REDACTORS.some(({ matches }) => matches(name));
 }
 
-export { isPublicFileName, publicCopy };
+/**
+ * The public files every data checkout has: the fixed files, and one missions file for each
+ * source state. A checkout missing one is partial or old, and exporting it would delete the
+ * file's public copy.
+ * @param sourceStates The parsed source-states.json.
+ * @returns The files, by their path under data/.
+ */
+function expectedPublicFiles(sourceStates: unknown): string[] {
+  const missions = asArray(sourceStates, SOURCE_STATES_FILE).map(
+    (entry) => `missions/${String(asObject(entry, `${SOURCE_STATES_FILE} entry`)["id"])}.json`,
+  );
+  return [...REFERENCE_LISTS.keys(), ORGANIZATIONS_FILE, COUNTRIES_FILE, CLAIMS_FILE, ...missions];
+}
+
+export { SOURCE_STATES_FILE, expectedPublicFiles, isPublicFileName, publicCopy };

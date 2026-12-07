@@ -74,7 +74,22 @@ describe("missions with no public source", () => {
       source_id: "GRD",
     };
     expect(() => publicCopy("missions/GRD.json", file)).toThrow(
-      "ch-geneva (left out: https://docs.google.com/x); be-brussels (left out: https://docs.google.com/x)",
+      "ch-geneva (left out: a link on docs.google.com); be-brussels (left out: a link on docs.google.com)",
+    );
+  });
+});
+
+describe("errors for missions with no public source", () => {
+  it("names where refused links point, never their full address", () => {
+    expect.hasAssertions();
+    const evidence = [
+      { kind: "news", url: "https://mfa.gov.xx//embassies" },
+      { kind: "other", url: "https://docs.google.com/document/d/secret" },
+      { kind: "news" },
+    ];
+    const file = { missions: [{ city_id: "ch-geneva", evidence }], source_id: "GRD" };
+    expect(() => publicCopy("missions/GRD.json", file)).toThrow(
+      "ch-geneva (left out: a link on mfa.gov.xx, a link on docs.google.com, (entry without a valid url))",
     );
   });
 

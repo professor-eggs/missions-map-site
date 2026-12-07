@@ -5,21 +5,13 @@ import path from "node:path";
 import { describe, expect, it, vi } from "vitest";
 
 import { runPublicExport } from "./public-data-command.ts";
+import { expectedPublicFiles } from "./public-data/redact.ts";
 
 const MISSION = {
   city_id: "jm-kingston",
   evidence: [{ checked_at: "2026-11-30", kind: "host_list", url: "https://example.gov/list" }],
   notes: "Private",
 };
-
-/** The list files every data checkout has besides countries.json. */
-const LISTS = [
-  "extra-cities.json",
-  "organizations.json",
-  "regions.json",
-  "rejected-claims.json",
-  "source-states.json",
-] as const;
 
 /**
  * Writes a JSON file, creating its folder.
@@ -43,10 +35,12 @@ async function checkouts(): Promise<{ readonly source: string; readonly target: 
     missions: [MISSION],
     source_id: "JAM",
   });
-  await put(path.join(source, "data", "countries.json"), { countries: [] });
   await Promise.all(
-    LISTS.map(async (name) => {
-      await put(path.join(source, "data", name), []);
+    expectedPublicFiles([]).map(async (name) => {
+      await put(
+        path.join(source, "data", name),
+        name === "countries.json" ? { countries: [] } : [],
+      );
     }),
   );
   await put(path.join(target, "data", "missions", "OLD.json"), { missions: [], source_id: "OLD" });
@@ -121,12 +115,28 @@ describe("the public data export's safeguards", () => {
     );
   });
 
-  it("writes formatted files", async () => {
+  it("refuses a checkout missing a source state's missions file", async () => {
+    expect.hasAssertions();
+    const complaint = vi.spyOn(console, "error").mockReturnValue();
+    const { source, target } = await checkouts();
+    await put(path.join(source, "data", "source-states.json"), [{ id: "HTI" }]);
+    await put(path.join(target, "data", "missions", "HTI.json"), { missions: [] });
+    await expect(runPublicExport(source, target)).resolves.toBe(1);
+    expect(complaint).toHaveBeenCalledWith(expect.stringMatching(/missing: missions\/HTI\.json/u));
+    await expect(
+      readFile(path.join(target, "data", "missions", "HTI.json"), "utf8"),
+    ).resolves.toContain("missions");
+  });
+
+  it("writes files in this repository's format, whatever folder it writes to", async () => {
     expect.hasAssertions();
     vi.spyOn(console, "log").mockReturnValue();
     const { source, target } = await checkouts();
+    const region = { id: "caribbean", name: "A region name long enough to pass eighty columns" };
+    await put(path.join(source, "data", "regions.json"), [region]);
     await expect(runPublicExport(source, target)).resolves.toBe(0);
-    const written = await readFile(path.join(target, "data", "missions", "JAM.json"), "utf8");
-    expect(written).toContain('\n  "missions": [\n');
+    const written = await readFile(path.join(target, "data", "regions.json"), "utf8");
+    // This entry fits a line of 100 characters (this repository's width) but not of 80.
+    expect(written).toBe(`[{ "id": "caribbean", "name": "${region.name}" }]\n`);
   });
 });
