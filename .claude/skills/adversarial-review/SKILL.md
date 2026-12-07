@@ -47,7 +47,7 @@ The pre-push hook refuses to push code that has not passed this review. Do not s
    pushed without hooks could have rewritten them.
 
    ```
-   head=$(gh api repos/professor-eggs/missions-map/pulls/<number> --jq .head.sha)
+   head=$(gh api repos/professor-eggs/missions-map-site/pulls/<number> --jq .head.sha)
    git fetch -q --no-tags origin +refs/heads/main:refs/remotes/origin/main
    bash <(git show refs/remotes/origin/main:scripts/premerge-check.sh) <branch> "$head"
    ```

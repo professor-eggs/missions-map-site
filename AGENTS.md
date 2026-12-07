@@ -65,10 +65,19 @@ rewriting them.
 
 ## Data rules
 
-- The database is the source of truth. The site is a view of it. Never hand-edit derived files;
-  change the source and regenerate.
+- The private data repository is the source of truth. `data/` here, the database and the site
+  are views of it. Never hand-edit derived files; change the source and regenerate.
+- The research data lives in the private repository `professor-eggs/missions-map-data` (Xavier,
+  2026-12-06). `data/` here is its public copy, written by `node cli/main.ts data export
+  <data-checkout>`: edit the data there, never `data/*.json` here. Notes, Google listing text and
+  links to private documents never enter this repository. A new data file stays private until it
+  is added to `cli/public-data/redact.ts` with the fields it may publish. `data/LICENSE.md` and
+  `data/flags/SOURCE.md` are maintained in this repository.
+- Before changing data or answering a suggested correction, read `DECISIONS.md` and the record's
+  notes in the data repository: they hold who decided what, when and why. Record a new data
+  decision there in full; this repository's README gets only the plain rule.
 - Never invent missions, cities, coordinates, organizations or flags. Unknown means null plus an
-  entry in `data/OPEN_QUESTIONS.md`.
+  entry in `data/OPEN_QUESTIONS.md` in the data repository.
 - Missions run from a source state to a host city. Organizations belong to cities. Resident missions only.
 - Consulates are stored with `mission_type` consulate or consulate_general but are not displayed yet. Every public view, endpoint and agent tool filters them out until Xavier says otherwise.
 - "ALL" in the seed means the 14 independent CARICOM states (no Montserrat). OECS is a source too.
