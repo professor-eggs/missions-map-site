@@ -1,7 +1,7 @@
 # 0020: Move the site to a public repository and keep the research data private
 
-- Status: proposed (setup chosen by Xavier on 2026-12-06 on the decision card "Fresh public repo,
-  this one private"; files not yet approved)
+- Status: approved by Xavier on 2026-12-07 (setup chosen on 2026-12-06 on the decision card "Fresh public repo,
+  this one private"; files approved on the decision card "Approve and merge both")
 - Files: `AGENTS.md`, `.claude/skills/adversarial-review/SKILL.md`, `.prettierignore` (deleted)
 - Requested by: agent session "Add analytics and footer source link"
 
