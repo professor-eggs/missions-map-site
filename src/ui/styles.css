@@ -1736,7 +1736,7 @@ h1 {
     display: grid;
     grid-template-rows: 1fr auto;
     min-width: 0;
-    border-bottom: 0;
+    border-bottom-color: transparent;
   }
 
   .tool .site-header > div:first-child {
