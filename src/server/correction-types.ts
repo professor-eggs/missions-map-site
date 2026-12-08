@@ -1,20 +1,19 @@
+import type { Correction } from "@/domain/correction.ts";
 import type { MissionRef } from "@/domain/shows-mission.ts";
 
-/** A request the Worker makes to Turnstile or Resend: always a POST with a text body. */
+/** A request the Worker makes to Turnstile: always a POST with a text body. */
 interface Outgoing {
   readonly method: "POST";
   readonly body: string;
   readonly headers: Readonly<Record<string, string>>;
 }
 
-/** What sending a correction needs from the Worker's environment. */
+/** What taking a correction needs from the Worker's environment. */
 interface CorrectionSetup {
-  /** Reads the Resend API key and the Turnstile secret (from the Secrets Store). */
-  readonly resendKey: () => Promise<string>;
+  /** Reads the Turnstile secret (from the Secrets Store). */
   readonly turnstileSecret: () => Promise<string>;
-  /** Where corrections go, and the address they are sent from. */
-  readonly to: string;
-  readonly from: string;
+  /** Stores a checked correction in the private corrections table; it throws when it cannot. */
+  readonly save: (correction: Correction) => Promise<void>;
   /**
    * Whether the site shows this diplomatic mission, read from the public data; it throws when
    * the data cannot be read.
@@ -26,7 +25,7 @@ interface CorrectionSetup {
    * be read; the endpoint then lets the post through.
    */
   readonly withinLimit: (visitor: string) => Promise<boolean>;
-  /** The network, so tests can stand in for Turnstile and Resend. */
+  /** The network, so tests can stand in for Turnstile. */
   readonly send: (url: string, request: Outgoing) => Promise<Response>;
 }
 

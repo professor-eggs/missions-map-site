@@ -10,26 +10,30 @@ const METHOD_NOT_ALLOWED = 405;
 const TOO_LARGE = 413;
 const UNSUPPORTED_TYPE = 415;
 const BAD_GATEWAY = 502;
-const SERVICE_FAILED = 500;
 
 describe("answerCorrection", () => {
-  it("checks the fields, then Turnstile, then emails the correction", async () => {
+  it("checks the fields, then Turnstile, then stores the correction", async () => {
     expect.hasAssertions();
-    const { calls, setup } = setupWith({ resend: OK, turnstile: HUMAN });
+    const { calls, setup } = setupWith({ turnstile: HUMAN });
     const response = await answerCorrection(POST, setup);
     expect(response.status).toBe(OK);
-    expect(calls.emails).toStrictEqual([
-      expect.objectContaining({
-        from: "corrections@example.org",
-        to: ["inbox@example.org"],
-      }),
+    expect(calls.saved).toStrictEqual([
+      {
+        cityId: "",
+        evidence: "",
+        message: "The embassy moved.",
+        missionType: "",
+        name: "",
+        sourceId: "",
+        topic: "general",
+      },
     ]);
     expect(new URLSearchParams(calls.verified[0]).get("remoteip")).toBe("203.0.113.9");
   });
 
   it("names the field to fix without spending the Turnstile token", async () => {
     expect.hasAssertions();
-    const { calls, setup } = setupWith({ resend: OK, turnstile: HUMAN });
+    const { calls, setup } = setupWith({ turnstile: HUMAN });
     const response = await answerCorrection(
       { ...POST, body: JSON.stringify({ message: "x", name: "<b>", turnstileToken: "t" }) },
       setup,
@@ -53,9 +57,9 @@ describe("answerCorrection and Turnstile", () => {
     ];
     const results = await Promise.all(
       answers.map(async (turnstile) => {
-        const { calls, setup } = setupWith({ resend: OK, turnstile });
+        const { calls, setup } = setupWith({ turnstile });
         const response = await answerCorrection(POST, setup);
-        return [response.status, calls.emails.length];
+        return [response.status, calls.saved.length];
       }),
     );
     expect(results).toStrictEqual([
@@ -67,7 +71,7 @@ describe("answerCorrection and Turnstile", () => {
 
   it("refuses a missing token without asking Turnstile", async () => {
     expect.hasAssertions();
-    const { calls, setup } = setupWith({ resend: OK, turnstile: HUMAN });
+    const { calls, setup } = setupWith({ turnstile: HUMAN });
     const response = await answerCorrection(
       { ...POST, body: JSON.stringify({ message: "x" }) },
       setup,
@@ -79,7 +83,7 @@ describe("answerCorrection and Turnstile", () => {
 describe("answerCorrection refusals", () => {
   it("refuses other methods, oversized bodies, other types, other sites and bad JSON", async () => {
     expect.hasAssertions();
-    const { calls, setup } = setupWith({ resend: OK, turnstile: HUMAN });
+    const { calls, setup } = setupWith({ turnstile: HUMAN });
     const responses = await Promise.all([
       answerCorrection({ ...POST, method: "GET" }, setup),
       answerCorrection({ ...POST, body: "", tooLarge: true }, setup),
@@ -98,11 +102,11 @@ describe("answerCorrection refusals", () => {
     expect(calls.urls).toStrictEqual([]);
   });
 
-  it("says only that it was not sent when Resend or Turnstile fails", async () => {
+  it("says only that it was not sent when the database or Turnstile fails", async () => {
     expect.hasAssertions();
-    const failing = setupWith({ resend: SERVICE_FAILED, turnstile: HUMAN });
-    const garbled = setupWith({ resend: OK, turnstile: "not an object" });
-    const down = setupWith({ resend: OK, turnstile: OUTAGE });
+    const failing = setupWith({ stored: OUTAGE, turnstile: HUMAN });
+    const garbled = setupWith({ turnstile: "not an object" });
+    const down = setupWith({ turnstile: OUTAGE });
     const responses = await Promise.all([
       answerCorrection(POST, failing.setup),
       answerCorrection(POST, garbled.setup),

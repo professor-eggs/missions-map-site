@@ -1,6 +1,5 @@
 import { parseCorrection } from "@/data/parse-correction.ts";
 import { REFUSALS, TOKEN_FIELD, TURNSTILE_ACTION } from "@/domain/correction-contract.ts";
-import { correctionEmail } from "@/domain/correction-email.ts";
 import type { Correction } from "@/domain/correction.ts";
 
 import type { CorrectionRequest, CorrectionSetup } from "./correction-types.ts";
@@ -24,7 +23,6 @@ const RETRY_AFTER_SECONDS = "60";
 /** Turnstile's tokens are at most this long; anything longer is not one. */
 const MAX_TOKEN_LENGTH = 2048;
 const SITEVERIFY = "https://challenges.cloudflare.com/turnstile/v0/siteverify";
-const RESEND = "https://api.resend.com/emails";
 
 /**
  * A JSON answer no cache keeps.
@@ -142,30 +140,19 @@ function tokenOf(body: unknown): string {
 }
 
 /**
- * Emails a checked correction through Resend.
+ * Stores a checked correction in the database.
  * @param correction The checked correction.
- * @param setup The key, the addresses and the network.
- * @returns True when Resend accepted it.
+ * @param setup The database.
+ * @returns True when it was stored.
  */
-async function sendCorrection(correction: Correction, setup: CorrectionSetup): Promise<boolean> {
-  const email = correctionEmail(correction);
-  const sent = await setup.send(RESEND, {
-    body: JSON.stringify({
-      from: setup.from,
-      subject: email.subject,
-      text: email.text,
-      to: [setup.to],
-    }),
-    headers: {
-      Authorization: `Bearer ${await setup.resendKey()}`,
-      "Content-Type": "application/json",
-    },
-    method: "POST",
-  });
-  if (!sent.ok) {
-    logError("Resend refused a correction", sent.status);
+async function storeCorrection(correction: Correction, setup: CorrectionSetup): Promise<boolean> {
+  try {
+    await setup.save(correction);
+    return true;
+  } catch (error) {
+    logError("A correction could not be stored", error);
+    return false;
   }
-  return sent.ok;
 }
 
 /**
@@ -174,7 +161,7 @@ async function sendCorrection(correction: Correction, setup: CorrectionSetup): P
  * only a person's post reaches the database.
  * @param correction The checked correction.
  * @param setup The data.
- * @returns True when it may be sent.
+ * @returns True when it may be stored.
  */
 async function aboutShownMission(correction: Correction, setup: CorrectionSetup): Promise<boolean> {
   if (correction.topic !== "map-location") {
@@ -185,14 +172,14 @@ async function aboutShownMission(correction: Correction, setup: CorrectionSetup)
 }
 
 /**
- * Checks the spam token and that a map location is one the site shows, then emails the
+ * Checks the spam token and that a map location is one the site shows, then stores the
  * checked correction.
  * @param checked The checked correction and the Turnstile token posted with it.
  * @param request The request, for Turnstile's checks.
- * @param setup The secrets, the addresses and the network.
+ * @param setup The secret, the data, the database and the network.
  * @returns The response.
  */
-async function verifyAndSend(
+async function verifyAndStore(
   checked: Readonly<{ correction: Correction; token: string }>,
   request: CorrectionRequest,
   setup: CorrectionSetup,
@@ -205,18 +192,19 @@ async function verifyAndSend(
     if (!(await aboutShownMission(correction, setup))) {
       return reply({ error: REFUSALS.unknownMission }, CONFLICT);
     }
-    return (await sendCorrection(correction, setup))
+    return (await storeCorrection(correction, setup))
       ? reply({ ok: true }, OK)
       : reply({ error: "Not sent" }, BAD_GATEWAY);
   } catch (error) {
-    logError("A correction could not be sent", error);
+    logError("A correction could not be checked", error);
     return reply({ error: "Not sent" }, BAD_GATEWAY);
   }
 }
 
 /**
  * Whether the visitor is within the rate limit, counted per visitor network (visitorKey). Only
- * posts that would go on to spend a Turnstile check, a database read and an email are counted,
+ * posts that would go on to spend a Turnstile check, a database read and a database write are
+ * counted,
  * so posts refused for free (from another site, unreadable, a field to fix) never use up a
  * shared office address's allowance. If the limit cannot be read, the post goes through and the
  * failure is logged: Turnstile still guards the form, and a broken limiter must not close it.
@@ -238,10 +226,10 @@ async function withinLimit(request: CorrectionRequest, setup: CorrectionSetup): 
  * Answers `POST /api/corrections`. It refuses other methods, oversized bodies, bodies that are
  * not JSON and posts from other sites; then checks the fields (naming the one to fix); then
  * refuses visitors over the rate limit; and only then spends the Turnstile token, checks that a
- * map location is one the site shows, and emails the correction. The visitor learns only
+ * map location is one the site shows, and stores the correction. The visitor learns only
  * whether it was sent, never why a service failed.
  * @param request The request.
- * @param setup The secrets, the addresses and the network.
+ * @param setup The secret, the data, the database and the network.
  * @returns The response.
  */
 async function answerCorrection(
@@ -266,7 +254,7 @@ async function answerCorrection(
   if (!(await withinLimit(request, setup))) {
     return reply({ error: REFUSALS.tooMany }, TOO_MANY, { "Retry-After": RETRY_AFTER_SECONDS });
   }
-  const answered = await verifyAndSend(
+  const answered = await verifyAndStore(
     { correction: parsed.correction, token: tokenOf(read.body) },
     request,
     setup,

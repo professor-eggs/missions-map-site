@@ -25,19 +25,20 @@ interface Calls {
   readonly looked: unknown[];
   /** The visitors counted by the rate limit. */
   readonly limited: string[];
-  readonly emails: unknown[];
+  /** The corrections stored. */
+  readonly saved: unknown[];
   readonly verified: string[];
 }
 
 /** Siteverify failing with a server error. */
 const OUTAGE = "outage";
 
-/** How the stand-in Turnstile and Resend answer. */
+/** How the stand-in Turnstile, data and database answer. */
 interface Answers {
   /** Siteverify's JSON answer, or OUTAGE for a server error. */
   readonly turnstile: unknown;
-  /** Resend's HTTP status. */
-  readonly resend: number;
+  /** Whether the database stores the correction (default yes), or OUTAGE when it fails. */
+  readonly stored?: true | typeof OUTAGE;
   /** Whether the public data shows the mission (default yes), or OUTAGE when it cannot be read. */
   readonly shown?: boolean | typeof OUTAGE;
   /** Whether the rate limit lets the visitor through (default yes). */
@@ -47,34 +48,33 @@ interface Answers {
 const HUMAN = { action: "correction", hostname: HOST, success: true };
 
 /**
- * A setup whose Turnstile and Resend answer as told, recording what they were sent.
+ * A setup whose Turnstile, data, rate limit and database answer as told, recording what they
+ * were asked.
  * @param answers What they answer.
  * @returns The setup and the calls it records.
  */
 function setupWith(answers: Answers): { setup: CorrectionSetup; calls: Calls } {
-  const calls: Calls = { emails: [], limited: [], looked: [], urls: [], verified: [] };
+  const calls: Calls = { limited: [], looked: [], saved: [], urls: [], verified: [] };
   async function send(
     url: string,
     init: Parameters<CorrectionSetup["send"]>[1],
   ): Promise<Response> {
     calls.urls.push(url);
-    if (url.includes("turnstile")) {
-      calls.verified.push(init.body);
-      const turnstile: unknown = await Promise.resolve(answers.turnstile);
-      return turnstile === OUTAGE
-        ? Response.json({ "error-codes": ["internal-error"], success: false }, { status: 503 })
-        : Response.json(turnstile);
-    }
-    calls.emails.push(JSON.parse(init.body));
-    return new Response("{}", { status: await Promise.resolve(answers.resend) });
+    calls.verified.push(init.body);
+    const turnstile: unknown = await Promise.resolve(answers.turnstile);
+    return turnstile === OUTAGE
+      ? Response.json({ "error-codes": ["internal-error"], success: false }, { status: 503 })
+      : Response.json(turnstile);
   }
   return {
     calls,
     setup: {
-      from: "corrections@example.org",
-      resendKey: async (): Promise<string> => {
-        await Promise.resolve();
-        return "re_test";
+      save: async (correction): Promise<void> => {
+        const stored = await Promise.resolve(answers.stored ?? true);
+        if (stored === OUTAGE) {
+          throw new Error("D1 refused the write");
+        }
+        calls.saved.push(correction);
       },
       send,
       showsMission: async (mission): Promise<boolean> => {
@@ -85,7 +85,6 @@ function setupWith(answers: Answers): { setup: CorrectionSetup; calls: Calls } {
         }
         return shown;
       },
-      to: "inbox@example.org",
       turnstileSecret: async (): Promise<string> => {
         await Promise.resolve();
         return "secret";
