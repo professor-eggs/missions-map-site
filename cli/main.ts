@@ -6,6 +6,7 @@
  *   node cli/main.ts seed check                    fail if seed/seed.sql is out of date
  *   node cli/main.ts db migrate --local|--remote   apply pending migrations
  *   node cli/main.ts db seed --local|--remote      load seed/seed.sql
+ *   node cli/main.ts db corrections --local|--remote   list the corrections the form stored
  *   node cli/main.ts db reset --local              delete, migrate and seed the local database
  *   node cli/main.ts atlas export <file>           write the public atlas seed/seed.sql produces
  *   node cli/main.ts data export <data-checkout>   copy the public part of the private data repository into data/
@@ -21,7 +22,7 @@ import { runSeed } from "./seed-command.ts";
 
 const ROOT = path.join(import.meta.dirname, "..");
 const USAGE =
-  "Usage: node cli/main.ts seed build|check | db migrate|seed --local|--remote | db reset --local | atlas export <file> | data export <data-checkout>";
+  "Usage: node cli/main.ts seed build|check | db migrate|seed|corrections --local|--remote | db reset --local | atlas export <file> | data export <data-checkout>";
 
 /**
  * Runs an export command.
