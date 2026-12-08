@@ -26,7 +26,7 @@ interface HomeTablePaneProps {
 function HomeTablePane(props: HomeTablePaneProps): JSX.Element {
   // A fresh table starts at its top, so the title shows again on the way back to home.
   onSettled(() => {
-    props.settings.onTableScroll({ room: 0, title: 0, titleRow: 0, top: 0 });
+    props.settings.onTableScroll({ room: 0, title: 0, top: 0 });
   });
   return (
     <div
@@ -34,12 +34,10 @@ function HomeTablePane(props: HomeTablePaneProps): JSX.Element {
       id={props.id}
       onScroll={(event) => {
         const pane = event.currentTarget;
-        const header = pane.closest(".tool")?.querySelector(".site-header");
         props.settings.onTableScroll({
           room: pane.scrollHeight - pane.clientHeight,
           // The whole header, a little more than the fold gives back, which only errs safe.
-          title: header?.clientHeight ?? 0,
-          titleRow: header?.firstElementChild?.clientHeight ?? 0,
+          title: pane.closest(".tool")?.querySelector(".site-header")?.clientHeight ?? 0,
           top: pane.scrollTop,
         });
       }}

@@ -41,19 +41,22 @@ function useGlobeSwitch(route: () => Route, globe: () => boolean): () => void {
 }
 
 /**
- * The title's fold on phones: whether it is folded, and how tall the title block was when last
- * measured (a table reset to its top reports no height, so the last one holds).
- * @returns The fold, its height, and what the table calls as it scrolls.
+ * The title's fold on phones: whether it is folded, and the title block's height, which the
+ * header measures as it changes and the fold slides the page by.
+ * @returns The fold, what the table calls as it scrolls, the height and its setter.
  */
-function useTitleFold(): Pick<HomeSettings, "onTableScroll" | "titleFolded" | "titleRow"> {
+function useTitleFold(): Pick<
+  HomeSettings,
+  "onTableScroll" | "titleFolded" | "titleRow" | "setTitleRow"
+> {
   const [titleFolded, setTitleFolded] = createSignal(false);
   const [titleRow, setTitleRow] = createSignal(0);
   return {
     onTableScroll: (scroll): void => {
       setTitleFolded((folded) => titleFold(folded, scroll));
-      if (scroll.titleRow > 0) {
-        setTitleRow(scroll.titleRow);
-      }
+    },
+    setTitleRow: (height): void => {
+      setTitleRow(height);
     },
     titleFolded,
     titleRow,
@@ -81,7 +84,7 @@ function useHomeSettings(route: () => Route): HomeSettings {
   const [split, setSplit] = createSignal<number>(SPLIT_START);
   const [cityWidth, setCityWidth] = createSignal<number>(CITY_START);
   const [mapHeight, setMapHeight] = createSignal<number>(MAP_HEIGHT_START);
-  const { onTableScroll, titleFolded, titleRow } = useTitleFold();
+  const { onTableScroll, setTitleRow, titleFolded, titleRow } = useTitleFold();
   return {
     cityWidth,
     globe,
@@ -99,6 +102,7 @@ function useHomeSettings(route: () => Route): HomeSettings {
     setSplit: (share): void => {
       setSplit(share);
     },
+    setTitleRow,
     showNames,
     split,
     titleFolded,

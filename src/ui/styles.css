@@ -251,13 +251,22 @@ a:focus-visible {
 }
 
 /* Header */
+/* The header's spacing, named so the title's fold on phones can slide by exactly what it gives
+   back. Set on the frame, so the page under the header can read them too. */
+.frame {
+  --header-pad-top: 16px;
+  --header-pad-bottom: 14px;
+  --header-row-gap: 12px;
+  --header-pad-folded: 10px;
+}
+
 .site-header {
   display: flex;
   flex-wrap: wrap;
-  gap: 12px 20px;
+  gap: var(--header-row-gap) 20px;
   align-items: center;
   justify-content: space-between;
-  padding: 16px 20px 14px;
+  padding: var(--header-pad-top) 20px var(--header-pad-bottom);
   border-bottom: 1px solid var(--ink);
 }
 
@@ -1720,12 +1729,13 @@ h1 {
 
   /* The title folds away while the table is scrolled down and comes back at its top: it fades
      and slides up while the tools and the page under the header slide up after it, all on one
-     curve. Everything moves by transform and the layout never changes, so browsers do not count
-     the fold as content jumping (it scored as a poor layout shift when the header's rows
-     resized). The page under the header grows by the same amount as it slides, so its foot,
-     and the table's pinned totals, stay at the screen's foot; only the table grows, so the map
-     never resizes mid-fold. The header sits above the page so the search's suggestions open
-     over it, and the page draws the header's rule along its top so the rule travels with it. */
+     curve. Nothing moves in the layout: the header keeps its size and the page slides by
+     transform, so browsers do not count the fold as content jumping (it scored as a poor layout
+     shift when the header's rows resized). The page's foot margin grows with the slide, so the
+     page gets taller by the same amount and its foot, with the table's pinned totals, stays at
+     the screen's foot; only the table grows, so the map never resizes mid-fold. The header sits
+     above the page so the search's suggestions open over it, and the page draws the header's
+     rule along its top so the rule travels with it. */
   .tool {
     overflow: clip;
   }
@@ -1934,12 +1944,23 @@ h1 {
 /* The title folds away while the table is scrolled down, on phones tall enough for the page not
    to scroll (Xavier, 2026-12-06, layout E); focus inside it brings it back. */
 @media (max-width: 820px) and (min-height: 480px) {
-  /* --title-h is the title block's height, set as the table scrolls. Folded, the tools rise by
-     the title, the gap under it and 6px of the header's top padding (16px to 10px); the page
-     under the header rises 4px more, the header's bottom padding easing from 14px to 10px. */
+  /* --title-h is the title block's height, which the header measures. Folded, the tools rise by
+     the title, the gap under it and the top padding's shrink to the folded padding; the page
+     under the header rises further by the bottom padding's shrink. The header's empty box then
+     lies over the page, so it lets taps through to the map; only the tools take them. */
   .tool.title-folded:not(:has(.site-header > div:first-child:focus-within)) {
-    --tools-rise: calc(var(--title-h, 0px) + 18px);
-    --page-rise: calc(var(--title-h, 0px) + 22px);
+    --tools-rise: calc(
+      var(--title-h, 0px) + var(--header-row-gap) + var(--header-pad-top) - var(--header-pad-folded)
+    );
+    --page-rise: calc(var(--tools-rise) + var(--header-pad-bottom) - var(--header-pad-folded));
+  }
+
+  .tool.title-folded:not(:has(.site-header > div:first-child:focus-within)) > .site-header {
+    pointer-events: none;
+  }
+
+  .tool.title-folded:not(:has(.site-header > div:first-child:focus-within)) .site-header > .tools {
+    pointer-events: auto;
   }
 
   .tool.title-folded .site-header:not(:has(> div:first-child:focus-within)) > div:first-child {

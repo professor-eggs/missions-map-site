@@ -38,6 +38,7 @@ function SiteFrame(
         home={props.route.page === "home"}
         about={props.route.page === "about"}
         onPage={settings.toggleAbout}
+        onTitleHeight={settings.setTitleRow}
       />
       <SitePages
         atlas={props.atlas}

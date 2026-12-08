@@ -6,8 +6,6 @@ interface TableScroll {
   readonly room: number;
   /** The title's height while it shows, in pixels: what folding it gives back to the table. */
   readonly title: number;
-  /** The title block's own height, in pixels: how far the fold slides the page up. */
-  readonly titleRow: number;
 }
 
 /** How far the table scrolls, in pixels, before the title folds away. */

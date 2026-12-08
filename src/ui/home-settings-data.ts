@@ -31,8 +31,9 @@ interface HomeSettings {
    * back at the table's top (Xavier, 2026-12-06, layout E).
    */
   readonly titleFolded: () => boolean;
-  /** The title block's height in pixels, as last measured: how far the fold slides the page. */
+  /** The title block's height in pixels, as the header measures it: how far the fold slides. */
   readonly titleRow: () => number;
+  readonly setTitleRow: (height: number) => void;
   /** Tells the settings where the table is scrolled and how tall the title is. */
   readonly onTableScroll: (scroll: TableScroll) => void;
   /** The City column's width, in pixels. */
