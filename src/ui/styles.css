@@ -1718,17 +1718,25 @@ h1 {
     background: var(--mark);
   }
 
-  /* The title folds away while the table is scrolled down and comes back at its top: its grid
-     row closes (1fr to 0fr) as it fades and slides up, all on one curve. Only the table grows,
-     so the map never resizes mid-fold. */
+  /* The title folds away while the table is scrolled down and comes back at its top: it fades
+     and slides up while the tools and the page under the header slide up after it, all on one
+     curve. Everything moves by transform and the layout never changes, so browsers do not count
+     the fold as content jumping (it scored as a poor layout shift when the header's rows
+     resized). The page under the header grows by the same amount as it slides, so its foot,
+     and the table's pinned totals, stay at the screen's foot; only the table grows, so the map
+     never resizes mid-fold. The header sits above the page so the search's suggestions open
+     over it, and the page draws the header's rule along its top so the rule travels with it. */
+  .tool {
+    overflow: clip;
+  }
+
   .tool .site-header {
+    position: relative;
+    z-index: 10;
     display: grid;
     grid-template-rows: 1fr auto;
     min-width: 0;
-    transition:
-      grid-template-rows 0.32s cubic-bezier(0.23, 1, 0.32, 1),
-      row-gap 0.32s cubic-bezier(0.23, 1, 0.32, 1),
-      padding 0.32s cubic-bezier(0.23, 1, 0.32, 1);
+    border-bottom: 0;
   }
 
   .tool .site-header > div:first-child {
@@ -1738,6 +1746,17 @@ h1 {
     transition:
       opacity 0.2s linear,
       transform 0.32s cubic-bezier(0.23, 1, 0.32, 1);
+  }
+
+  .tool .site-header > .tools {
+    transition: transform 0.32s cubic-bezier(0.23, 1, 0.32, 1);
+  }
+
+  .tool > .home {
+    box-shadow: 0 -1px 0 var(--ink);
+    transition:
+      transform 0.32s cubic-bezier(0.23, 1, 0.32, 1),
+      margin-bottom 0.32s cubic-bezier(0.23, 1, 0.32, 1);
   }
 
   .card,
@@ -1915,22 +1934,34 @@ h1 {
 /* The title folds away while the table is scrolled down, on phones tall enough for the page not
    to scroll (Xavier, 2026-12-06, layout E); focus inside it brings it back. */
 @media (max-width: 820px) and (min-height: 480px) {
-  .tool.title-folded .site-header:not(:has(> div:first-child:focus-within)) {
-    grid-template-rows: 0fr auto;
-    row-gap: 0;
-    padding-top: 10px;
-    padding-bottom: 10px;
+  /* --title-h is the title block's height, set as the table scrolls. Folded, the tools rise by
+     the title, the gap under it and 6px of the header's top padding (16px to 10px); the page
+     under the header rises 4px more, the header's bottom padding easing from 14px to 10px. */
+  .tool.title-folded:not(:has(.site-header > div:first-child:focus-within)) {
+    --tools-rise: calc(var(--title-h, 0px) + 18px);
+    --page-rise: calc(var(--title-h, 0px) + 22px);
   }
 
   .tool.title-folded .site-header:not(:has(> div:first-child:focus-within)) > div:first-child {
+    pointer-events: none;
     opacity: 0;
     transform: translateY(-12px);
+  }
+
+  .tool.title-folded:not(:has(.site-header > div:first-child:focus-within)) .site-header > .tools {
+    transform: translateY(calc(-1 * var(--tools-rise)));
+  }
+
+  .tool.title-folded:not(:has(.site-header > div:first-child:focus-within)) > .home {
+    margin-bottom: calc(-1 * var(--page-rise));
+    transform: translateY(calc(-1 * var(--page-rise)));
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .tool .site-header,
   .tool .site-header > div:first-child,
+  .tool .site-header > .tools,
+  .tool > .home,
   .app-tools,
   .card,
   .map-pane .card.open.minimised,

@@ -41,6 +41,26 @@ function useGlobeSwitch(route: () => Route, globe: () => boolean): () => void {
 }
 
 /**
+ * The title's fold on phones: whether it is folded, and how tall the title block was when last
+ * measured (a table reset to its top reports no height, so the last one holds).
+ * @returns The fold, its height, and what the table calls as it scrolls.
+ */
+function useTitleFold(): Pick<HomeSettings, "onTableScroll" | "titleFolded" | "titleRow"> {
+  const [titleFolded, setTitleFolded] = createSignal(false);
+  const [titleRow, setTitleRow] = createSignal(0);
+  return {
+    onTableScroll: (scroll): void => {
+      setTitleFolded((folded) => titleFold(folded, scroll));
+      if (scroll.titleRow > 0) {
+        setTitleRow(scroll.titleRow);
+      }
+    },
+    titleFolded,
+    titleRow,
+  };
+}
+
+/**
  * The home page's settings. The view lives in the address (`view=globe`), so it can be shared
  * and the Back button undoes a switch; while the visitor reads About it is remembered, with
  * what was open, so the way back returns to the same view. The others last for the visit.
@@ -61,14 +81,12 @@ function useHomeSettings(route: () => Route): HomeSettings {
   const [split, setSplit] = createSignal<number>(SPLIT_START);
   const [cityWidth, setCityWidth] = createSignal<number>(CITY_START);
   const [mapHeight, setMapHeight] = createSignal<number>(MAP_HEIGHT_START);
-  const [titleFolded, setTitleFolded] = createSignal(false);
+  const { onTableScroll, titleFolded, titleRow } = useTitleFold();
   return {
     cityWidth,
     globe,
     mapHeight,
-    onTableScroll: (scroll): void => {
-      setTitleFolded((folded) => titleFold(folded, scroll));
-    },
+    onTableScroll,
     open: (selection): void => {
       navigation.go(homeRoute(selection, globe()));
     },
@@ -84,6 +102,7 @@ function useHomeSettings(route: () => Route): HomeSettings {
     showNames,
     split,
     titleFolded,
+    titleRow,
     toggleAbout: (): void => {
       navigation.go(route().page === "about" ? homeRoute(left(), globe()) : ABOUT_ROUTE);
     },
