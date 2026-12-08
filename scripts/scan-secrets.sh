@@ -22,7 +22,7 @@ else
 fi
 
 added=$(grep -E '^\+' <<<"$diff" | grep -vE '^\+\+\+ ' || true)
-# A Secrets Store binding names its secret ("secret_name": "MISSIONS_MAP_PROD_RESEND_API_KEY");
+# A Secrets Store binding names its secret ("secret_name": "MISSIONS_MAP_PROD_TURNSTILE_SECRET_KEY");
 # the name is not the secret, so that one pair is dropped before scanning and the rest of the
 # line is still checked. Only upper-case names with underscores are dropped (Xavier, 2026-12-04).
 added=$(sed -E 's/"secret_name"[[:space:]]*:[[:space:]]*"[A-Z][A-Z0-9]*(_[A-Z0-9]+)+"//g' <<<"$added")

@@ -137,11 +137,24 @@ To set up a fresh Cloudflare account or environment:
 3. Replace `database_id` in the existing `DB` entry of `wrangler.jsonc` with the printed id.
 4. Run the migrate and seed commands above.
 
+## Suggested corrections
+
+The corrections form stores each correction it accepts in the private `corrections` table of the
+production database (`migrations/0005_corrections.sql`); nothing is emailed. No public route,
+export or agent tool reads that table, and seeding never touches it. List them, newest first:
+
+```sh
+node cli/main.ts db corrections --remote
+```
+
+The table comes from a migration: run `npm run db:migrate:remote` before deploying a Worker that
+writes to it, or every correction is refused as "not sent" until you do.
+
 ## Preview site
 
 The preview (https://missions-map-preview.professor-eggs.workers.dev) is a separate Worker with
 static files only (`wrangler.preview.jsonc`): no Worker code, no database and no secrets, so the
-corrections form cannot send from it. Deploy it with `bash scripts/deploy-preview.sh` from a clean,
+corrections form cannot store anything from it. Deploy it with `bash scripts/deploy-preview.sh` from a clean,
 committed tree. It checks the seed, builds the site, writes `/api/atlas` with
 `node cli/main.ts atlas export` (the same data-layer function the Worker uses, run on
 `seed/seed.sql`), and uploads the result. `/version.txt` names the commit it was built from. New
@@ -157,7 +170,6 @@ No secret is kept in the repository. Each lives in one of three places:
 | ---------------------------------------- | --------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `CLOUDFLARE_API_TOKEN`                   | Environment variable (Claude Code environment)      | Remote D1, deploys. Account token with D1, Workers Scripts, Secrets Store (read) and Turnstile edit, and Workers Routes and DNS on the site's zone. |
 | `CLOUDFLARE_ACCOUNT_ID`                  | Environment variable                                | Not secret, but keeps wrangler from prompting.                                                                                                      |
-| `MISSIONS_MAP_PROD_RESEND_API_KEY`       | Cloudflare Secrets Store, bound in `wrangler.jsonc` | The corrections form sending email through Resend.                                                                                                  |
 | `MISSIONS_MAP_PROD_TURNSTILE_SECRET_KEY` | Cloudflare Secrets Store, bound in `wrangler.jsonc` | The corrections form's spam check.                                                                                                                  |
 | Google Maps key                          | Network secret of the Claude Code environment       | Agents confirming mission addresses. Restricted to Places API (New) and Geocoding API. Added to requests by the proxy; never shipped to the site.   |
 

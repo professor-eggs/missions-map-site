@@ -11,9 +11,9 @@ const BAD_GATEWAY = 502;
 describe("answerCorrection and the public data", () => {
   it("sends a map location the site shows, having looked it up", async () => {
     expect.hasAssertions();
-    const { calls, setup } = setupWith({ resend: OK, turnstile: HUMAN });
+    const { calls, setup } = setupWith({ turnstile: HUMAN });
     const response = await answerCorrection(MAP_POST, setup);
-    expect([response.status, calls.emails.length, calls.looked]).toStrictEqual([
+    expect([response.status, calls.saved.length, calls.looked]).toStrictEqual([
       OK,
       1,
       [expect.objectContaining({ cityId: "us-new-york", sourceId: "BLZ" })],
@@ -22,16 +22,16 @@ describe("answerCorrection and the public data", () => {
 
   it("refuses a map location the site does not show, and sends nothing", async () => {
     expect.hasAssertions();
-    const { calls, setup } = setupWith({ resend: OK, shown: false, turnstile: HUMAN });
+    const { calls, setup } = setupWith({ shown: false, turnstile: HUMAN });
     const response = await answerCorrection(MAP_POST, setup);
-    expect([response.status, calls.emails.length]).toStrictEqual([CONFLICT, 0]);
+    expect([response.status, calls.saved.length]).toStrictEqual([CONFLICT, 0]);
     await expect(response.json()).resolves.toStrictEqual({ error: "Unknown mission" });
   });
 
   it("looks nothing up for a general correction or before the spam check passes", async () => {
     expect.hasAssertions();
-    const general = setupWith({ resend: OK, turnstile: HUMAN });
-    const bot = setupWith({ resend: OK, turnstile: { ...HUMAN, success: false } });
+    const general = setupWith({ turnstile: HUMAN });
+    const bot = setupWith({ turnstile: { ...HUMAN, success: false } });
     await answerCorrection(POST, general.setup);
     await answerCorrection(MAP_POST, bot.setup);
     expect([general.calls.looked, bot.calls.looked]).toStrictEqual([[], []]);
@@ -39,17 +39,17 @@ describe("answerCorrection and the public data", () => {
 
   it("says only that it was not sent when the data cannot be read", async () => {
     expect.hasAssertions();
-    const { calls, setup } = setupWith({ resend: OK, shown: OUTAGE, turnstile: HUMAN });
+    const { calls, setup } = setupWith({ shown: OUTAGE, turnstile: HUMAN });
     const response = await answerCorrection(MAP_POST, setup);
-    expect([response.status, calls.emails.length]).toStrictEqual([BAD_GATEWAY, 0]);
+    expect([response.status, calls.saved.length]).toStrictEqual([BAD_GATEWAY, 0]);
   });
 });
 
 describe("answerCorrection refusal reasons", () => {
   it("tells a failed spam check apart from a post from another site", async () => {
     expect.hasAssertions();
-    const refused = setupWith({ resend: OK, turnstile: { ...HUMAN, success: false } });
-    const elsewhere = setupWith({ resend: OK, turnstile: HUMAN });
+    const refused = setupWith({ turnstile: { ...HUMAN, success: false } });
+    const elsewhere = setupWith({ turnstile: HUMAN });
     const answers = await Promise.all([
       answerCorrection(POST, refused.setup),
       answerCorrection({ ...POST, origin: "https://elsewhere.example" }, elsewhere.setup),
@@ -67,7 +67,7 @@ describe("answerCorrection refusal reasons", () => {
 describe("answerCorrection and the rate limit", () => {
   it("refuses a visitor over the limit before Turnstile, and says when to retry", async () => {
     expect.hasAssertions();
-    const { calls, setup } = setupWith({ resend: OK, turnstile: HUMAN, within: false });
+    const { calls, setup } = setupWith({ turnstile: HUMAN, within: false });
     const response = await answerCorrection(POST, setup);
     expect([
       response.status,
@@ -80,7 +80,7 @@ describe("answerCorrection and the rate limit", () => {
 
   it("counts only posts that would spend a check: never other methods, sites or bad fields", async () => {
     expect.hasAssertions();
-    const { calls, setup } = setupWith({ resend: OK, turnstile: HUMAN });
+    const { calls, setup } = setupWith({ turnstile: HUMAN });
     await answerCorrection({ ...POST, method: "GET" }, setup);
     await answerCorrection({ ...POST, origin: "https://elsewhere.example" }, setup);
     await answerCorrection({ ...POST, contentType: "text/plain" }, setup);
@@ -91,8 +91,8 @@ describe("answerCorrection and the rate limit", () => {
 
   it("lets a post through when the limit cannot be read", async () => {
     expect.hasAssertions();
-    const { calls, setup } = setupWith({ resend: OK, turnstile: HUMAN, within: OUTAGE });
+    const { calls, setup } = setupWith({ turnstile: HUMAN, within: OUTAGE });
     const response = await answerCorrection(POST, setup);
-    expect([response.status, calls.emails.length]).toStrictEqual([OK, 1]);
+    expect([response.status, calls.saved.length]).toStrictEqual([OK, 1]);
   });
 });

@@ -20,14 +20,14 @@ const CONTROL_IN_MESSAGE = /(?![\t\n])\p{Cc}/gu;
 const LINE_BREAKS = /\r\n?|[\u0085\u2028\u2029]/gu;
 /**
  * What a name may not hold once invisible characters are dropped: control characters and line
- * or paragraph separators, which could break the email's lines, and angle brackets, so a name
- * cannot pass itself off as an email address ("Ministry <someone@else.example>") on the Name line.
+ * or paragraph separators, which could break a stored correction's lines when it is listed, and
+ * angle brackets, so a name cannot pass itself off as an address ("Ministry <x@else.example>").
  */
 const NOT_IN_NAME = /[\p{Cc}\u2028\u2029<>]/u;
 /**
- * Anything that could break, hide or reorder a line of the email: control characters (the URL
- * parser strips tabs and newlines, so a link could otherwise carry them), whitespace, line and
- * paragraph separators, and every format character.
+ * Anything that could break, hide or reorder a line of a listed correction: control characters
+ * (the URL parser strips tabs and newlines, so a link could otherwise carry them), whitespace,
+ * line and paragraph separators, and every format character.
  */
 const NOT_IN_LINK = /[\p{Cc}\s\p{Cf}\u2028\u2029]/u;
 
@@ -54,7 +54,7 @@ function textField(body: ReadonlyMap<string, unknown>, key: string): string {
 }
 
 /**
- * The name as the email carries it: invisible characters dropped, then trimmed.
+ * The name as it is stored: invisible characters dropped, then trimmed.
  * @param body The posted object.
  * @returns The name.
  */
@@ -63,7 +63,7 @@ function nameField(body: ReadonlyMap<string, unknown>): string {
 }
 
 /**
- * The message as the email carries it: line breaks made plain, invisible and control
+ * The message as it is stored: line breaks made plain, invisible and control
  * characters dropped, then trimmed.
  * @param body The posted object.
  * @returns The message.
@@ -86,7 +86,7 @@ function isWebAddress(text: string): boolean {
 }
 
 /**
- * Whether text is a link the email can carry on one line: a web address within the limit,
+ * Whether text is a link a listed correction can show on one line: a web address within the limit,
  * with nothing that could break or reorder the line.
  * @param text The text.
  * @returns True for a good link.

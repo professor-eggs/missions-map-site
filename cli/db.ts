@@ -54,6 +54,29 @@ async function seed(target: Target, root: string): Promise<number> {
 }
 
 /**
+ * The stored corrections, newest first (migrations/0005_corrections.sql). It lives here, not in
+ * src/data, because the CLI runs on plain Node, which cannot load `@/` imports; the seed test runs
+ * it against the real migrations, so a renamed column fails there.
+ */
+const LIST_CORRECTIONS = `SELECT id, received_at, status, topic, source_id, city_id, mission_type,
+  name, evidence, message FROM corrections ORDER BY received_at DESC, id DESC`;
+
+/**
+ * Prints the corrections the site's form has stored, as JSON so a message's line breaks stay
+ * inside its own string. They are private: this reads them for the maintainers only.
+ * @param target Local or remote.
+ * @param root The repository root.
+ * @returns The exit code.
+ */
+async function listCorrections(target: Target, root: string): Promise<number> {
+  const code = await wrangler(
+    ["d1", "execute", DATABASE, target, "--json", "--command", LIST_CORRECTIONS],
+    root,
+  );
+  return code;
+}
+
+/**
  * Deletes the local database, then migrates and seeds it again. Local only, by design.
  * @param root The repository root.
  * @returns The exit code.
@@ -69,7 +92,7 @@ async function resetLocal(root: string): Promise<number> {
 }
 
 /**
- * `db migrate|seed --local|--remote`, or `db reset --local`.
+ * `db migrate|seed|corrections --local|--remote`, or `db reset --local`.
  * @param action What to do.
  * @param target Local or remote.
  * @param root The repository root.
@@ -84,10 +107,12 @@ async function runDb(action: string, target: string, root: string): Promise<numb
     code = await migrate(target, root);
   } else if (action === "seed") {
     code = await seed(target, root);
+  } else if (action === "corrections") {
+    code = await listCorrections(target, root);
   } else if (action === "reset" && target === "--local") {
     code = await resetLocal(root);
   }
   return code;
 }
 
-export { runDb };
+export { LIST_CORRECTIONS, runDb };
