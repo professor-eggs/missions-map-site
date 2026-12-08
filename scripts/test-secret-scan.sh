@@ -25,14 +25,14 @@ must_block=(
   "\"secret""_name\": \"${filler}\""
   "\"secret""_name\": \"A${filler}_${filler}\""
   "\"secret""_name\": \"AK""IAABCDEFGHIJKLMNOP\""
-  "\"secret""_name\": \"MISSIONS_MAP_PROD_RESEND_API_KEY\", \"api""_key\": \"${filler}\""
+  "\"secret""_name\": \"MISSIONS_MAP_PROD_TURNSTILE_SECRET_KEY\", \"api""_key\": \"${filler}\""
 )
 must_pass=(
   'const token: string = readToken();'
   '"password": "short"'
   '"url": "https://mfa.gov.jm/missions?page=2"'
   # A Secrets Store binding names its secret; the name is not the secret.
-  '"secret_name": "MISSIONS_MAP_PROD_RESEND_API_KEY",'
+  '"secret_name": "MISSIONS_MAP_PROD_TURNSTILE_SECRET_KEY",'
   '{ "binding": "TURNSTILE_SECRET_KEY", "secret_name": "MISSIONS_MAP_PROD_TURNSTILE_SECRET_KEY" }'
 )
 
