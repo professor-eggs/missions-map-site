@@ -147,6 +147,9 @@ export or agent tool reads that table, and seeding never touches it. List them, 
 node cli/main.ts db corrections --remote
 ```
 
+The table comes from a migration: run `npm run db:migrate:remote` before deploying a Worker that
+writes to it, or every correction is refused as "not sent" until you do.
+
 ## Preview site
 
 The preview (https://missions-map-preview.professor-eggs.workers.dev) is a separate Worker with

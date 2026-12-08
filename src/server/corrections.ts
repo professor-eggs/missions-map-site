@@ -204,9 +204,8 @@ async function verifyAndStore(
 /**
  * Whether the visitor is within the rate limit, counted per visitor network (visitorKey). Only
  * posts that would go on to spend a Turnstile check, a database read and a database write are
- * counted,
- * so posts refused for free (from another site, unreadable, a field to fix) never use up a
- * shared office address's allowance. If the limit cannot be read, the post goes through and the
+ * counted, so posts refused for free (from another site, unreadable, a field to fix) never use up
+ * a shared office address's allowance. If the limit cannot be read, the post goes through and the
  * failure is logged: Turnstile still guards the form, and a broken limiter must not close it.
  * @param request The request, for the visitor's address.
  * @param setup The rate limit.

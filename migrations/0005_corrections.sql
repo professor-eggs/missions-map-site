@@ -8,7 +8,9 @@
 -- for the same reason: seeding deletes and re-inserts those, and a correction may name a mission
 -- that later changes. No visitor address is stored.
 -- topic is 'general' or 'map-location'; source_id, city_id and mission_type are '' for a general
--- correction. status is 'new' until the correction is dealt with, then 'done'.
+-- correction. A map-location row is stored only after its source, city and type were matched to a
+-- diplomatic mission the site showed at that moment. status is 'new' until the correction is
+-- dealt with, then 'done'.
 
 CREATE TABLE corrections (
   id INTEGER PRIMARY KEY,

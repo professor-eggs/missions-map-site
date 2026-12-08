@@ -6,6 +6,8 @@ import { describe, expect, it } from "vitest";
 
 import { saveCorrection } from "@/data/correction-store.ts";
 
+import { LIST_CORRECTIONS } from "./db.ts";
+
 const ROOT = path.join(import.meta.dirname, "..");
 
 /**
@@ -63,7 +65,7 @@ describe("the corrections table", () => {
     }
     await saveCorrection(writerOf(db), CORRECTION, "2026-12-08T10:00:00.000Z");
     db.exec(seed);
-    const rows = db.prepare("SELECT * FROM corrections").all();
+    const rows = db.prepare(LIST_CORRECTIONS).all();
     /* Node's SQLite returns null-prototype rows; a clone is plain objects to compare. */
     expect(structuredClone(rows)).toStrictEqual([
       {

@@ -53,20 +53,24 @@ async function seed(target: Target, root: string): Promise<number> {
   return code;
 }
 
-/** The stored corrections, newest first (migrations/0005_corrections.sql). */
+/**
+ * The stored corrections, newest first (migrations/0005_corrections.sql). It lives here, not in
+ * src/data, because the CLI runs on plain Node, which cannot load `@/` imports; the seed test runs
+ * it against the real migrations, so a renamed column fails there.
+ */
 const LIST_CORRECTIONS = `SELECT id, received_at, status, topic, source_id, city_id, mission_type,
   name, evidence, message FROM corrections ORDER BY received_at DESC, id DESC`;
 
 /**
- * Prints the corrections the site's form has stored. They are private: this reads them for the
- * maintainers and nothing publishes them.
+ * Prints the corrections the site's form has stored, as JSON so a message's line breaks stay
+ * inside its own string. They are private: this reads them for the maintainers only.
  * @param target Local or remote.
  * @param root The repository root.
  * @returns The exit code.
  */
 async function listCorrections(target: Target, root: string): Promise<number> {
   const code = await wrangler(
-    ["d1", "execute", DATABASE, target, "--command", LIST_CORRECTIONS],
+    ["d1", "execute", DATABASE, target, "--json", "--command", LIST_CORRECTIONS],
     root,
   );
   return code;
@@ -111,4 +115,4 @@ async function runDb(action: string, target: string, root: string): Promise<numb
   return code;
 }
 
-export { runDb };
+export { LIST_CORRECTIONS, runDb };
