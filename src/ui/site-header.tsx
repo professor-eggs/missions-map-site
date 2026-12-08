@@ -1,5 +1,6 @@
 import type { JSX } from "@solidjs/web";
 import { CircleQuestionMark, Undo2 } from "lucide";
+import { onSettled } from "solid-js";
 
 import { AppTools } from "@/ui/app-tools.tsx";
 import { useMessages } from "@/ui/i18n/messages-context.ts";
@@ -24,6 +25,39 @@ interface SiteHeaderProps {
   readonly about: boolean;
   /** Goes to About, or from About back to home as it was left. */
   readonly onPage: () => void;
+  /** Reports the title block's height whenever it changes, for the title's fold on phones. */
+  readonly onTitleHeight: (height: number) => void;
+}
+
+/**
+ * Watches the title block's height (it changes as the title and summary rewrap) and reports it.
+ * Test DOMs may lack ResizeObserver; there nothing is reported.
+ * @param title The title block, once drawn.
+ * @param report Where the height goes.
+ */
+function useTitleHeight(
+  title: () => HTMLElement | undefined,
+  report: (height: number) => void,
+): void {
+  onSettled((): (() => void) => {
+    const block = title();
+    const watches =
+      block && "ResizeObserver" in globalThis
+        ? [
+            new ResizeObserver(() => {
+              report(block.offsetHeight);
+            }),
+          ]
+        : [];
+    for (const watch of watches) {
+      watch.observe(block ?? document.body);
+    }
+    return () => {
+      for (const watch of watches) {
+        watch.disconnect();
+      }
+    };
+  });
 }
 
 /**
@@ -58,9 +92,20 @@ function PageToggle(props: Pick<SiteHeaderProps, "about" | "globe" | "onPage">):
  */
 function SiteHeader(props: SiteHeaderProps): JSX.Element {
   const messages = useMessages();
+  const found: { title?: HTMLElement } = {};
+  useTitleHeight(
+    () => found.title,
+    (height) => {
+      props.onTitleHeight(height);
+    },
+  );
   return (
     <header class="site-header">
-      <div>
+      <div
+        ref={(title) => {
+          found.title = title;
+        }}
+      >
         <h1>
           <SiteLink to={homeRoute({}, props.globe)} class="home-link" text={messages.siteTitle} />
         </h1>

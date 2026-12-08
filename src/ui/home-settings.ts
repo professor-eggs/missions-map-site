@@ -41,6 +41,29 @@ function useGlobeSwitch(route: () => Route, globe: () => boolean): () => void {
 }
 
 /**
+ * The title's fold on phones: whether it is folded, and the title block's height, which the
+ * header measures as it changes and the fold slides the page by.
+ * @returns The fold, what the table calls as it scrolls, the height and its setter.
+ */
+function useTitleFold(): Pick<
+  HomeSettings,
+  "onTableScroll" | "titleFolded" | "titleRow" | "setTitleRow"
+> {
+  const [titleFolded, setTitleFolded] = createSignal(false);
+  const [titleRow, setTitleRow] = createSignal(0);
+  return {
+    onTableScroll: (scroll): void => {
+      setTitleFolded((folded) => titleFold(folded, scroll));
+    },
+    setTitleRow: (height): void => {
+      setTitleRow(height);
+    },
+    titleFolded,
+    titleRow,
+  };
+}
+
+/**
  * The home page's settings. The view lives in the address (`view=globe`), so it can be shared
  * and the Back button undoes a switch; while the visitor reads About it is remembered, with
  * what was open, so the way back returns to the same view. The others last for the visit.
@@ -61,14 +84,12 @@ function useHomeSettings(route: () => Route): HomeSettings {
   const [split, setSplit] = createSignal<number>(SPLIT_START);
   const [cityWidth, setCityWidth] = createSignal<number>(CITY_START);
   const [mapHeight, setMapHeight] = createSignal<number>(MAP_HEIGHT_START);
-  const [titleFolded, setTitleFolded] = createSignal(false);
+  const { onTableScroll, setTitleRow, titleFolded, titleRow } = useTitleFold();
   return {
     cityWidth,
     globe,
     mapHeight,
-    onTableScroll: (scroll): void => {
-      setTitleFolded((folded) => titleFold(folded, scroll));
-    },
+    onTableScroll,
     open: (selection): void => {
       navigation.go(homeRoute(selection, globe()));
     },
@@ -81,9 +102,11 @@ function useHomeSettings(route: () => Route): HomeSettings {
     setSplit: (share): void => {
       setSplit(share);
     },
+    setTitleRow,
     showNames,
     split,
     titleFolded,
+    titleRow,
     toggleAbout: (): void => {
       navigation.go(route().page === "about" ? homeRoute(left(), globe()) : ABOUT_ROUTE);
     },

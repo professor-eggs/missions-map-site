@@ -27,6 +27,7 @@ function SiteFrame(
         "title-folded": settings.titleFolded(),
         tool: props.route.page === "home",
       }}
+      style={{ "--title-h": `${String(settings.titleRow())}px` }}
     >
       <SiteHeader
         summary={summary()}
@@ -37,6 +38,7 @@ function SiteFrame(
         home={props.route.page === "home"}
         about={props.route.page === "about"}
         onPage={settings.toggleAbout}
+        onTitleHeight={settings.setTitleRow}
       />
       <SitePages
         atlas={props.atlas}
