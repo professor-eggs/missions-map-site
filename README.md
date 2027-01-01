@@ -188,8 +188,9 @@ Agents can read the Secrets Store but not write to it; a person adds and rotates
 From the approved site spec (Xavier, 2026-12-01), recorded here so the site's wording can be
 checked against it:
 
-- Credit: "A MangoByte project", linking to mangobyte.dev. No one else is named
-  or credited on the site.
+- Credit: "A MangoByte project", linking to mangobyte.dev, and beside it "Renee L.", linking to
+  the project sponsor's LinkedIn profile (Xavier, 2027-01-01). No one else is named or credited on
+  the site.
 - Licences: as in "Licences" above (code MIT, list of diplomatic missions CC BY 4.0, other
   data under its own licence).
 - About page (light rewrite 2026-12-03): AI tools were used for the research, and the data was then checked by someone in
