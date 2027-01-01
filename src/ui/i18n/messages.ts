@@ -168,6 +168,9 @@ interface Messages {
   /** "Last updated: 1 December 2026", from the data's ISO date. */
   readonly lastUpdated: (isoDate: string) => string;
   readonly credit: string;
+  /** The footer's link to the project sponsor's LinkedIn profile, as the sponsor is to be shown
+      (Xavier, 2027-01-01). */
+  readonly sponsor: string;
   /** The name of the footer's links, so they can be reached as a landmark on phones, where the
       footer sits inside the main content at the end of the table. */
   readonly footerLinks: string;

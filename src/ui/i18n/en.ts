@@ -183,6 +183,7 @@ const EN: Messages = {
   siteTitle: "CARICOM diplomatic missions",
   sourceCode: "Source code on GitHub",
   splitLabel: (globe) => `Width of the table beside the ${globe ? "globe" : "map"}`,
+  sponsor: "Renee L.",
   stampDate: (isoDate) => DATE.format(new Date(`${isoDate}T00:00:00Z`)),
   stampLabel: "Last updated",
   suggestCorrection: "Suggest a correction",

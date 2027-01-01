@@ -42,6 +42,16 @@ describe("site footer", () => {
     dispose();
   });
 
+  it("links to the project sponsor's LinkedIn profile right after the credit", () => {
+    expect.hasAssertions();
+    const { dispose, host } = showFooter();
+    const [credit, sponsor] = host.querySelectorAll(".footer-links a");
+    expect(credit?.textContent).toBe(EN.credit);
+    expect(sponsor?.textContent).toBe(EN.sponsor);
+    expect(sponsor?.getAttribute("href")).toMatch(/^https:\/\/www\.linkedin\.com\/in\/[\w%-]+$/u);
+    dispose();
+  });
+
   it("links to the source code on GitHub", () => {
     expect.hasAssertions();
     const { dispose, host } = showFooter();
