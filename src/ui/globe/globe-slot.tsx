@@ -28,7 +28,7 @@ interface GlobeSlotProps {
 }
 
 /**
- * The globe in the map's place: the table's selection as lines (an open country's leaving its
+ * The globe: the table's selection as lines (an open country's leaving its
  * capital, an open city's arriving), every city as a dot with nothing open, and the open card
  * docked in the pane. The globe sits behind its own loading and error boundary, so the table
  * and the card never wait for the outlines and stay if they fail.
@@ -62,7 +62,13 @@ function GlobeSlot(props: GlobeSlotProps): JSX.Element {
             </p>
           }
         >
-          <GlobeCanvas layers={layers} marks={landing.marks()} onLanded={landing.onLanded} />
+          {/* Read here, not only in the canvas's effects: a failure reaches the boundary above
+              only from what it renders. */}
+          <Show when={layers()}>
+            {(loaded) => (
+              <GlobeCanvas layers={loaded} marks={landing.marks()} onLanded={landing.onLanded} />
+            )}
+          </Show>
         </Loading>
       </Errored>
       <Show when={note()}>{(text) => <p class="globe-note">{text()}</p>}</Show>
