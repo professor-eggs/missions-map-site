@@ -1,6 +1,6 @@
-import { describe, expect, it, vi } from "vitest";
+import { describe, expect, it } from "vitest";
 
-import { nextTheme, savedTheme, saveTheme, shownTheme, watchSystemTheme } from "./theme-choice.ts";
+import { nextTheme, savedTheme, saveTheme } from "./theme-choice.ts";
 
 /**
  * Storage the browser has blocked: even reading `localStorage` throws.
@@ -11,11 +11,26 @@ function blocked(): Storage {
   throw new Error("SecurityError: storage is blocked");
 }
 
+/**
+ * Storage that holds one saved theme, or an empty one.
+ * @param value What is saved.
+ * @returns The storage.
+ */
+function holding(value: string): Pick<Storage, "getItem"> {
+  return { getItem: (): string => value };
+}
+
 describe("theme choice", () => {
-  it("falls back to the system theme when reading storage throws", () => {
+  it("is dark until the visitor picks, and when reading storage throws", () => {
     expect.hasAssertions();
-    expect(savedTheme(blocked)).toBe("system");
-    expect(shownTheme(blocked, () => true)).toBe("dark");
+    expect(savedTheme(() => holding(""))).toBe("dark");
+    expect(savedTheme(blocked)).toBe("dark");
+  });
+
+  it("keeps the visitor's pick", () => {
+    expect.hasAssertions();
+    expect(savedTheme(() => holding("light"))).toBe("light");
+    expect(savedTheme(() => holding("dark"))).toBe("dark");
   });
 
   it("switches between light and dark only", () => {
@@ -29,30 +44,5 @@ describe("theme choice", () => {
     expect(() => {
       saveTheme(blocked, "dark");
     }).not.toThrow();
-  });
-});
-
-describe("following the system theme", () => {
-  it("tells the button when the system turns dark, until the visitor picks", () => {
-    expect.hasAssertions();
-    const scheme = new EventTarget();
-    vi.stubGlobal("matchMedia", () => Object.assign(scheme, { matches: true }));
-    const seen = vi.fn<(choice: "light" | "dark") => void>();
-    // One slot is enough: the theme is the only thing kept.
-    const stored = { value: "" };
-    const storage = {
-      getItem: (): string => stored.value,
-      setItem: (_key: string, value: string): void => {
-        stored.value = value;
-      },
-    };
-    const stop = watchSystemTheme(() => storage, seen);
-    scheme.dispatchEvent(new Event("change"));
-    saveTheme(() => storage, "light");
-    scheme.dispatchEvent(new Event("change"));
-    stop();
-    vi.unstubAllGlobals();
-    expect(seen).toHaveBeenCalledTimes(1);
-    expect(seen).toHaveBeenCalledWith("dark");
   });
 });

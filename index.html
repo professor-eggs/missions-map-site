@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -9,8 +9,17 @@
     <link rel="icon" href="/favicon.ico" sizes="48x48" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    <meta name="theme-color" content="#f7f4ec" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#0d1f2a" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#0d1f2a" />
+    <!-- A saved light theme applies before the first paint; src/ui/theme-choice.ts does the rest. -->
+    <script>
+      try {
+        if (localStorage.getItem("theme") === "light") {
+          document.documentElement.dataset.theme = "light";
+        }
+      } catch {
+        // Blocked storage: the page stays dark.
+      }
+    </script>
     <link rel="stylesheet" href="/src/ui/styles.css" />
   </head>
   <body>

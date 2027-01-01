@@ -37,11 +37,11 @@ describe("about switch", () => {
     await vi.waitFor(() => {
       expect(address()).toBe("/");
     });
-    await clickSwitch(() => host, EN.pageLabel(false, false));
+    await clickSwitch(() => host, EN.pageLabel(false, true));
     await vi.waitFor(() => {
       expect(address()).toBe("/about");
     });
-    await clickSwitch(() => host, EN.pageLabel(true, false));
+    await clickSwitch(() => host, EN.pageLabel(true, true));
     await vi.waitFor(() => {
       expect(address()).toBe("/");
     });
@@ -53,7 +53,7 @@ describe("about switch", () => {
     expect.hasAssertions();
     const restore = stubAnimations();
     const { cleanup, host } = showAt("/credits");
-    await clickSwitch(() => host, EN.pageLabel(false, false));
+    await clickSwitch(() => host, EN.pageLabel(false, true));
     await vi.waitFor(() => {
       expect(address()).toBe("/about");
     });

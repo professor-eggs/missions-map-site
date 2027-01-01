@@ -64,8 +64,8 @@ function useTitleFold(): Pick<
 }
 
 /**
- * The home page's settings. The view lives in the address (`view=globe`), so it can be shared
- * and the Back button undoes a switch; while the visitor reads About it is remembered, with
+ * The home page's settings. The view lives in the address (`view=map` for the flat map, the
+ * globe otherwise), so it can be shared and the Back button undoes a switch; while the visitor reads About it is remembered, with
  * what was open, so the way back returns to the same view. The others last for the visit.
  * @param route The route showing.
  * @returns The settings.
@@ -74,7 +74,7 @@ function useHomeSettings(route: () => Route): HomeSettings {
   const navigation = useNavigation();
   const globe = createMemo<boolean>((shown) => {
     const now = route();
-    return now.page === "home" ? now.globe === true : shown === true;
+    return now.page === "home" ? now.map !== true : shown !== false;
   });
   const left = createMemo<Selection>((open) => {
     const now = route();

@@ -31,8 +31,6 @@ function watchGlobe(view: () => GlobeView): () => void {
   if (canvas) {
     resized.observe(canvas);
   }
-  const scheme = globalThis.matchMedia("(prefers-color-scheme: dark)");
-  scheme.addEventListener("change", redraw);
   // The theme button sets data-theme on the root; the canvas reads its colours from there.
   const themed = new MutationObserver(redraw);
   themed.observe(document.documentElement, { attributeFilter: ["data-theme"] });
@@ -42,7 +40,6 @@ function watchGlobe(view: () => GlobeView): () => void {
     cancelAnimationFrame(view().turning);
     resized.disconnect();
     themed.disconnect();
-    scheme.removeEventListener("change", redraw);
   };
 }
 

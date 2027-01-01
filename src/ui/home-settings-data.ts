@@ -7,7 +7,7 @@ import type { TableScroll } from "@/ui/title-fold.ts";
  * the table and its City column.
  */
 interface HomeSettings {
-  /** Whether the globe is in the map's place: on home from the address, elsewhere as it was left. */
+  /** Whether the globe shows, rather than the flat map: on home from the address, elsewhere as it was left. */
   readonly globe: () => boolean;
   /** Opens a selection on home, in the view showing now. */
   readonly open: (selection: Selection) => void;

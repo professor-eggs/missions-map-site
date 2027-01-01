@@ -97,8 +97,6 @@ function attachMap(view: () => MapView, pane: () => HTMLElement): () => void {
     reaim(view);
   });
   resized.observe(pane());
-  const scheme = globalThis.matchMedia("(prefers-color-scheme: dark)");
-  scheme.addEventListener("change", recolour);
   // The theme button sets data-theme on the root; the canvas reads its colours from there.
   const themed = new MutationObserver(recolour);
   themed.observe(document.documentElement, { attributeFilter: ["data-theme"] });
@@ -107,7 +105,6 @@ function attachMap(view: () => MapView, pane: () => HTMLElement): () => void {
     stopMoving(view);
     themed.disconnect();
     resized.disconnect();
-    scheme.removeEventListener("change", recolour);
   };
 }
 

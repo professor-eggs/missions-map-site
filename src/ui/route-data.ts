@@ -16,8 +16,8 @@ interface MapLocationSuggestion {
  * views can be shared and the Back button works (site spec, section 3).
  */
 type Route =
-  /** Home with its selection, and the globe in the map's place when `globe` is set. */
-  | { readonly page: "home"; readonly selection: Selection; readonly globe?: true }
+  /** Home with its selection, showing the globe, or the flat map when `map` is set. */
+  | { readonly page: "home"; readonly selection: Selection; readonly map?: true }
   /** About the site and the data. */
   | { readonly page: "about" }
   /** The corrections form, filled in for a map location when `suggest` is set. */

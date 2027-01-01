@@ -2,7 +2,7 @@ import { displayedMissionType } from "@/domain/displayed-mission-types.ts";
 import type { Route } from "@/ui/route-data.ts";
 import type { Selection } from "@/ui/selection-data.ts";
 
-/** The home page with nothing open. */
+/** The home page with nothing open, on the globe: the view it starts in (Xavier, 2027-01-01). */
 const HOME_ROUTE: Route = { page: "home", selection: {} };
 /** The About page. */
 const ABOUT_ROUTE: Route = { page: "about" };
@@ -40,13 +40,13 @@ function withMovedSection(route: Route, hash: string): Route {
 }
 
 /**
- * A home route, with the globe in the map's place when asked.
+ * A home route, on the globe or the flat map.
  * @param selection What is open.
  * @param globe Whether the globe shows.
  * @returns The route.
  */
 function homeRoute(selection: Selection, globe: boolean): Route {
-  return globe ? { globe: true, page: "home", selection } : { page: "home", selection };
+  return globe ? { page: "home", selection } : { map: true, page: "home", selection };
 }
 
 /**
@@ -81,7 +81,7 @@ function cityRoute(cityId: string, from: string | null): Route {
 /**
  * The address the globe page had before the globe moved into the map's place (#19):
  * `/globe?from=<source>` or `/globe?city=<city id>`. Links shared since then still open the
- * same view, now on the home page with the globe showing.
+ * same view, now on the home page, where the globe is the view unless the address says otherwise.
  * @param search The URL query.
  * @returns The route.
  */
@@ -127,26 +127,26 @@ const PAGES: Readonly<Record<string, (second: string | undefined, search: string
     typeof second === "string"
       ? { page: "home", selection: { sourceId: second.toUpperCase() } }
       : NOT_FOUND,
-  globe: (second, search) =>
-    typeof second === "string" ? NOT_FOUND : { ...oldGlobeRoute(search), globe: true },
+  globe: (second, search) => (typeof second === "string" ? NOT_FOUND : oldGlobeRoute(search)),
 };
 
 /**
- * A home route with the globe in the map's place when the query asks for it (`view=globe`).
+ * A home route on the flat map when the query asks for it (`view=map`). Any other address shows
+ * the globe, so links from when the globe was the one to ask for (`view=globe`) still open it.
  * @param route The route read from the path.
  * @param search The URL query.
  * @returns The route, with the view.
  */
 function withView(route: Route, search: string): Route {
-  return route.page === "home" && new URLSearchParams(search).get("view") === "globe"
-    ? { ...route, globe: true }
+  return route.page === "home" && new URLSearchParams(search).get("view") === "map"
+    ? { ...route, map: true }
     : route;
 }
 
 /**
  * Reads a URL: `/`, `/city/<city id>` (with `?from=<source>` when opened from a country view),
- * `/from/<source>`, `/about`, `/corrections` (with a map-location suggestion) and `/credits`; home addresses add `view=globe` when the globe is in the map's
- * place, and the old `/globe` addresses still open their view. Anything else is not found. Ids are read in any case: city
+ * `/from/<source>`, `/about`, `/corrections` (with a map-location suggestion) and `/credits`;
+ * home addresses add `view=map` when the flat map is in the globe's place, and the old `/globe` addresses still open their view. Anything else is not found. Ids are read in any case: city
  * ids are lower-case slugs and source ids upper case. They are checked against the data by the
  * caller.
  * @param path The URL path.
@@ -167,8 +167,8 @@ function parseRoute(path: string, search: string): Route {
 /**
  * The URL of a home page selection and view.
  * @param selection What is open.
- * @param globe Whether the globe is in the map's place.
- * @returns The path, with a query when a city was opened from a country view or the globe shows.
+ * @param globe Whether the globe shows, rather than the flat map.
+ * @returns The path, with a query when a city was opened from a country view or the flat map shows.
  */
 function selectionPath(selection: Selection, globe: boolean): string {
   const { cityId, sourceId } = selection;
@@ -182,8 +182,8 @@ function selectionPath(selection: Selection, globe: boolean): string {
   } else if (typeof sourceId === "string") {
     path = `/from/${encodeURIComponent(sourceId.toLowerCase())}`;
   }
-  if (globe) {
-    query.set("view", "globe");
+  if (!globe) {
+    query.set("view", "map");
   }
   const search = query.toString();
   return search === "" ? path : `${path}?${search}`;
@@ -197,7 +197,7 @@ function selectionPath(selection: Selection, globe: boolean): string {
  */
 function routePath(route: Route): string {
   if (route.page === "home") {
-    return selectionPath(route.selection, route.globe === true);
+    return selectionPath(route.selection, route.map !== true);
   }
   if (route.page === "corrections" && route.suggest) {
     const query = new URLSearchParams({

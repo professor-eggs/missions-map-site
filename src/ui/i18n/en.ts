@@ -156,7 +156,7 @@ const EN: Messages = {
   missionKind: (type) => MISSION_KINDS[type],
   newTab: "(opens Google Maps in a new tab)",
   noMapLocation: "No checked map location yet for:",
-  notFoundHome: "Go to the map",
+  notFoundHome: "Go to the home page",
   notFoundText: "There is no page at this address.",
   notFoundTitle: "Page not found",
   opensInMaps: "Opens in Google Maps:",

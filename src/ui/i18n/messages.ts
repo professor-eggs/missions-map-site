@@ -155,7 +155,7 @@ interface Messages {
   readonly searchStatus: (count: number, near: boolean) => string;
   /** The switch to About and back: on About it goes back to the map or globe, elsewhere to About. */
   readonly pageLabel: (onAbout: boolean, globe: boolean) => string;
-  /** The globe that can take the map's place: its pane, canvas, states and controls. */
+  /** The globe, the view the site starts in: its pane, canvas, states and controls. */
   readonly globeRegion: string;
   readonly globeRole: string;
   readonly globeLabel: string;

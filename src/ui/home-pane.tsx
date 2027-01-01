@@ -14,7 +14,7 @@ import { MapSlot } from "@/ui/map/map-slot.tsx";
 interface HomePaneProps {
   readonly home: ReturnType<typeof useHomeState>;
   readonly shapes: MapShapes;
-  /** Whether the globe takes the map's place. */
+  /** Whether the globe shows, rather than the flat map. */
   readonly globe: boolean;
   /** How the globe fetches its outlines. */
   readonly load: typeof fetch;
