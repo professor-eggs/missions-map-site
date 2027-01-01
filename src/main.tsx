@@ -9,11 +9,11 @@ const root = document.querySelector("#app");
 if (!root) {
   throw new Error("index.html has no #app element to render into");
 }
-// The visitor's saved theme applies before the first paint of the app; with none, the system's.
-const theme = savedTheme(() => globalThis.localStorage);
-if (theme !== "system") {
-  applyTheme(() => document.documentElement, theme);
-}
+// The visitor's saved theme, or dark with none. index.html has already set the page's colours.
+applyTheme(
+  () => document.documentElement,
+  savedTheme(() => globalThis.localStorage),
+);
 // The static <title> in index.html is only the fallback before this runs.
 document.title = EN.siteTitle;
 render(

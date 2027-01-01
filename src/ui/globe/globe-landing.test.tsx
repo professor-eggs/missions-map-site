@@ -45,6 +45,20 @@ describe("useGlobeLanding", () => {
   });
 });
 
+describe("useGlobeLanding on a canvas that starts empty", () => {
+  it("keeps an open card in sight when the canvas lands its empty start first", () => {
+    expect.hasAssertions();
+    const { dispose, landing } = createRoot((stop) => ({
+      dispose: stop,
+      landing: useGlobeLanding(() => arriving("gb-london")),
+    }));
+    landing.onLanded({ ...landing.marks() });
+    flush();
+    expect(landing.drawing()).toBe(false);
+    dispose();
+  });
+});
+
 describe("useGlobeLanding without frames", () => {
   it("never holds a card when the globe has not landed, even after a wait runs out", () => {
     expect.hasAssertions();

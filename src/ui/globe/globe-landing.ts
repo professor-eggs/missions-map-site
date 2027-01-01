@@ -1,4 +1,4 @@
-import { createEffect, createMemo, createSignal } from "solid-js";
+import { createEffect, createMemo, createSignal, untrack } from "solid-js";
 
 import type { GlobeScene } from "@/domain/globe-scene-data.ts";
 
@@ -55,7 +55,10 @@ function useGlobeLanding(scene: () => GlobeScene): GlobeLanding {
     drawing,
     marks,
     onLanded: (done): void => {
-      setLanded(() => done);
+      // The canvas starts empty and lands that first; only the current choice's landing counts.
+      if (done === untrack(marks)) {
+        setLanded(() => done);
+      }
     },
   };
 }

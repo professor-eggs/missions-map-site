@@ -50,31 +50,30 @@ describe("parseRoute for unknown addresses", () => {
 });
 
 describe("parseRoute for the globe view", () => {
-  it("reads the globe in the map's place from the query", () => {
+  it("shows the globe unless the query asks for the flat map", () => {
     expect.hasAssertions();
-    expect(parseRoute("/", "?view=globe")).toStrictEqual({
-      globe: true,
+    expect(parseRoute("/", "?view=globe")).toStrictEqual({ page: "home", selection: {} });
+    expect(parseRoute("/", "?view=map")).toStrictEqual({
+      map: true,
       page: "home",
       selection: {},
     });
-    expect(parseRoute("/city/us-new-york", "?from=jam&view=globe")).toStrictEqual({
-      globe: true,
+    expect(parseRoute("/city/us-new-york", "?from=jam&view=map")).toStrictEqual({
+      map: true,
       page: "home",
       selection: { cityId: "us-new-york", sourceId: "JAM" },
     });
-    expect(parseRoute("/about", "?view=globe")).toStrictEqual({ page: "about" });
+    expect(parseRoute("/about", "?view=map")).toStrictEqual({ page: "about" });
   });
 
   it("opens the old globe page's links on home with the globe showing", () => {
     expect.hasAssertions();
-    expect(parseRoute("/globe", "")).toStrictEqual({ globe: true, page: "home", selection: {} });
+    expect(parseRoute("/globe", "")).toStrictEqual({ page: "home", selection: {} });
     expect(parseRoute("/globe", "?from=jam")).toStrictEqual({
-      globe: true,
       page: "home",
       selection: { sourceId: "JAM" },
     });
     expect(parseRoute("/globe", "?city=US-New-York&from=jam")).toStrictEqual({
-      globe: true,
       page: "home",
       selection: { cityId: "us-new-york", sourceId: "JAM" },
     });
@@ -91,9 +90,9 @@ describe("routePath", () => {
       ["/from/oecs", ""],
       ["/about", ""],
       ["/credits", ""],
-      ["/", "?view=globe"],
-      ["/from/jam", "?view=globe"],
-      ["/city/us-new-york", "?from=jam&view=globe"],
+      ["/", "?view=map"],
+      ["/from/jam", "?view=map"],
+      ["/city/us-new-york", "?from=jam&view=map"],
       ["/corrections", ""],
       ["/corrections", "?city=us-new-york&source=blz&suggest=map-location&type=permanent_mission"],
     ] as const) {

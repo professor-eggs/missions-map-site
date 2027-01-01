@@ -33,10 +33,13 @@ describe("app", () => {
     expect(host.innerHTML).not.toContain("server text");
     dispose();
   });
+});
 
+describe("app when the map's outlines fail", () => {
   it("keeps the table when only the map's outlines fail", async () => {
     expect.hasAssertions();
     vi.stubGlobal("ResizeObserver", QuietObserver);
+    globalThis.history.replaceState({}, "", "/?view=map");
     const { dispose, host } = show(mapFailing);
     await vi.waitFor(() => {
       expect(host.querySelector(".map-status [role=status]")?.textContent).toBe(EN.mapFailed);
@@ -49,6 +52,7 @@ describe("app", () => {
   it("opens a city's card from the table when the map has failed", async () => {
     expect.hasAssertions();
     vi.stubGlobal("ResizeObserver", QuietObserver);
+    globalThis.history.replaceState({}, "", "/?view=map");
     const { dispose, host } = show(mapFailing);
     await vi.waitFor(() => {
       expect(host.querySelector(".map-status [role=status]")?.textContent).toBe(EN.mapFailed);

@@ -9,7 +9,7 @@ interface HomeSwitchesProps {
   /** Flags or names on the table's columns. */
   readonly showNames: boolean;
   readonly onNames: () => void;
-  /** Whether the globe is in the map's place. */
+  /** Whether the globe shows, rather than the flat map. */
   readonly globe: boolean;
   readonly onGlobe: () => void;
 }

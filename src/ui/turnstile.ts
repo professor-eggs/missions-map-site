@@ -3,6 +3,8 @@
  * the widget hands the form a token that the Worker checks with Turnstile before sending.
  */
 
+import { DEFAULT_THEME } from "@/ui/theme-choice.ts";
+
 const SCRIPT = "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit";
 /** The widget made for the site ("MangoByte Missions Map Contact Form"), valid on mangobyte.dev. */
 const SITE_KEY = "0x4AAAAAAGb1kU9pJcS0VHxe";
@@ -73,18 +75,12 @@ function sizeFor(width: number): "normal" | "compact" {
 }
 
 /**
- * The site's theme as shown now: the visitor's choice, or the system's when they made none.
+ * The site's theme as shown now: the visitor's choice, or dark when they made none.
  * @returns The theme.
  */
 function shownTheme(): "light" | "dark" {
   const chosen = document.documentElement.dataset["theme"];
-  if (chosen === "light" || chosen === "dark") {
-    return chosen;
-  }
-  const dark =
-    typeof globalThis.matchMedia === "function" &&
-    globalThis.matchMedia("(prefers-color-scheme: dark)").matches;
-  return dark ? "dark" : "light";
+  return chosen === "light" || chosen === "dark" ? chosen : DEFAULT_THEME;
 }
 
 /**

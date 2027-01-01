@@ -70,25 +70,7 @@
   color-scheme: light;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --paper: #0d1f2a;
-    --surface: #132b3a;
-    --ink: #e8f1f2;
-    --muted: #a8c3c7;
-    --sea: #0b1a24;
-    --land: #1b3443;
-    --coast: #3f6b7a;
-    --mark: #ff8a6b;
-    --line: #3fb6b0;
-    --rule: rgb(232 241 242 / 16%);
-    --tint: rgb(63 182 176 / 16%);
-    --shadow: rgb(0 0 0 / 40%);
-
-    color-scheme: dark;
-  }
-}
-
+/* The site opens dark (Xavier, 2027-01-01): index.html sets data-theme until a visitor picks. */
 :root[data-theme="dark"] {
   --paper: #0d1f2a;
   --surface: #132b3a;
@@ -1447,7 +1429,7 @@ h1 {
   cursor: grabbing;
 }
 
-/* The globe, in the map's place when the header's switch picks it. */
+/* The globe, which the header's switch trades for the flat map. */
 /* Clipped rather than hidden, so focus moving to the card's drawer while it rises never
    scrolls the pane's contents. */
 .globe-pane {

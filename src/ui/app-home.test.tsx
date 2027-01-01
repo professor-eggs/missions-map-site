@@ -15,7 +15,7 @@ describe("globe in the map's place", () => {
   it("switches the map for the globe, keeps the open card, and says when the globe fails", async () => {
     expect.hasAssertions();
     const restore = stubAnimations();
-    const { cleanup, host } = showAt("/from/blz");
+    const { cleanup, host } = showAt("/from/blz?view=map");
     const toggle = await vi.waitFor(() => {
       const found = host.querySelector<HTMLButtonElement>(
         `button[aria-label="${EN.viewLabel(false)}"]`,
@@ -28,9 +28,7 @@ describe("globe in the map's place", () => {
       expect(host.querySelector(".globe-pane [role=alert]")?.textContent).toBe(EN.globeFailed);
     });
     expect(host.querySelector(".globe-pane .card #card-title")?.textContent).toContain("Belize");
-    expect(`${globalThis.location.pathname}${globalThis.location.search}`).toBe(
-      "/from/blz?view=globe",
-    );
+    expect(`${globalThis.location.pathname}${globalThis.location.search}`).toBe("/from/blz");
     expect(host.querySelector(".map-status")).toBeNull();
     restore();
     cleanup();
@@ -39,7 +37,7 @@ describe("globe in the map's place", () => {
   it("keeps focus on the view switch when it redraws an open card, both ways", async () => {
     expect.hasAssertions();
     const restore = stubAnimations();
-    const { cleanup, host } = showAt("/from/blz");
+    const { cleanup, host } = showAt("/from/blz?view=map");
     await vi.waitFor(() => {
       expect(document.activeElement?.id).toBe("card-title");
     });
@@ -59,6 +57,23 @@ describe("globe in the map's place", () => {
     expect(document.activeElement).toBe(toggle);
     expect(host.querySelector(".matrix th.corner")?.getAttribute("aria-label")).toBe(EN.cityColumn);
     restore();
+    cleanup();
+  });
+});
+
+describe("the view the site starts in", () => {
+  it("is the globe, at the plain address and on the way home from another page", async () => {
+    expect.hasAssertions();
+    const { cleanup, host } = showAbout();
+    await vi.waitFor(() => {
+      expect(host.querySelector(".home-link")?.getAttribute("href")).toBe("/");
+    });
+    host.querySelector<HTMLAnchorElement>(".home-link")?.click();
+    await vi.waitFor(() => {
+      expect(host.querySelector(".globe-pane")).not.toBeNull();
+    });
+    expect(globalThis.location.search).toBe("");
+    expect(host.querySelector(".map-status")).toBeNull();
     cleanup();
   });
 });
@@ -86,9 +101,9 @@ describe("header between pages", () => {
   it("goes to About and back to what was open with the page switch", async () => {
     expect.hasAssertions();
     const restore = stubAnimations();
-    const { cleanup, host } = showAt("/from/blz?view=globe");
-    const toApp = `button[aria-label="${EN.pageLabel(true, true)}"]`;
-    const toAbout = `button[aria-label="${EN.pageLabel(false, true)}"]`;
+    const { cleanup, host } = showAt("/from/blz?view=map");
+    const toApp = `button[aria-label="${EN.pageLabel(true, false)}"]`;
+    const toAbout = `button[aria-label="${EN.pageLabel(false, false)}"]`;
     await vi.waitFor(() => {
       expect(host.querySelector(toAbout)).not.toBeNull();
     });
@@ -99,7 +114,7 @@ describe("header between pages", () => {
     host.querySelector<HTMLButtonElement>(toApp)?.click();
     await vi.waitFor(() => {
       expect(`${globalThis.location.pathname}${globalThis.location.search}`).toBe(
-        "/from/blz?view=globe",
+        "/from/blz?view=map",
       );
     });
     restore();

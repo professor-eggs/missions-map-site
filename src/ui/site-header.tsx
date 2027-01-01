@@ -16,7 +16,7 @@ interface SiteHeaderProps {
   /** The home page's switches: flags or names on the columns, and the map or the globe. */
   readonly showNames: boolean;
   readonly onNames: () => void;
-  /** Whether the globe is in the map's place, here or when the visitor left home. */
+  /** Whether the globe shows, rather than the flat map, here or when the visitor left home. */
   readonly globe: boolean;
   readonly onGlobe: () => void;
   /** Whether the home page is showing; elsewhere its tools slide away behind the About switch. */
